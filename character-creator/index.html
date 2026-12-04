@@ -482,8 +482,8 @@ function toast(t){
 }
 function canPay(){return true;}
 function overNote(){var e=document.getElementById("overNote");if(!e){var f=document.querySelector('[data-k="gold"]');if(!f)return;e=document.createElement("div");e.id="overNote";e.className="hint";e.style.cssText="color:#fff;text-transform:uppercase;font-family:'IM Fell English SC',serif;letter-spacing:.05em;margin-top:4px";f.closest("div[style*='grid-column']").appendChild(e);}
-  e.textContent=num(S.gold)<0?"Over budget by "+(-num(S.gold))+". Fine if your Referee agreed.":"";}
-function warnIfNeg(){overNote();if(num(S.gold)<0)toast("Heads up: this puts Wealth at "+num(S.gold)+". Fine if your Referee agreed.");}
+  e.textContent=num(S.gold)<0?"Over budget by "+(-num(S.gold))+".":"";}
+function warnIfNeg(){overNote();if(num(S.gold)<0)toast("Heads up: this puts Wealth at "+num(S.gold)+".");}
 function setGold(v){S.gold=v;var f=document.querySelector('[data-k="gold"]');if(f)f.value=v;overNote();}
 function costInput(get,set){
   var w=el("div");w.appendChild(el("span",null,"Cost"));
