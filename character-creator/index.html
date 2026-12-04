@@ -151,10 +151,16 @@ details>summary::-webkit-details-marker{display:none}
             <div><label class="f">Weight</label><input type="text" data-k="weight"></div>
             <div><label class="f">Eyes</label><input type="text" data-k="eyes"></div>
             <div><label class="f">Hair</label><input type="text" data-k="hair"></div>
-            <div><label class="f">Wealth</label>
-              <div class="step" style="justify-content:flex-start"><button data-gold="-10">−</button><input type="number" inputmode="numeric" data-k="gold" style="text-align:center"><button data-gold="10">+</button></div>
+            <div style="grid-column:1/-1"><label class="f">Wealth</label>
+              <div class="step" style="justify-content:flex-start;max-width:200px"><button data-gold="-10">−</button><input type="number" inputmode="numeric" data-k="gold" style="text-align:center"><button data-gold="10">+</button></div>
             </div>
           </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin-top:10px">
+            <select id="bgPick" aria-label="Choose a background" style="flex:1 1 100%;min-width:0"></select>
+            <button class="btn alt sm" id="bgRoll" type="button">Roll 1d12</button>
+            <button class="btn alt sm" id="wealthRoll" type="button">Roll Wealth</button>
+          </div>
+          <div id="rollNote" class="hint" style="margin-top:6px"></div>
         </div>
       </div>
     </div>
@@ -537,6 +543,33 @@ function bindFields(){
     b.onclick=function(){S.gold=num(S.gold)+num(b.getAttribute("data-gold"));document.querySelector('[data-k="gold"]').value=S.gold;save();};
   });
 }
+
+
+/* backgrounds and wealth */
+var BGS=[["Thief","Sneaking, locks, pockets, hacking","Lockpicks or a hacking kit"],["Soldier","Drill, tactics, war stories","A shield or riot shield"],["Medic","First aid, remedies, poisons","2 healing supplies"],["Scholar","Languages, maps, records, forgery","Journal and writing tools"],["Hunter","Tracking, snares, ranged weapons","A ranged weapon and ammo"],["Pilot or sailor","Navigation, vehicles, ropes, weather","50 ft of rope or a vehicle key"],["Mystic","Omens, strange lore, rituals","One random power"],["Mechanic","Metalwork, machines, repair","A heavy tool (as a mace)"],["Gambler","Bluffing, odds, cheating","Loaded dice, fine clothes"],["Counselor","Rites, comfort, talking people down","A symbol of faith, 1 calming supply"],["Laborer","Darkness, tunnels, stonework","A pick and a lamp"],["Entertainer","Songs, rumors, high society","An instrument"]];
+(function(){
+  var sel=document.getElementById("bgPick");
+  var o=document.createElement("option");o.value="";o.textContent="Choose a background…";sel.appendChild(o);
+  BGS.forEach(function(b,i){var x=document.createElement("option");x.value=i;x.textContent=(i+1)+". "+b[0];sel.appendChild(x);});
+  function note(t){document.getElementById("rollNote").textContent=t;}
+  function apply(i){
+    var b=BGS[i];S.bg=b[0];
+    var fld=document.querySelector('[data-k="bg"]');if(fld)fld.value=S.bg;
+    var msg=b[0]+": Knack "+b[1]+"; starting item "+b[2]+".";
+    if(!S.knacks[0].trim()){S.knacks[0]=b[1];buildKnacks();}else msg+=" (Knack 1 was already filled, so it was left alone.)";
+    var n=Math.min(6+Math.max(0,S.extraPack),S.pack.length),placed=false;
+    for(var j=0;j<n;j++){if(!S.pack[j].trim()){S.pack[j]=b[2];placed=true;break;}}
+    if(placed){buildPack();}else msg+=" Pack is full, so add the item yourself.";
+    save();note(msg);
+  }
+  sel.onchange=function(){if(sel.value!=="")apply(+sel.value);};
+  document.getElementById("bgRoll").onclick=function(){var i=d(12)-1;sel.value=i;apply(i);};
+  document.getElementById("wealthRoll").onclick=function(){
+    var a=d(6),b=d(6),c=d(6),t=(a+b+c)*10;S.gold=t;
+    var fld=document.querySelector('[data-k="gold"]');if(fld)fld.value=t;
+    save();note("Wealth: 3d6 ("+a+"+"+b+"+"+c+") × 10 = "+t+".");
+  };
+})();
 
 function shift(a,b){if(S.base[a]>=5||S.base[b]<=-5)return;S.base[a]++;S.base[b]--;changed();}
 document.getElementById("shBrain").onclick=function(){shift("brain","brawn");};
