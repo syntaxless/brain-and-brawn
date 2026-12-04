@@ -48,6 +48,7 @@ input:focus,textarea:focus{outline:2px solid #fff;outline-offset:2px}
 textarea{min-height:70px;resize:vertical}
 input[type=number]{-moz-appearance:textfield}
 button{font-family:'IM Fell English SC',serif;color:#fff}
+.dg{font-family:'Special Elite',monospace;letter-spacing:0;text-transform:none}
 .btn{background:#fff;color:#000;border:2px solid #fff;font:400 15px/1 'IM Fell English SC',serif;letter-spacing:.06em;text-transform:uppercase;padding:10px 13px;cursor:pointer;min-height:42px}
 .btn.alt{background:#000;color:#fff}
 .btn.alt:hover,.btn.alt:focus-visible{background:#fff;color:#000}
@@ -166,9 +167,9 @@ details>summary::-webkit-details-marker{display:none}
   <div class="bd">
     <div class="hint">Both start at +0. To specialize, shift points: every point added to one stat comes off the other (limit −5 to +5).</div>
     <div class="row" style="margin-top:8px">
-      <button class="btn alt sm" id="shBrain">+1 Brain / −1 Brawn</button>
-      <button class="btn alt sm" id="shBrawn">+1 Brawn / −1 Brain</button>
-      <button class="btn alt sm" id="shReset">Reset to +0 / +0</button>
+      <button class="btn alt sm" id="shBrain"><span class="dg">+1</span> Brain / <span class="dg">−1</span> Brawn</button>
+      <button class="btn alt sm" id="shBrawn"><span class="dg">−1</span> Brain / <span class="dg">+1</span> Brawn</button>
+      <button class="btn alt sm" id="shReset">Reset to <span class="dg">+0</span> / <span class="dg">+0</span></button>
     </div>
   </div>
 </div>
