@@ -333,8 +333,8 @@ function blank(){
   var s={name:"",bg:"",race:"",rep:"",age:"",height:"",weight:"",eyes:"",hair:"",gold:0,
     base:{brain:0,brawn:0},cur:{health:null,nerve:null},
     slots:{},pack:[],extraPack:0,knacks:["","",""],sq:[],notes:"",breath:false,portrait:""};
-  SLOTS.forEach(function(x){s.slots[x[0]]={n:"",brain:0,brawn:0};});
-  for(var i=0;i<26;i++)s.pack.push("");
+  SLOTS.forEach(function(x){s.slots[x[0]]={n:"",brain:0,brawn:0,c:0};});
+  s.packc=[];for(var i=0;i<26;i++){s.pack.push("");s.packc.push(0);}
   for(var j=0;j<5;j++)s.sq.push({t:"",k:j%2?"quirk":"scar",x:false});
   return s;
 }
@@ -349,10 +349,11 @@ function merge(o){
   if(!o||typeof o!=="object")return;
   Object.keys(b).forEach(function(k){
     if(!(k in o))return;
-    if(k==="slots"){SLOTS.forEach(function(x){var v=o.slots&&o.slots[x[0]];if(v)b.slots[x[0]]={n:String(v.n||""),brain:num(v.brain),brawn:num(v.brawn)};});}
+    if(k==="slots"){SLOTS.forEach(function(x){var v=o.slots&&o.slots[x[0]];if(v)b.slots[x[0]]={n:String(v.n||""),brain:num(v.brain),brawn:num(v.brawn),c:num(v.c)};});}
     else if(k==="base"){["brain","brawn"].forEach(function(f){if(o.base&&f in o.base)b.base[f]=num(o.base[f]);});}
     else if(k==="cur"){["health","nerve"].forEach(function(f){var v=o.cur&&o.cur[f];b.cur[f]=(v===null||v===undefined)?null:num(v);});}
     else if(k==="pack"||k==="knacks"){if(Array.isArray(o[k]))o[k].forEach(function(v,i){if(i<b[k].length)b[k][i]=String(v||"");});}
+    else if(k==="packc"){if(Array.isArray(o.packc))o.packc.forEach(function(v,i){if(i<26)b.packc[i]=num(v);});}
     else if(k==="sq"){if(Array.isArray(o.sq))o.sq.forEach(function(v,i){if(i<5&&v)b.sq[i]={t:String(v.t||""),k:v.k==="quirk"?"quirk":"scar",x:!!v.x};});}
     else if(k==="gold"||k==="extraPack"){b[k]=num(o[k]);}
     else if(k==="breath"){b.breath=!!o.breath;}
@@ -439,13 +440,45 @@ function buildStat(host,statKey,title,sub,pool){
     else status.hidden=true;
   };
 }
+
+var WEAR=["head","neck","torso","lwrist","rwrist"],HANDS=["lhand","rhand"];
+var CAT=[
+["Light weapon (dagger, knife, sling)",5,0,0,HANDS],["Standard weapon (sword, axe, mace, spear, pistol)",15,0,0,HANDS],["Bow or carbine",20,0,0,HANDS],["Heavy ranged weapon",40,0,0,HANDS],["Two-hander",40,0,0,HANDS],
+["Cap, helm or hardhat",50,0,1,["head"]],["Padded, leather or vest",50,0,1,["torso"]],["Chain or armored coat",200,0,2,["torso"]],["Plate or powered frame",450,0,3,["torso"]],
+["Shield or riot shield",50,0,1,HANDS],["Bracers or vambraces",50,0,1,["lwrist","rwrist"]],["Charm, symbol, hood or implant",50,1,0,WEAR],
+["Good light (lantern, battery lamp)",10,0,0,HANDS.concat(["belt","pack"])],["Basic light, bundle of 6",1,0,0,["pack"]],["Rations, bundle of 6 days",5,0,0,["pack"]],["Rope or cable, 50 ft",3,0,0,["pack"]],["Crowbar, pole, hammer and spikes, or similar tool",3,0,0,HANDS.concat(["belt","pack"])],["Lockpicks or hacking kit",20,0,0,["pack"]],["Healing supplies (herbs, medkit)",10,0,0,["pack"]],["Calming supplies (tea, tranquilizer)",10,0,0,["pack"]],["Pack animal or cargo drone",50,0,0,["pack"]]
+];
+function catFor(where){return CAT.filter(function(c){return c[4].indexOf(where)>=0;});}
+function catFind(name,where){var n=String(name).trim().toLowerCase();for(var i=0;i<CAT.length;i++){if(CAT[i][4].indexOf(where)>=0&&CAT[i][0].toLowerCase()===n)return CAT[i];}return null;}
+function mkList(id,where){
+  var dl=document.getElementById(id);if(dl)dl.remove();
+  dl=document.createElement("datalist");dl.id=id;
+  catFor(where).forEach(function(c){var o=document.createElement("option");o.value=c[0];
+    o.label=c[1]+" gold"+((c[2]||c[3])?" ("+(c[2]>=0?"+":"")+c[2]+"/"+(c[3]>=0?"+":"")+c[3]+")":"");dl.appendChild(o);});
+  document.body.appendChild(dl);return id;
+}
+function setGold(v){S.gold=v;var f=document.querySelector('[data-k="gold"]');if(f)f.value=v;}
+function costInput(get,set){
+  var w=el("div");w.appendChild(el("span",null,"Cost"));
+  var i=el("input");i.type="number";i.inputMode="numeric";i.min="0";i.value=get()||"";i.placeholder="0";i.setAttribute("aria-label","Cost, subtracted from Wealth");
+  i.onchange=function(){var nv=Math.max(0,num(i.value));setGold(num(S.gold)+get()-nv);set(nv);i.value=nv||"";save();};
+  w.appendChild(i);w._i=i;return w;
+}
 function buildSlots(){
   var host=document.getElementById("slots");host.textContent="";
   SLOTS.forEach(function(x){
     var k=x[0],d=S.slots[k];
     var s=el("div","slot");s.appendChild(el("div","nm",x[1]));
     var inp=el("input");inp.type="text";inp.value=d.n;inp.setAttribute("aria-label",x[1]+" item");
+    inp.setAttribute("list",mkList("dl-"+k,k));inp.placeholder="type or pick";
     inp.oninput=function(){S.slots[k].n=inp.value;save();};
+    var cw;
+    inp.onchange=function(){
+      var c=catFind(inp.value,k);S.slots[k].n=inp.value;
+      if(c){var nv=c[1];setGold(num(S.gold)+(S.slots[k].c||0)-nv);S.slots[k].c=nv;S.slots[k].brain=c[2];S.slots[k].brawn=c[3];changed();buildSlots();}
+      else if(!inp.value.trim()&&S.slots[k].c){setGold(num(S.gold)+S.slots[k].c);S.slots[k].c=0;save();buildSlots();}
+      else save();
+    };
     s.appendChild(inp);
     var mods=el("div","mods");
     [["brain","Brain"],["brawn","Brawn"]].forEach(function(f){
@@ -454,6 +487,7 @@ function buildSlots(){
       i.onchange=function(){S.slots[k][f[0]]=num(i.value);changed();};
       w.appendChild(i);mods.appendChild(w);
     });
+    cw=costInput(function(){return S.slots[k].c||0;},function(v){S.slots[k].c=v;});cw.style.gridColumn="1/-1";mods.appendChild(cw);
     s.appendChild(mods);host.appendChild(s);
   });
 }
@@ -462,9 +496,19 @@ function buildPack(){
   var n=6+Math.max(0,S.extraPack);n=Math.min(n,S.pack.length);
   for(var i=0;i<n;i++){
     (function(i){
-      var inp=el("input");inp.type="text";inp.value=S.pack[i];inp.placeholder=(i+1)+(i>=6?" (extra)":"");
+      var row=el("div");row.style.cssText="display:flex;gap:6px;align-items:stretch";
+      var inp=el("input");inp.type="text";inp.value=S.pack[i];inp.placeholder=(i+1)+(i>=6?" (extra)":"");inp.style.flex="1";inp.style.minWidth="0";
+      inp.setAttribute("list",mkList("dl-pack","pack"));
+      var cw=costInput(function(){return S.packc[i]||0;},function(v){S.packc[i]=v;});
+      cw.firstChild.style.display="none";cw.style.width="70px";cw._i.placeholder="cost";
       inp.oninput=function(){S.pack[i]=inp.value;save();updPackCount();};
-      host.appendChild(inp);
+      inp.onchange=function(){
+        var c=catFind(inp.value,"pack");S.pack[i]=inp.value;
+        if(c){setGold(num(S.gold)+(S.packc[i]||0)-c[1]);S.packc[i]=c[1];cw._i.value=c[1];}
+        else if(!inp.value.trim()&&S.packc[i]){setGold(num(S.gold)+S.packc[i]);S.packc[i]=0;cw._i.value="";}
+        save();
+      };
+      row.appendChild(inp);row.appendChild(cw);host.appendChild(row);
     })(i);
   }
   updPackCount();
