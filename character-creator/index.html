@@ -458,7 +458,7 @@ function mkList(id,where){
   document.body.appendChild(dl);return id;
 }
 
-function pickBtn(where,onpick){
+function pickBtn(where,onpick,refund){
   var w=el("div");w.style.cssText="position:relative;flex:none;width:40px;border:1.5px solid #fff;background:#000;display:flex;align-items:center;justify-content:center;font:400 16px/1 'IM Fell English SC',serif";
   w.textContent="\u25BE";
   var sel=document.createElement("select");sel.setAttribute("aria-label","Pick gear from the list");
@@ -466,14 +466,27 @@ function pickBtn(where,onpick){
   var o=document.createElement("option");o.value="";o.textContent="Pick gear…";sel.appendChild(o);
   catFor(where).forEach(function(c,i){var x=document.createElement("option");x.value=CAT.indexOf(c);
     x.textContent=c[0]+" \u2013 "+c[1]+((c[2]||c[3])?" ("+(c[2]>=0?"+":"")+c[2]+"/"+(c[3]>=0?"+":"")+c[3]+")":"");sel.appendChild(x);});
-  sel.onchange=function(){var v=sel.value;sel.value="";if(v!=="")onpick(CAT[+v]);};
+  function sync(){var r=refund?refund():0;for(var j=1;j<sel.options.length;j++){var c=CAT[+sel.options[j].value];sel.options[j].disabled=!canPay(c[1],r);}}
+  sel.onfocus=sync;sel.onmousedown=sync;sel.ontouchstart=sync;
+  sel.onchange=function(){var v=sel.value;sel.value="";if(v==="")return;var c=CAT[+v];if(!canPay(c[1],refund?refund():0)){noFunds(c[1],refund?refund():0);return;}onpick(c);};
   w.appendChild(sel);return w;
 }
+
+var toastT=null;
+function toast(t){
+  var e=document.getElementById("toast");
+  if(!e){e=document.createElement("div");e.id="toast";e.setAttribute("role","alert");
+    e.style.cssText="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);max-width:92vw;background:#fff;color:#000;border:2px solid #000;outline:2px solid #fff;padding:10px 14px;font:400 14px/1.3 'IM Fell English SC',serif;letter-spacing:.05em;text-transform:uppercase;z-index:99;text-align:center";
+    document.body.appendChild(e);}
+  e.textContent=t;e.style.display="block";clearTimeout(toastT);toastT=setTimeout(function(){e.style.display="none";},3500);
+}
+function canPay(price,refund){return num(S.gold)+(refund||0)-price>=0;}
+function noFunds(price,refund){toast("Not enough Wealth: "+price+" needed, "+(num(S.gold)+(refund||0))+" available.");}
 function setGold(v){S.gold=v;var f=document.querySelector('[data-k="gold"]');if(f)f.value=v;}
 function costInput(get,set){
   var w=el("div");w.appendChild(el("span",null,"Cost"));
   var i=el("input");i.type="number";i.inputMode="numeric";i.min="0";i.value=get()||"";i.placeholder="0";i.setAttribute("aria-label","Cost, subtracted from Wealth");
-  i.onchange=function(){var nv=Math.max(0,num(i.value));setGold(num(S.gold)+get()-nv);set(nv);i.value=nv||"";save();};
+  i.onchange=function(){var nv=Math.max(0,num(i.value));if(!canPay(nv,get())){noFunds(nv,get());i.value=get()||"";return;}setGold(num(S.gold)+get()-nv);set(nv);i.value=nv||"";save();};
   w.appendChild(i);w._i=i;return w;
 }
 function buildSlots(){
@@ -486,14 +499,13 @@ function buildSlots(){
     inp.oninput=function(){S.slots[k].n=inp.value;save();};
     var cw;
     inp.onchange=function(){
-      var c=catFind(inp.value,k);S.slots[k].n=inp.value;
-      if(c){var nv=c[1];setGold(num(S.gold)+(S.slots[k].c||0)-nv);S.slots[k].c=nv;S.slots[k].brain=c[2];S.slots[k].brawn=c[3];changed();buildSlots();}
-      else if(!inp.value.trim()&&S.slots[k].c){setGold(num(S.gold)+S.slots[k].c);S.slots[k].c=0;save();buildSlots();}
+      S.slots[k].n=inp.value;
+      if(!inp.value.trim()&&S.slots[k].c){setGold(num(S.gold)+S.slots[k].c);S.slots[k].c=0;save();buildSlots();}
       else save();
     };
     var ir=el("div");ir.style.cssText="display:flex;gap:5px;align-items:stretch";inp.style.flex="1";inp.style.minWidth="0";
     ir.appendChild(inp);
-    ir.appendChild(pickBtn(k,function(c){S.slots[k].n=c[0];setGold(num(S.gold)+(S.slots[k].c||0)-c[1]);S.slots[k].c=c[1];S.slots[k].brain=c[2];S.slots[k].brawn=c[3];changed();buildSlots();}));
+    ir.appendChild(pickBtn(k,function(c){S.slots[k].n=c[0];setGold(num(S.gold)+(S.slots[k].c||0)-c[1]);S.slots[k].c=c[1];S.slots[k].brain=c[2];S.slots[k].brawn=c[3];changed();buildSlots();},function(){return S.slots[k].c||0;}));
     s.appendChild(ir);
     var mods=el("div","mods");
     [["brain","Brain"],["brawn","Brawn"]].forEach(function(f){
@@ -517,13 +529,12 @@ function buildPack(){
       cw.firstChild.style.display="none";cw.style.width="70px";cw._i.placeholder="cost";
       inp.oninput=function(){S.pack[i]=inp.value;save();updPackCount();};
       inp.onchange=function(){
-        var c=catFind(inp.value,"pack");S.pack[i]=inp.value;
-        if(c){setGold(num(S.gold)+(S.packc[i]||0)-c[1]);S.packc[i]=c[1];cw._i.value=c[1];}
-        else if(!inp.value.trim()&&S.packc[i]){setGold(num(S.gold)+S.packc[i]);S.packc[i]=0;cw._i.value="";}
+        S.pack[i]=inp.value;
+        if(!inp.value.trim()&&S.packc[i]){setGold(num(S.gold)+S.packc[i]);S.packc[i]=0;cw._i.value="";}
         save();
       };
       row.appendChild(inp);
-      row.appendChild(pickBtn("pack",function(c){S.pack[i]=c[0];inp.value=c[0];setGold(num(S.gold)+(S.packc[i]||0)-c[1]);S.packc[i]=c[1];cw._i.value=c[1];save();updPackCount();}));
+      row.appendChild(pickBtn("pack",function(c){S.pack[i]=c[0];inp.value=c[0];setGold(num(S.gold)+(S.packc[i]||0)-c[1]);S.packc[i]=c[1];cw._i.value=c[1];save();updPackCount();},function(){return S.packc[i]||0;}));
       row.appendChild(cw);host.appendChild(row);
     })(i);
   }
