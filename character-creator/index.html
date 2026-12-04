@@ -156,7 +156,6 @@ details>summary::-webkit-details-marker{display:none}
             </div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin-top:10px">
-            <select id="bgPick" aria-label="Choose a background" style="flex:1 1 100%;min-width:0"></select>
             <button class="btn alt sm" id="bgRoll" type="button">Roll 1d12</button>
             <button class="btn alt sm" id="wealthRoll" type="button">Roll Wealth</button>
           </div>
@@ -624,9 +623,16 @@ function bindFields(){
 /* backgrounds and wealth */
 var BGS=[["Thief","Sneaking, locks, pockets, hacking","Lockpicks or a hacking kit"],["Soldier","Drill, tactics, war stories","A shield or riot shield"],["Medic","First aid, remedies, poisons","2 healing supplies"],["Scholar","Languages, maps, records, forgery","Journal and writing tools"],["Hunter","Tracking, snares, ranged weapons","A ranged weapon and ammo"],["Pilot or sailor","Navigation, vehicles, ropes, weather","50 ft of rope or a vehicle key"],["Mystic","Omens, strange lore, rituals","One random power"],["Mechanic","Metalwork, machines, repair","A heavy tool (as a mace)"],["Gambler","Bluffing, odds, cheating","Loaded dice, fine clothes"],["Counselor","Rites, comfort, talking people down","A symbol of faith, 1 calming supply"],["Laborer","Darkness, tunnels, stonework","A pick and a lamp"],["Entertainer","Songs, rumors, high society","An instrument"]];
 (function(){
-  var sel=document.getElementById("bgPick");
-  var o=document.createElement("option");o.value="";o.textContent="Choose a background…";sel.appendChild(o);
+  var fld0=document.querySelector('[data-k="bg"]');
+  var wrap=document.createElement("div");wrap.style.cssText="display:flex;gap:5px;align-items:stretch";
+  fld0.parentNode.insertBefore(wrap,fld0);wrap.appendChild(fld0);fld0.style.flex="1";fld0.style.minWidth="0";fld0.placeholder="type or pick";
+  var pb=document.createElement("div");pb.style.cssText="position:relative;flex:none;width:40px;border:1.5px solid #fff;background:#000;display:flex;align-items:center;justify-content:center;font:400 16px/1 'IM Fell English SC',serif";
+  pb.textContent="\u25BE";
+  var sel=document.createElement("select");sel.setAttribute("aria-label","Pick a background");
+  sel.style.cssText="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px";
+  var o=document.createElement("option");o.value="";o.textContent="Pick a background…";sel.appendChild(o);
   BGS.forEach(function(b,i){var x=document.createElement("option");x.value=i;x.textContent=(i+1)+". "+b[0];sel.appendChild(x);});
+  pb.appendChild(sel);wrap.appendChild(pb);
   function note(t){document.getElementById("rollNote").textContent=t;}
   function apply(i){
     var b=BGS[i];S.bg=b[0];
