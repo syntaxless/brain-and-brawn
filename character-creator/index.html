@@ -466,9 +466,9 @@ function pickBtn(where,onpick,refund){
   var o=document.createElement("option");o.value="";o.textContent="Pick gear…";sel.appendChild(o);
   catFor(where).forEach(function(c,i){var x=document.createElement("option");x.value=CAT.indexOf(c);
     x.textContent=c[0]+" \u2013 "+c[1]+((c[2]||c[3])?" ("+(c[2]>=0?"+":"")+c[2]+"/"+(c[3]>=0?"+":"")+c[3]+")":"");sel.appendChild(x);});
-  function sync(){var r=refund?refund():0;for(var j=1;j<sel.options.length;j++){var c=CAT[+sel.options[j].value];sel.options[j].disabled=!canPay(c[1],r);}}
-  sel.onfocus=sync;sel.onmousedown=sync;sel.ontouchstart=sync;
-  sel.onchange=function(){var v=sel.value;sel.value="";if(v==="")return;var c=CAT[+v];if(!canPay(c[1],refund?refund():0)){noFunds(c[1],refund?refund():0);return;}onpick(c);};
+  
+  
+  sel.onchange=function(){var v=sel.value;sel.value="";if(v==="")return;var c=CAT[+v];onpick(c);warnIfNeg();};
   w.appendChild(sel);return w;
 }
 
@@ -480,13 +480,15 @@ function toast(t){
     document.body.appendChild(e);}
   e.textContent=t;e.style.display="block";clearTimeout(toastT);toastT=setTimeout(function(){e.style.display="none";},3500);
 }
-function canPay(price,refund){return num(S.gold)+(refund||0)-price>=0;}
-function noFunds(price,refund){toast("Not enough Wealth: "+price+" needed, "+(num(S.gold)+(refund||0))+" available.");}
-function setGold(v){S.gold=v;var f=document.querySelector('[data-k="gold"]');if(f)f.value=v;}
+function canPay(){return true;}
+function overNote(){var e=document.getElementById("overNote");if(!e){var f=document.querySelector('[data-k="gold"]');if(!f)return;e=document.createElement("div");e.id="overNote";e.className="hint";e.style.cssText="color:#fff;text-transform:uppercase;font-family:'IM Fell English SC',serif;letter-spacing:.05em;margin-top:4px";f.closest("div[style*='grid-column']").appendChild(e);}
+  e.textContent=num(S.gold)<0?"Over budget by "+(-num(S.gold))+". Fine if your Referee agreed.":"";}
+function warnIfNeg(){overNote();if(num(S.gold)<0)toast("Heads up: this puts Wealth at "+num(S.gold)+". Fine if your Referee agreed.");}
+function setGold(v){S.gold=v;var f=document.querySelector('[data-k="gold"]');if(f)f.value=v;overNote();}
 function costInput(get,set){
   var w=el("div");w.appendChild(el("span",null,"Cost"));
   var i=el("input");i.type="number";i.inputMode="numeric";i.min="0";i.value=get()||"";i.placeholder="0";i.setAttribute("aria-label","Cost, subtracted from Wealth");
-  i.onchange=function(){var nv=Math.max(0,num(i.value));if(!canPay(nv,get())){noFunds(nv,get());i.value=get()||"";return;}setGold(num(S.gold)+get()-nv);set(nv);i.value=nv||"";save();};
+  i.onchange=function(){var nv=Math.max(0,num(i.value));setGold(num(S.gold)+get()-nv);set(nv);i.value=nv||"";save();warnIfNeg();};
   w.appendChild(i);w._i=i;return w;
 }
 function buildSlots(){
@@ -606,7 +608,7 @@ function bindFields(){
     var k=e.getAttribute("data-k");
     if(e.type==="number")e.value=S[k]||0;else e.value=S[k]==null?"":S[k];
     e.oninput=function(){
-      if(e.type==="number"){S[k]=num(e.value);if(k==="extraPack"){buildPack();}}else S[k]=e.value;
+      if(e.type==="number"){S[k]=num(e.value);if(k==="extraPack"){buildPack();}if(k==="gold")overNote();}else S[k]=e.value;
       save();
     };
   });
@@ -906,7 +908,7 @@ document.getElementById("pdfBtn").onclick=function(){
 function init(){
   buildStat(document.getElementById("card-brain"),"brain","brain","wits · lore · will. Your Modifier adds to rolls.","nerve");
   buildStat(document.getElementById("card-brawn"),"brawn","brawn","might · speed · grit. Your Modifier adds to rolls.","health");
-  buildSlots();buildPack();buildKnacks();buildSQ();bindFields();paintPortrait();refresh();
+  buildSlots();buildPack();buildKnacks();buildSQ();bindFields();overNote();paintPortrait();refresh();
 }
 load();init();
 })();
