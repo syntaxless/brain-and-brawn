@@ -137,6 +137,7 @@ details>summary::-webkit-details-marker{display:none}
             <button class="btn alt sm" id="portBtn" style="flex:1">Portrait</button>
             <button class="btn alt sm" id="portDel" title="Remove portrait">×</button>
           </div>
+          <button class="btn alt sm" id="portAI" style="width:100%;margin-top:6px" title="Generate a portrait from your character's details">AI portrait</button>
           <input type="file" id="portFile" accept="image/*" hidden>
         </div>
         <div style="flex:1;min-width:0">
@@ -582,23 +583,64 @@ function paintPortrait(){
   else{p.style.backgroundImage="none";p.textContent="portrait";p.className="portrait ph";}
   if(S.portrait)p.className="portrait";
 }
+
+function setPortraitFromSrc(src,done,fail){
+  var im=new Image();
+  im.onload=function(){
+    var W=480,H=Math.round(W*190/150);
+    var c=document.createElement("canvas");c.width=W;c.height=H;
+    var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);
+    var sc=Math.max(W/im.width,H/im.height),w=im.width*sc,h=im.height*sc;
+    x.drawImage(im,(W-w)/2,(H-h)/2,w,h);
+    S.portrait=c.toDataURL("image/jpeg",0.82);save();paintPortrait();if(done)done();
+  };
+  im.onerror=function(){if(fail)fail();};
+  im.src=src;
+}
+function portraitPrompt(){
+  var bits=[];
+  var who=[S.race,S.bg].filter(function(v){return String(v||"").trim();}).join(" ");
+  bits.push("Portrait of a "+(who||"fantasy adventurer")+(S.name?" named "+S.name:"")+", head and shoulders");
+  var look=[];
+  if(S.age)look.push("age "+S.age);if(S.height)look.push(S.height+" tall");if(S.weight)look.push("build "+S.weight);
+  if(S.eyes)look.push(S.eyes+" eyes");if(S.hair)look.push(S.hair+" hair");
+  if(look.length)bits.push(look.join(", "));
+  var gear=[];SLOTS.forEach(function(x){var n=(S.slots[x[0]].n||"").trim();if(n&&gear.length<5)gear.push(n);});
+  if(gear.length)bits.push("wearing or carrying "+gear.join(", "));
+  var sq=S.sq.filter(function(e){return e.t&&String(e.t).trim();}).map(function(e){return e.t.trim();}).slice(0,2);
+  if(sq.length)bits.push("marked by "+sq.join(" and "));
+  var kn=S.knacks.filter(function(k){return k.trim();}).slice(0,1);if(kn.length)bits.push("skilled at "+kn[0]);
+  bits.push("stark black-and-white ink illustration, heavy crosshatching and stippling, bold solid blacks, gritty woodcut look of old Advanced Dungeons and Dragons rulebooks and Mork Borg, white background, no text, no border, no color");
+  return bits.join(". ");
+}
+var aiBusy=false;
+document.getElementById("portAI").onclick=function(){
+  if(aiBusy)return;
+  var prompt=portraitPrompt(),btn=this,old=btn.textContent;
+  aiBusy=true;btn.textContent="Drawing…";toast("Drawing your portrait. This can take up to a minute.");
+  function end(){aiBusy=false;btn.textContent=old;}
+  function failed(){
+    end();
+    try{if(navigator.clipboard)navigator.clipboard.writeText(prompt);}catch(e){}
+    toast("The free image service is busy. The prompt is copied: try again in a minute, or paste it into any image tool and use Portrait to upload.");
+  }
+  var url="https://image.pollinations.ai/prompt/"+encodeURIComponent(prompt)+"?width=480&height=608&nologo=true&seed="+Math.floor(Math.random()*1e6);
+  var ctl=new AbortController(),to=setTimeout(function(){ctl.abort();},90000);
+  fetch(url,{signal:ctl.signal}).then(function(r){
+    clearTimeout(to);
+    var ct=r.headers.get("content-type")||"";
+    if(!r.ok||ct.indexOf("image")!==0)throw new Error("bad");
+    return r.blob();
+  }).then(function(b){
+    var fr=new FileReader();fr.onload=function(){setPortraitFromSrc(fr.result,function(){end();toast("Portrait ready.");},failed);};fr.onerror=failed;fr.readAsDataURL(b);
+  }).catch(function(){clearTimeout(to);failed();});
+};
 document.getElementById("portBtn").onclick=function(){document.getElementById("portFile").click();};
 document.getElementById("portDel").onclick=function(){S.portrait="";save();paintPortrait();};
 document.getElementById("portFile").onchange=function(){
   var f=this.files&&this.files[0];if(!f)return;
   var fr=new FileReader();
-  fr.onload=function(){
-    var im=new Image();
-    im.onload=function(){
-      var W=480,H=Math.round(W*190/150);   // portrait frame ratio
-      var c=document.createElement("canvas");c.width=W;c.height=H;
-      var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);
-      var sc=Math.max(W/im.width,H/im.height),w=im.width*sc,h=im.height*sc;
-      x.drawImage(im,(W-w)/2,(H-h)/2,w,h);
-      S.portrait=c.toDataURL("image/jpeg",0.82);save();paintPortrait();
-    };
-    im.src=fr.result;
-  };
+  fr.onload=function(){setPortraitFromSrc(fr.result);};
   fr.readAsDataURL(f);this.value="";
 };
 
