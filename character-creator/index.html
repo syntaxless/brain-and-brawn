@@ -457,6 +457,18 @@ function mkList(id,where){
     o.label=c[1]+" gold"+((c[2]||c[3])?" ("+(c[2]>=0?"+":"")+c[2]+"/"+(c[3]>=0?"+":"")+c[3]+")":"");dl.appendChild(o);});
   document.body.appendChild(dl);return id;
 }
+
+function pickBtn(where,onpick){
+  var w=el("div");w.style.cssText="position:relative;flex:none;width:40px;border:1.5px solid #fff;background:#000;display:flex;align-items:center;justify-content:center;font:400 16px/1 'IM Fell English SC',serif";
+  w.textContent="\u25BE";
+  var sel=document.createElement("select");sel.setAttribute("aria-label","Pick gear from the list");
+  sel.style.cssText="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px";
+  var o=document.createElement("option");o.value="";o.textContent="Pick gear…";sel.appendChild(o);
+  catFor(where).forEach(function(c,i){var x=document.createElement("option");x.value=CAT.indexOf(c);
+    x.textContent=c[0]+" \u2013 "+c[1]+((c[2]||c[3])?" ("+(c[2]>=0?"+":"")+c[2]+"/"+(c[3]>=0?"+":"")+c[3]+")":"");sel.appendChild(x);});
+  sel.onchange=function(){var v=sel.value;sel.value="";if(v!=="")onpick(CAT[+v]);};
+  w.appendChild(sel);return w;
+}
 function setGold(v){S.gold=v;var f=document.querySelector('[data-k="gold"]');if(f)f.value=v;}
 function costInput(get,set){
   var w=el("div");w.appendChild(el("span",null,"Cost"));
@@ -470,7 +482,7 @@ function buildSlots(){
     var k=x[0],d=S.slots[k];
     var s=el("div","slot");s.appendChild(el("div","nm",x[1]));
     var inp=el("input");inp.type="text";inp.value=d.n;inp.setAttribute("aria-label",x[1]+" item");
-    inp.setAttribute("list",mkList("dl-"+k,k));inp.placeholder="type or pick";
+    inp.placeholder="type or pick";
     inp.oninput=function(){S.slots[k].n=inp.value;save();};
     var cw;
     inp.onchange=function(){
@@ -479,7 +491,10 @@ function buildSlots(){
       else if(!inp.value.trim()&&S.slots[k].c){setGold(num(S.gold)+S.slots[k].c);S.slots[k].c=0;save();buildSlots();}
       else save();
     };
-    s.appendChild(inp);
+    var ir=el("div");ir.style.cssText="display:flex;gap:5px;align-items:stretch";inp.style.flex="1";inp.style.minWidth="0";
+    ir.appendChild(inp);
+    ir.appendChild(pickBtn(k,function(c){S.slots[k].n=c[0];setGold(num(S.gold)+(S.slots[k].c||0)-c[1]);S.slots[k].c=c[1];S.slots[k].brain=c[2];S.slots[k].brawn=c[3];changed();buildSlots();}));
+    s.appendChild(ir);
     var mods=el("div","mods");
     [["brain","Brain"],["brawn","Brawn"]].forEach(function(f){
       var w=el("div");w.appendChild(el("span",null,f[1]));
@@ -496,9 +511,8 @@ function buildPack(){
   var n=6+Math.max(0,S.extraPack);n=Math.min(n,S.pack.length);
   for(var i=0;i<n;i++){
     (function(i){
-      var row=el("div");row.style.cssText="display:flex;gap:6px;align-items:stretch";
+      var row=el("div");row.style.cssText="display:flex;gap:6px;align-items:stretch;grid-column:1/-1";
       var inp=el("input");inp.type="text";inp.value=S.pack[i];inp.placeholder=(i+1)+(i>=6?" (extra)":"");inp.style.flex="1";inp.style.minWidth="0";
-      inp.setAttribute("list",mkList("dl-pack","pack"));
       var cw=costInput(function(){return S.packc[i]||0;},function(v){S.packc[i]=v;});
       cw.firstChild.style.display="none";cw.style.width="70px";cw._i.placeholder="cost";
       inp.oninput=function(){S.pack[i]=inp.value;save();updPackCount();};
@@ -508,7 +522,9 @@ function buildPack(){
         else if(!inp.value.trim()&&S.packc[i]){setGold(num(S.gold)+S.packc[i]);S.packc[i]=0;cw._i.value="";}
         save();
       };
-      row.appendChild(inp);row.appendChild(cw);host.appendChild(row);
+      row.appendChild(inp);
+      row.appendChild(pickBtn("pack",function(c){S.pack[i]=c[0];inp.value=c[0];setGold(num(S.gold)+(S.packc[i]||0)-c[1]);S.packc[i]=c[1];cw._i.value=c[1];save();updPackCount();}));
+      row.appendChild(cw);host.appendChild(row);
     })(i);
   }
   updPackCount();
