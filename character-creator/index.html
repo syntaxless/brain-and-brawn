@@ -156,7 +156,6 @@ details>summary::-webkit-details-marker{display:none}
             </div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin-top:10px">
-            <button class="btn alt sm" id="bgRoll" type="button">Roll 1d12</button>
             <button class="btn alt sm" id="wealthRoll" type="button">Roll Wealth</button>
           </div>
           <div id="rollNote" class="hint" style="margin-top:6px"></div>
@@ -631,6 +630,7 @@ var BGS=[["Thief","Sneaking, locks, pockets, hacking","Lockpicks or a hacking ki
   var sel=document.createElement("select");sel.setAttribute("aria-label","Pick a background");
   sel.style.cssText="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px";
   var o=document.createElement("option");o.value="";o.textContent="Pick a background…";sel.appendChild(o);
+  var ro=document.createElement("option");ro.value="roll";ro.textContent="Roll 1d12 (random)";sel.appendChild(ro);
   BGS.forEach(function(b,i){var x=document.createElement("option");x.value=i;x.textContent=(i+1)+". "+b[0];sel.appendChild(x);});
   pb.appendChild(sel);wrap.appendChild(pb);
   function note(t){document.getElementById("rollNote").textContent=t;}
@@ -644,8 +644,7 @@ var BGS=[["Thief","Sneaking, locks, pockets, hacking","Lockpicks or a hacking ki
     if(placed){buildPack();}else msg+=" Pack is full, so add the item yourself.";
     save();note(msg);
   }
-  sel.onchange=function(){if(sel.value!=="")apply(+sel.value);};
-  document.getElementById("bgRoll").onclick=function(){var i=d(12)-1;sel.value=i;apply(i);};
+  sel.onchange=function(){var v=sel.value;sel.value="";if(v==="")return;if(v==="roll"){var r=d(12);note("Rolled "+r+" on 1d12.");apply(r-1);var m=document.getElementById("rollNote");m.textContent="Rolled "+r+" on 1d12. "+m.textContent;}else apply(+v);};
   document.getElementById("wealthRoll").onclick=function(){
     var a=d(6),b=d(6),c=d(6),t=(a+b+c)*10;S.gold=t;
     var fld=document.querySelector('[data-k="gold"]');if(fld)fld.value=t;
