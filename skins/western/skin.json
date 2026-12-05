@@ -1,0 +1,355 @@
+{
+ "skin": "western",
+ "title": "Brain & Brawn: Western",
+ "currency": {
+  "unit": "dollars",
+  "home_base": "town"
+ },
+ "replace": [
+  [
+   "Helm, hat, hood, circlet",
+   "Hat, bandana, hood, goggles"
+  ],
+  [
+   "Helm, hat, hood",
+   "Hat, bandana, hood"
+  ],
+  [
+   "Bracers, vambraces, a bangle",
+   "Bracers, cuffs, a bangle, a pocket watch"
+  ],
+  [
+   "Bracers, bangle",
+   "Bracers, cuffs, bangle, pocket watch"
+  ],
+  [
+   "mental or magical attack",
+   "mental or supernatural attack"
+  ],
+  [
+   "a sword (1d6)",
+   "a pistol (1d6)"
+  ],
+  [
+   "1d4 sword",
+   "1d4 pistol"
+  ],
+  [
+   "1d6 sword",
+   "1d6 pistol"
+  ],
+  [
+   "1d10 sword",
+   "1d10 pistol"
+  ],
+  [
+   "playable in any setting from sword-and-sorcery to space opera to the Old West",
+   "set in the Old West"
+  ],
+  [
+   "counted in gold pieces",
+   "counted in dollars"
+  ],
+  [
+   "Swords, bows, tools, bare hands",
+   "Revolvers, rifles, tools, bare hands"
+  ],
+  [
+   "Magic, prayer, miracles, curses",
+   "Prayer, hexes, miracles, curses"
+  ],
+  [
+   "Vests, robes, wards, mail",
+   "Vests, dusters, hats, badges"
+  ],
+  [
+   "wits, perception, lore, charm, willpower and magic",
+   "wits, perception, lore, charm, willpower and nerve"
+  ],
+  [
+   "curses, confusion and spell backlash",
+   "curses, confusion and hex backlash"
+  ],
+  [
+   ">Thief<",
+   ">Outlaw<"
+  ],
+  [
+   ">Sailor<",
+   ">Rancher<"
+  ],
+  [
+   ">Mystic<",
+   ">Preacher<"
+  ],
+  [
+   ">Smith<",
+   ">Blacksmith<"
+  ],
+  [
+   ">Medic<",
+   ">Doc<"
+  ],
+  [
+   ">Hunter<",
+   ">Tracker<"
+  ],
+  [
+   ">A shield<",
+   ">A vest<"
+  ],
+  [
+   "Navigation, ships, ropes, weather",
+   "Riding, roping, herds, weather"
+  ],
+  [
+   "Omens, strange lore, rituals",
+   "Scripture, omens, strange lore"
+  ],
+  [
+   "Metalwork, locks, repair",
+   "Metalwork, horseshoes, repair"
+  ],
+  [
+   "A heavy tool (as a mace)",
+   "A heavy hammer (as a club)"
+  ],
+  [
+   "Loaded dice, fine clothes",
+   "Marked cards, fine clothes"
+  ],
+  [
+   "Helm, hat, hood, circlet, goggles",
+   "Hat, bandana, hood, goggles"
+  ],
+  [
+   "Helm, hat, hood, goggles",
+   "Hat, bandana, hood, goggles"
+  ],
+  [
+   "Armor, robes, cloak, vest",
+   "Vest, duster, poncho, coat"
+  ],
+  [
+   "Weapons, shield, torch, tool, charm, anything you are holding",
+   "Weapons, buckler, torch, tool, charm, anything you are holding"
+  ],
+  [
+   "Weapons, shield, torch, tool, anything you are holding",
+   "Weapons, buckler, torch, tool, anything you are holding"
+  ],
+  [
+   "Bracers, vambraces, a bangle, a watch or wrist computer",
+   "Bracers, cuffs, a bangle, a pocket watch"
+  ],
+  [
+   "Bracers, bangle, watch or wrist computer",
+   "Bracers, cuffs, bangle, pocket watch"
+  ],
+  [
+   "Plate armor fills",
+   "Iron plate armor fills"
+  ],
+  [
+   "torches, rations, arrows, vials",
+   "torches, rations, bullets, bottles"
+  ],
+  [
+   "(torches, rations, arrows)",
+   "(torches, rations, bullets)"
+  ],
+  [
+   "bundles, coins, vials",
+   "bundles, coins, bottles"
+  ],
+  [
+   "a charm, symbol, hood or relic",
+   "a charm, badge, hat or keepsake"
+  ],
+  [
+   ">Charm, symbol, hood or relic<",
+   ">Charm, badge, hat or keepsake<"
+  ],
+  [
+   "boots 0/+1, a charm +2/0, chain 0/+2",
+   "boots 0/+1, a charm +2/0, a duster 0/+2"
+  ],
+  [
+   "cap 0/+1",
+   "hat 0/+1"
+  ],
+  [
+   "chain 0/+2",
+   "duster 0/+2"
+  ],
+  [
+   "plate 0/+3",
+   "iron plate 0/+3"
+  ],
+  [
+   "shield 0/+1",
+   "buckler 0/+1"
+  ],
+  [
+   "you cannot carry a shield",
+   "you cannot carry a buckler"
+  ],
+  [
+   "you can&#x27;t carry a shield",
+   "you can&#x27;t carry a buckler"
+  ],
+  [
+   ">Cap or helm<",
+   ">Hat or cap<"
+  ],
+  [
+   ">Chain or armored coat<",
+   ">Duster or heavy coat<"
+  ],
+  [
+   ">Plate<",
+   ">Iron plate<"
+  ],
+  [
+   ">Shield<",
+   ">Buckler<"
+  ],
+  [
+   ">Bracers or vambraces<",
+   ">Bracers or cuffs<"
+  ],
+  [
+   "Dagger, knife, sling, stun baton",
+   "Knife, derringer, hatchet, slingshot"
+  ],
+  [
+   "Dagger, knife, sling",
+   "Knife, derringer, hatchet"
+  ],
+  [
+   "Sword, axe, mace, spear",
+   "Revolver, saber, hatchet, club"
+  ],
+  [
+   ">Bow<",
+   ">Rifle or bow<"
+  ],
+  [
+   "Crossbow. Reloading takes your action",
+   "Shotgun or buffalo gun. Reloading takes your action"
+  ],
+  [
+   "Greatsword, halberd, maul, heavy tool",
+   "Sledgehammer, pickaxe, heavy tool"
+  ],
+  [
+   "(torches, flares)",
+   "(torches, candles)"
+  ],
+  [
+   "(herbs, salve)",
+   "(bandages, whiskey)"
+  ],
+  [
+   "(tea, tonic)",
+   "(coffee, tobacco)"
+  ],
+  [
+   "Needs a pack animal or an engine",
+   "Needs a horse, mule or an engine"
+  ],
+  [
+   "Pack animal",
+   "Horse or mule"
+  ],
+  [
+   "Coins are free up to 1,000",
+   "Money is free up to 1,000"
+  ],
+  [
+   "each 1,000 coins",
+   "each 1,000 dollars"
+  ],
+  [
+   "when the party finds a hoard",
+   "when the party finds a stash"
+  ],
+  [
+   "Silver candlesticks",
+   "Silver spurs"
+  ],
+  [
+   "A bag of gems",
+   "A bag of gold nuggets"
+  ],
+  [
+   "A magic item (Referee decides)",
+   "An odd relic (Referee decides)"
+  ],
+  [
+   "They are magic, prayer, miracles or curses",
+   "They are prayer, hexes, miracles or curses"
+  ],
+  [
+   "They might be magic, prayer or miracles, depending on the setting",
+   "They might be prayer, hexes or miracles"
+  ],
+  [
+   "a scroll, a ritual page, a sealed charm",
+   "a prayer card, a ritual page, a sealed charm"
+  ],
+  [
+   "a wand, a rod, a talisman",
+   "a dowsing rod, a rattle, a talisman"
+  ],
+  [
+   "a spellbook, a prayer book, a grimoire",
+   "a family Bible, a medicine book, a grimoire"
+  ],
+  [
+   "a scroll, ritual page or sealed charm",
+   "a prayer card, ritual page or sealed charm"
+  ],
+  [
+   "a wand, rod or talisman",
+   "a dowsing rod, rattle or talisman"
+  ],
+  [
+   "a spellbook, prayer book or grimoire",
+   "a family Bible, medicine book or grimoire"
+  ],
+  [
+   "rats, bats, bees",
+   "rats, bats, wasps"
+  ],
+  [
+   "goblin, thug, pirate",
+   "outlaw, thug, rustler"
+  ],
+  [
+   "bandit, guard, mercenary",
+   "deputy, guard, hired gun"
+  ],
+  [
+   "skeleton, automaton",
+   "skeleton, scarecrow"
+  ],
+  [
+   "giant spider, mutant beast",
+   "mountain lion, giant rattler"
+  ],
+  [
+   "ogre, troll",
+   "grizzly, bruiser"
+  ],
+  [
+   "wraith, banshee",
+   "ghost, phantom rider"
+  ],
+  [
+   "A crypt or storeroom of mindless guardians",
+   "A mine or storeroom of mindless guardians"
+  ]
+ ],
+ "art_style": "stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty engraved look of Old West dime-novel and pulp illustrations. White background, no text, no border."
+}
