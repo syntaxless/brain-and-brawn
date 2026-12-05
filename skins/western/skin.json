@@ -7,6 +7,34 @@
  },
  "replace": [
   [
+   "a chapel, a mill, a watchtower",
+   "a chapel, a depot, a mine office"
+  ],
+  [
+   "set in a world of swords, sorcery and dark places",
+   "set in the Old West"
+  ],
+  [
+   "Gold, silver, favors, debts",
+   "Dollars, favors, scrip, a debt owed"
+  ],
+  [
+   "a town, a keep, a camp, a hideout",
+   "a town, a ranch, a camp, a hideout"
+  ],
+  [
+   "A town, a keep, a camp, a hideout",
+   "A town, a ranch, a camp, a hideout"
+  ],
+  [
+   "Prices are in gold pieces.",
+   "Prices are in dollars."
+  ],
+  [
+   "Monsters, raiders, undead",
+   "Monsters, outlaws, undead"
+  ],
+  [
    "Helm, hat, hood, circlet",
    "Hat, bandana, hood, goggles"
   ],
@@ -41,10 +69,6 @@
   [
    "1d10 sword",
    "1d10 pistol"
-  ],
-  [
-   "playable in any setting from sword-and-sorcery to space opera to the Old West",
-   "set in the Old West"
   ],
   [
    "counted in gold pieces",
@@ -132,11 +156,11 @@
   ],
   [
    "Weapons, shield, torch, tool, charm, anything you are holding",
-   "Weapons, buckler, torch, tool, charm, anything you are holding"
+   "Weapons, skillet, torch, tool, charm, anything you are holding"
   ],
   [
    "Weapons, shield, torch, tool, anything you are holding",
-   "Weapons, buckler, torch, tool, anything you are holding"
+   "Weapons, skillet, torch, tool, anything you are holding"
   ],
   [
    "Bracers, vambraces, a bangle, a watch or wrist computer",
@@ -188,15 +212,15 @@
   ],
   [
    "shield 0/+1",
-   "buckler 0/+1"
+   "skillet 0/+1"
   ],
   [
    "you cannot carry a shield",
-   "you cannot carry a buckler"
+   "you cannot carry a skillet"
   ],
   [
    "you can&#x27;t carry a shield",
-   "you can&#x27;t carry a buckler"
+   "you can&#x27;t carry a skillet"
   ],
   [
    ">Cap or helm<",
@@ -212,7 +236,7 @@
   ],
   [
    ">Shield<",
-   ">Buckler<"
+   ">Skillet<"
   ],
   [
    ">Bracers or vambraces<",
@@ -351,5 +375,79 @@
    "A mine or storeroom of mindless guardians"
   ]
  ],
- "art_style": "stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty engraved look of Old West dime-novel and pulp illustrations. White background, no text, no border."
+ "art_style": "stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty engraved look of Old West dime-novel and pulp illustrations. White background, no text, no border.",
+ "sheet_replace": [
+  [
+   "Light (dagger, sling)",
+   "Light (knife, derringer)"
+  ],
+  [
+   "Standard (sword, axe)",
+   "Standard (revolver, saber)"
+  ],
+  [
+   "<td>Bow</td>",
+   "<td>Rifle or bow</td>"
+  ],
+  [
+   "Heavy ranged (crossbow)",
+   "Heavy ranged (shotgun)"
+  ],
+  [
+   "Two-hander (maul)",
+   "Two-hander (sledgehammer)"
+  ],
+  [
+   "Cap, helm",
+   "Hat, cap"
+  ],
+  [
+   "Chain, coat",
+   "Duster, coat"
+  ],
+  [
+   "Plate, frame",
+   "Iron plate"
+  ],
+  [
+   "<td>Shield</td>",
+   "<td>Skillet</td>"
+  ],
+  [
+   "Charm, hood or relic",
+   "Charm, badge or keepsake"
+  ],
+  [
+   "Magic, prayer or miracles.",
+   "Prayer, hexes or miracles."
+  ],
+  [
+   "(scroll)",
+   "(prayer card)"
+  ],
+  [
+   "(wand)",
+   "(dowsing rod)"
+  ],
+  [
+   "Prices use your setting&#8217;s money.",
+   "Prices are in dollars."
+  ],
+  [
+   "spend it at base",
+   "spend it in town"
+  ],
+  [
+   "100 at base treats one",
+   "100 in town treats one"
+  ],
+  [
+   "pack animal +4",
+   "horse or mule +4"
+  ],
+  [
+   "Plate fills Torso",
+   "Iron plate fills Torso"
+  ]
+ ]
 }

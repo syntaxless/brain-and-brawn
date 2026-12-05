@@ -29,7 +29,7 @@ for k,v in A.items():
     size=int(30*u)+5
     while True:
         f=F(size); cw=d.textlength('M',font=f)*0.62; lines=textwrap.wrap(prompt,max(10,int((w-2*tx)/cw)))
-        if len(lines)*(size*1.3)<=h-y-30 or size<=9: break
+        if len(lines)*(size*1.3)<=h*0.82-y or size<=9: break
         size-=1
     d.text((tx,y),"GPT PROMPT",font=F(size,True),fill='black'); y+=int(size*1.5)
     for l in lines: d.text((tx,y),l,font=f,fill='black'); y+=int(size*1.3)
