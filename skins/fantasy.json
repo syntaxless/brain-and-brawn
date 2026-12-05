@@ -1,0 +1,14 @@
+{
+  "skin": "fantasy",
+  "title": "Brain & Brawn: Fantasy",
+  "engine_terms_unchanged": ["Brain", "Brawn", "Base", "Modifier", "Max", "Defense", "Knack", "Wealth", "Treasure", "Powers", "Inventory slot"],
+  "currency": {"unit": "gold pieces", "short": "gp", "coins": "coins"},
+  "home_base": "town",
+  "weapons": {"light": "dagger, knife, sling", "standard": "sword, axe, mace, spear", "bow": "bow", "heavy_ranged": "crossbow", "two_hander": "two-hander"},
+  "armor": {"head": "cap or helm", "torso_light": "padded or leather", "torso_mid": "chain", "torso_heavy": "plate", "shield": "shield", "wrists": "bracers or vambraces", "charm": "charm, symbol, hood or relic"},
+  "gear": {"light": "lantern, oil lamp", "basic_light": "torch, candle", "tools": "lockpicks", "healing": "herbs, salve", "calming": "tea, tonic", "pack_animal": "pack animal"},
+  "powers": {"sources": "magic, prayer or miracles", "one_shot": "scroll, ritual page, sealed charm", "charged": "wand, rod, talisman", "book": "spellbook, prayer book, grimoire"},
+  "foes": {"swarm": "rats, bats, bees", "brute": "ogre, troll", "haunt": "wraith, banshee"},
+  "backgrounds_renamed": {"Pilot or sailor": "Sailor", "Mechanic": "Smith"},
+  "art": "pen-and-ink woodcut, black and white"
+}
