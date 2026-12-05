@@ -2,6 +2,9 @@ import json,sys,textwrap
 from PIL import Image,ImageDraw,ImageFont
 skin=sys.argv[1]; base='/home/claude/bnb/'
 S=json.load(open(base+f'skins/{skin}/skin.json')); A=json.load(open(base+'skins/art_specs.json'))
+import os
+if os.path.exists(base+f'skins/{skin}/art.json'):
+    for k,v in json.load(open(base+f'skins/{skin}/art.json')).items(): A[k]['subject']=v
 # 1. text
 for n in ('rules','qr'):
     s=open(f'/tmp/{n}.xml').read(); miss=[]

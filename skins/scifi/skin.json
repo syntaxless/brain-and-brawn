@@ -1,0 +1,425 @@
+{
+ "skin": "scifi",
+ "title": "Brain & Brawn: Sci-Fi",
+ "replace": [
+  [
+   "set in a world of swords, sorcery and dark places",
+   "set among the stars, on stations, derelicts and frontier worlds"
+  ],
+  [
+   "Gold, silver, favors, debts",
+   "Credits, favors, scrip, debts"
+  ],
+  [
+   "a town, a keep, a camp, a hideout",
+   "a station, a colony, a camp, a hideout"
+  ],
+  [
+   "A town, a keep, a camp, a hideout",
+   "A station, a colony, a camp, a hideout"
+  ],
+  [
+   "a chapel, a mill, a watchtower",
+   "a chapel, a depot, a research station"
+  ],
+  [
+   "counted in gold pieces",
+   "counted in credits"
+  ],
+  [
+   "Prices are in gold pieces.",
+   "Prices are in credits."
+  ],
+  [
+   "everyone in town knows",
+   "everyone aboard knows"
+  ],
+  [
+   "willpower and magic",
+   "willpower and psionics"
+  ],
+  [
+   "spell backlash",
+   "psychic backlash"
+  ],
+  [
+   "mental or magical attack",
+   "mental or psychic attack"
+  ],
+  [
+   "Swords, bows, tools, bare hands",
+   "Blasters, rifles, tools, bare hands"
+  ],
+  [
+   "Dagger, knife, sling",
+   "Knife, stun baton, holdout pistol"
+  ],
+  [
+   "Sword, axe, mace, spear",
+   "Blaster pistol, laser pistol, vibro-blade"
+  ],
+  [
+   ">Bow<",
+   ">Carbine<"
+  ],
+  [
+   "Crossbow. Reloading takes your action",
+   "Rifle or launcher. Reloading takes your action"
+  ],
+  [
+   "Greatsword, halberd, maul, heavy tool",
+   "Plasma cutter, power axe, heavy tool"
+  ],
+  [
+   "a sword (1d6)",
+   "a blaster (1d6)"
+  ],
+  [
+   "1d4 sword",
+   "1d4 blaster"
+  ],
+  [
+   "1d6 sword",
+   "1d6 blaster"
+  ],
+  [
+   "1d10 sword",
+   "1d10 blaster"
+  ],
+  [
+   ">Cap or helm<",
+   ">Helmet<"
+  ],
+  [
+   ">Padded, leather or vest<",
+   ">Padded weave or vest<"
+  ],
+  [
+   ">Chain or armored coat<",
+   ">Armor weave or coat<"
+  ],
+  [
+   ">Plate<",
+   ">Powered frame<"
+  ],
+  [
+   ">Shield<",
+   ">Riot shield<"
+  ],
+  [
+   ">Bracers or vambraces<",
+   ">Bracers or gauntlets<"
+  ],
+  [
+   "a charm, symbol, hood or relic",
+   "an implant, visor, module or keepsake"
+  ],
+  [
+   ">Charm, symbol, hood or relic<",
+   ">Implant, visor, module or keepsake<"
+  ],
+  [
+   "a charm +2/0",
+   "an implant +2/0"
+  ],
+  [
+   "cap 0/+1",
+   "helmet 0/+1"
+  ],
+  [
+   "padded or leather 0/+1",
+   "padded weave 0/+1"
+  ],
+  [
+   "chain 0/+2",
+   "armor weave 0/+2"
+  ],
+  [
+   "plate 0/+3",
+   "powered frame 0/+3"
+  ],
+  [
+   "shield 0/+1",
+   "riot shield 0/+1"
+  ],
+  [
+   "Plate armor fills",
+   "Powered frame fills"
+  ],
+  [
+   "Helm, hat, hood, circlet",
+   "Helmet, hat, hood, visor"
+  ],
+  [
+   "Helm, hat, hood",
+   "Helmet, hat, hood, visor"
+  ],
+  [
+   "Armor, robes, cloak, vest",
+   "Armor, jumpsuit, cloak, vest"
+  ],
+  [
+   "Weapons, shield, torch, tool, charm, anything you are holding",
+   "Weapons, shield, glow-lamp, tool, datapad, anything you are holding"
+  ],
+  [
+   "Weapons, shield, torch, tool, anything you are holding",
+   "Weapons, shield, glow-lamp, tool, anything you are holding"
+  ],
+  [
+   "Bracers, vambraces, a bangle",
+   "Bracers, a bangle, a watch or wrist computer"
+  ],
+  [
+   "Bracers, bangle",
+   "Bracers, bangle, wrist computer"
+  ],
+  [
+   "(torch, candle)",
+   "(glow-stick, flare)"
+  ],
+  [
+   "(torches, flares)",
+   "(glow-sticks, flares)"
+  ],
+  [
+   "(lantern, oil lamp)",
+   "(lantern, battery lamp)"
+  ],
+  [
+   "torches, rations, arrows, vials",
+   "glow-sticks, rations, power cells, vials"
+  ],
+  [
+   "(torches, rations, arrows)",
+   "(glow-sticks, rations, power cells)"
+  ],
+  [
+   ">Lockpicks<",
+   ">Hacking kit<"
+  ],
+  [
+   "pockets, traps",
+   "pockets, hacking"
+  ],
+  [
+   ">Sailor<",
+   ">Pilot<"
+  ],
+  [
+   "Navigation, ships, ropes, weather",
+   "Navigation, ships, vehicles, systems"
+  ],
+  [
+   "50 ft of rope",
+   "50 ft of cable"
+  ],
+  [
+   ">Smith<",
+   ">Mechanic<"
+  ],
+  [
+   "Metalwork, locks, repair",
+   "Metalwork, machines, repair"
+  ],
+  [
+   "A heavy tool (as a mace)",
+   "A heavy tool (as a club)"
+  ],
+  [
+   ">A shield<",
+   ">A riot shield<"
+  ],
+  [
+   "(herbs, salve)",
+   "(medkit, stims)"
+  ],
+  [
+   "(tea, tonic)",
+   "(tea, tranquilizer)"
+  ],
+  [
+   "Needs a pack animal or a team",
+   "Needs a cargo drone or an engine"
+  ],
+  [
+   "Pack animal",
+   "Cargo drone"
+  ],
+  [
+   "They are magic, prayer, miracles or curses",
+   "They are tech, implants, psionics or curses"
+  ],
+  [
+   "They might be magic, prayer or miracles",
+   "They might be tech, implants or psionics"
+  ],
+  [
+   "a scroll, a ritual page, a sealed charm",
+   "a data chip, a charge pack, a single-use gadget"
+  ],
+  [
+   "a wand, a rod, a talisman",
+   "a ray gun, a scanner, a relic"
+  ],
+  [
+   "a spellbook, a prayer book, a grimoire",
+   "a datapad, a codex, a source drive"
+  ],
+  [
+   "a scroll, ritual page or sealed charm",
+   "a data chip, charge pack or single-use gadget"
+  ],
+  [
+   "a wand, rod or talisman",
+   "a ray gun, scanner or relic"
+  ],
+  [
+   "a spellbook, prayer book or grimoire",
+   "a datapad, codex or source drive"
+  ],
+  [
+   "rats, bats, bees",
+   "rats, bats, drones"
+  ],
+  [
+   "goblin, thug, pirate",
+   "thug, pirate, smuggler"
+  ],
+  [
+   "skeleton, automaton",
+   "robot, automaton"
+  ],
+  [
+   "ogre, troll",
+   "ogre, cyborg"
+  ],
+  [
+   "wraith, banshee",
+   "wraith, rogue AI"
+  ],
+  [
+   "A crypt or storeroom of mindless guardians",
+   "A vault or storeroom of mindless guardians"
+  ],
+  [
+   "Monsters, raiders, undead",
+   "Monsters, raiders, robots"
+  ],
+  [
+   "Relics, trophies, evidence, loot",
+   "Salvage, relics, evidence, loot"
+  ],
+  [
+   "Silver candlesticks",
+   "Rare alloy ingots"
+  ],
+  [
+   "A bag of gems",
+   "A case of data crystals"
+  ],
+  [
+   "A magic item (Referee decides)",
+   "A strange artifact (Referee decides)"
+  ],
+  [
+   "finds a hoard",
+   "finds a cache"
+  ],
+  [
+   "Coins are free up to 1,000",
+   "Credits are free up to 1,000"
+  ],
+  [
+   "each 1,000 coins",
+   "each 1,000 credits"
+  ],
+  [
+   "bundles, coins, vials",
+   "bundles, credit chips, vials"
+  ],
+  [
+   "A pouch of coins",
+   "A pouch of credit chips"
+  ],
+  [
+   "A heavy purse of coins",
+   "A heavy case of credit chips"
+  ],
+  [
+   "Vests, robes, wards, mail",
+   "Vests, jumpsuits, shields, plating"
+  ],
+  [
+   "Magic, prayer, miracles, curses",
+   "Tech, implants, psionics, curses"
+  ]
+ ],
+ "sheet_replace": [
+  [
+   "Light (dagger, sling)",
+   "Light (knife, stun baton)"
+  ],
+  [
+   "Standard (sword, axe)",
+   "Standard (blaster, vibro-blade)"
+  ],
+  [
+   "<td>Bow</td>",
+   "<td>Carbine</td>"
+  ],
+  [
+   "Heavy ranged (crossbow)",
+   "Heavy ranged (rifle)"
+  ],
+  [
+   "Two-hander (maul)",
+   "Two-hander (power axe)"
+  ],
+  [
+   "Cap, helm",
+   "Helmet"
+  ],
+  [
+   "Chain, coat",
+   "Armor weave"
+  ],
+  [
+   "Plate, frame",
+   "Powered frame"
+  ],
+  [
+   "<td>Shield</td>",
+   "<td>Riot shield</td>"
+  ],
+  [
+   "Charm, hood or relic",
+   "Implant, visor or relic"
+  ],
+  [
+   "Magic, prayer or miracles.",
+   "Tech, implants or psionics."
+  ],
+  [
+   "(scroll)",
+   "(data chip)"
+  ],
+  [
+   "(wand)",
+   "(ray gun)"
+  ],
+  [
+   "Prices use your setting&#8217;s money.",
+   "Prices are in credits."
+  ],
+  [
+   "pack animal +4",
+   "cargo drone +4"
+  ],
+  [
+   "Plate fills Torso",
+   "Powered frame fills Torso"
+  ]
+ ],
+ "art_style": "stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling, hard geometric shading and bold solid blacks, in the gritty hand-inked look of 1970s-80s science-fiction paperback covers and tabletop RPG rulebooks. White background, no text, no border."
+}
