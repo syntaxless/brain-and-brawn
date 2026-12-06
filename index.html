@@ -33,7 +33,7 @@ body{margin:0;background:#000;color:#fff;font:400 17px/1.5 var(--b);-webkit-text
 main{max-width:560px;margin:0 auto;padding:44px 22px 40px}
 h1{font:400 clamp(44px,13vw,78px)/.98 var(--h);text-transform:var(--tf);text-align:center;margin:0 0 14px}
 .sub{font:400 clamp(14px,4vw,18px) var(--l);letter-spacing:.1em;text-transform:uppercase;text-align:center;margin:0}
-.tag{text-align:center;margin:8px 0 6px;color:#ddd;white-space:nowrap}.tag strong{font-weight:700;color:#fff}
+.tag{text-align:center;margin:8px 0 6px;color:#ddd;text-wrap:balance}.tag strong{font-weight:700;color:#fff}
 .rules{text-align:center;margin:0 0 30px;color:#ddd}.rules strong{color:#fff}
 .dv{display:flex;align-items:center;gap:10px;margin:0 0 24px}.dv::before,.dv::after{content:"";flex:1;border-top:1px solid #fff}
 .dv i{font-style:normal;font-size:13px;line-height:1;white-space:nowrap}.dv i.d{width:8px;height:8px;background:#fff;transform:rotate(45deg);font-size:0}
@@ -66,8 +66,6 @@ a.c:hover,a.c:focus-visible{background:#fff;color:#000;outline:none}a.c:hover .d
 var CARDS=[['character creator','Build, track and print a character.'],['character sheet','Black and white. Print at 100%.'],['rules','The full rulebook.'],['players reference','Everything a player needs at the table.'],['referee reference','Quick tables for the Referee.']];
 function $(i){return document.getElementById(i)}
 function get(){var h=(location.hash||'').slice(1);if(D[h])return h;try{var s=localStorage.getItem('bnb-setting');if(D[s])return s}catch(e){}return 'fantasy'}
-function fit(){var t=$('tag');t.style.fontSize='';var w=t.clientWidth,f=parseFloat(getComputedStyle(t).fontSize);while(t.scrollWidth>w&&f>8){f-=0.5;t.style.fontSize=f+'px'}}
-window.addEventListener('resize',fit);if(document.fonts){document.fonts.ready.then(fit);document.fonts.addEventListener('loadingdone',fit)}setTimeout(fit,400);
 function apply(k,save){var s=D[k],r=document.documentElement.style;
  r.setProperty('--h',s.h);r.setProperty('--l',s.l);r.setProperty('--b',s.b);r.setProperty('--tf',s.tf);
  $('title').innerHTML=s.title;$('tag').textContent=s.tag;
@@ -75,7 +73,7 @@ function apply(k,save){var s=D[k],r=document.documentElement.style;
  var hs=s.pdf.map(function(f){return '/pdfs/'+f}),hrefs=[s.creator].concat(hs.map(function(x){return x.slice(1)}));
  var L=document.querySelectorAll('a.c');for(var i=0;i<L.length;i++){L[i].setAttribute('href',i==0?s.creator:'pdfs/'+s.pdf[i-1]);L[i].querySelector('.d2').style.fontFamily=s.b}
  var B=document.querySelectorAll('.tabs button');for(var j=0;j<B.length;j++){B[j].setAttribute('aria-pressed',B[j].dataset.k===k?'true':'false')}
- document.title='Brain & Brawn: '+s.name+' Edition';fit();
+ document.title='Brain & Brawn: '+s.name+' Edition';
  if(save){try{localStorage.setItem('bnb-setting',k)}catch(e){}if(history.replaceState)history.replaceState(null,'','#'+k)}}
 var T=$('tabs');Object.keys(D).forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=D[k].name;b.style.fontFamily=D[k].h;b.style.textTransform=D[k].tf;b.onclick=function(){apply(k,true)};T.appendChild(b)});
 var CL=$('cards');CARDS.forEach(function(c){var li=document.createElement('li');li.innerHTML='<a class="c" href="#"><span class="t">'+c[0]+'</span><span class="d2">'+c[1]+'</span></a>';CL.appendChild(li)});
