@@ -1,0 +1,357 @@
+{
+ "skin": "victorian",
+ "title": "Brain & Brawn: Victorian",
+ "replace": [
+  [
+   "set in a world of swords, sorcery and dark places",
+   "set in a gaslit Victorian world of fog, shadows and things that should not be"
+  ],
+  [
+   "Gold, silver, favors, debts",
+   "Pounds, shillings, favors, debts"
+  ],
+  [
+   "a town, a keep, a camp, a hideout",
+   "a townhouse, a manor, a parish, a hideout"
+  ],
+  [
+   "A town, a keep, a camp, a hideout",
+   "A townhouse, a manor, a parish, a hideout"
+  ],
+  [
+   "a chapel, a mill, a watchtower",
+   "a chapel, an asylum, a lighthouse"
+  ],
+  [
+   "counted in gold pieces",
+   "counted in pounds"
+  ],
+  [
+   "Prices are in gold pieces.",
+   "Prices are in pounds."
+  ],
+  [
+   "everyone in town knows",
+   "everyone in the parish knows"
+  ],
+  [
+   "willpower and magic",
+   "willpower and the occult"
+  ],
+  [
+   "spell backlash",
+   "occult backlash"
+  ],
+  [
+   "mental or magical attack",
+   "mental or occult attack"
+  ],
+  [
+   "Swords, bows, tools, bare hands",
+   "Pistols, rifles, canes, bare hands"
+  ],
+  [
+   "Dagger, knife, sling",
+   "Knife, derringer, sword-cane"
+  ],
+  [
+   "Sword, axe, mace, spear",
+   "Revolver, saber, silver stake, club"
+  ],
+  [
+   ">Bow<",
+   ">Rifle<"
+  ],
+  [
+   "Crossbow. Reloading takes your action",
+   "Shotgun or blunderbuss. Reloading takes your action"
+  ],
+  [
+   "Greatsword, halberd, maul, heavy tool",
+   "Sledgehammer, boarding pike, heavy tool"
+  ],
+  [
+   "a sword (1d6)",
+   "a revolver (1d6)"
+  ],
+  [
+   "1d4 sword",
+   "1d4 revolver"
+  ],
+  [
+   "1d6 sword",
+   "1d6 revolver"
+  ],
+  [
+   "1d10 sword",
+   "1d10 revolver"
+  ],
+  [
+   ">Cap or helm<",
+   ">Hat or bowler<"
+  ],
+  [
+   ">Padded, leather or vest<",
+   ">Waistcoat or leather coat<"
+  ],
+  [
+   ">Chain or armored coat<",
+   ">Greatcoat or heavy cloak<"
+  ],
+  [
+   ">Plate<",
+   ">Iron plate<"
+  ],
+  [
+   ">Shield<",
+   ">Buckler<"
+  ],
+  [
+   ">Bracers or vambraces<",
+   ">Bracers or cuffs<"
+  ],
+  [
+   "a charm, symbol, hood or relic",
+   "a charm, locket, veil or relic"
+  ],
+  [
+   ">Charm, symbol, hood or relic<",
+   ">Charm, locket, veil or relic<"
+  ],
+  [
+   "cap 0/+1",
+   "hat 0/+1"
+  ],
+  [
+   "padded or leather 0/+1",
+   "leather coat 0/+1"
+  ],
+  [
+   "chain 0/+2",
+   "greatcoat 0/+2"
+  ],
+  [
+   "plate 0/+3",
+   "iron plate 0/+3"
+  ],
+  [
+   "shield 0/+1",
+   "buckler 0/+1"
+  ],
+  [
+   "Plate armor fills",
+   "Iron plate fills"
+  ],
+  [
+   "Helm, hat, hood, circlet",
+   "Top hat, bonnet, hood, veil"
+  ],
+  [
+   "Helm, hat, hood",
+   "Top hat, bonnet, hood, veil"
+  ],
+  [
+   "Armor, robes, cloak, vest",
+   "Coat, cloak, waistcoat, corset"
+  ],
+  [
+   "Weapons, shield, torch, tool, charm, anything you are holding",
+   "Weapons, buckler, lantern, cane, tool, anything you are holding"
+  ],
+  [
+   "Weapons, shield, torch, tool, anything you are holding",
+   "Weapons, buckler, lantern, cane, tool, anything you are holding"
+  ],
+  [
+   "Bracers, vambraces, a bangle",
+   "Bracers, cuffs, a bangle, a pocket watch"
+  ],
+  [
+   "Bracers, bangle",
+   "Bracers, cuffs, bangle"
+  ],
+  [
+   "(lantern, oil lamp)",
+   "(lantern, gas lamp)"
+  ],
+  [
+   "torches, rations, arrows, vials",
+   "candles, rations, bullets, vials"
+  ],
+  [
+   "(torches, rations, arrows)",
+   "(candles, rations, bullets)"
+  ],
+  [
+   ">Medic<",
+   ">Physician<"
+  ],
+  [
+   ">Mystic<",
+   ">Medium<"
+  ],
+  [
+   "Omens, strange lore, rituals",
+   "Séances, omens, strange lore"
+  ],
+  [
+   ">Counselor<",
+   ">Parson<"
+  ],
+  [
+   "Darkness, tunnels, stonework",
+   "Darkness, sewers, stonework"
+  ],
+  [
+   "(herbs, salve)",
+   "(smelling salts, bandages)"
+  ],
+  [
+   "They are magic, prayer, miracles or curses",
+   "They are the occult, prayer, séance or curses"
+  ],
+  [
+   "They might be magic, prayer or miracles",
+   "They might be the occult, prayer or séance"
+  ],
+  [
+   "a scroll, a ritual page, a sealed charm",
+   "a prayer card, a ritual page, a sealed charm"
+  ],
+  [
+   "a wand, a rod, a talisman",
+   "a dowsing rod, a rattle, a talisman"
+  ],
+  [
+   "a spellbook, a prayer book, a grimoire",
+   "a family Bible, a medical journal, a grimoire"
+  ],
+  [
+   "a scroll, ritual page or sealed charm",
+   "a prayer card, ritual page or sealed charm"
+  ],
+  [
+   "a wand, rod or talisman",
+   "a dowsing rod, rattle or talisman"
+  ],
+  [
+   "a spellbook, prayer book or grimoire",
+   "a family Bible, medical journal or grimoire"
+  ],
+  [
+   "rats, bats, bees",
+   "rats, bats, crows"
+  ],
+  [
+   "goblin, thug, pirate",
+   "cultist, thug, grave-robber"
+  ],
+  [
+   "ogre, troll",
+   "werewolf, brute"
+  ],
+  [
+   "wraith, banshee",
+   "ghost, banshee"
+  ],
+  [
+   "giant spider, mutant beast",
+   "vampire, giant wolf"
+  ],
+  [
+   "ghoul, infected",
+   "ghoul, plague victim"
+  ],
+  [
+   "Monsters, raiders, undead",
+   "Monsters, cultists, undead"
+  ],
+  [
+   "A pouch of coins",
+   "A pouch of sovereigns"
+  ],
+  [
+   "A heavy purse of coins",
+   "A heavy purse of sovereigns"
+  ],
+  [
+   "bundles, coins, vials",
+   "bundles, sovereigns, vials"
+  ],
+  [
+   "A magic item (Referee decides)",
+   "An occult relic (Referee decides)"
+  ],
+  [
+   "Vests, robes, wards, mail",
+   "Waistcoats, cloaks, hats, cuirasses"
+  ],
+  [
+   "Magic, prayer, miracles, curses",
+   "The occult, prayer, séance, curses"
+  ]
+ ],
+ "sheet_replace": [
+  [
+   "Light (dagger, sling)",
+   "Light (knife, derringer)"
+  ],
+  [
+   "Standard (sword, axe)",
+   "Standard (revolver, saber)"
+  ],
+  [
+   "<td>Bow</td>",
+   "<td>Rifle</td>"
+  ],
+  [
+   "Heavy ranged (crossbow)",
+   "Heavy ranged (shotgun)"
+  ],
+  [
+   "Two-hander (maul)",
+   "Two-hander (sledgehammer)"
+  ],
+  [
+   "Cap, helm",
+   "Hat, bonnet"
+  ],
+  [
+   "Chain, coat",
+   "Greatcoat"
+  ],
+  [
+   "Plate, frame",
+   "Iron plate"
+  ],
+  [
+   "<td>Shield</td>",
+   "<td>Buckler</td>"
+  ],
+  [
+   "Charm, hood or relic",
+   "Charm, locket or relic"
+  ],
+  [
+   "Magic, prayer or miracles.",
+   "The occult, prayer or séance."
+  ],
+  [
+   "(scroll)",
+   "(prayer card)"
+  ],
+  [
+   "(wand)",
+   "(rod)"
+  ],
+  [
+   "Prices use your setting&#8217;s money.",
+   "Prices are in pounds."
+  ],
+  [
+   "Plate fills Torso",
+   "Iron plate fills Torso"
+  ]
+ ],
+ "art_style": "stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the engraved look of Victorian penny-dreadful gothic horror illustrations and tabletop RPG rulebooks. White background, no text, no border."
+}

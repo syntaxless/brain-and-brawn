@@ -1,0 +1,108 @@
+{
+ "head": [
+  "Rye",
+  "rye.woff2"
+ ],
+ "label": [
+  "Sancreek",
+  "sancreek.woff2"
+ ],
+ "body": [
+  "Special Elite",
+  "elite.woff2"
+ ],
+ "transform": "capitalize",
+ "cur": "dollars",
+ "key": "bnb-western-v1",
+ "edition": "Western Edition",
+ "svg": "w/p-sheet-composite.svg",
+ "page2": "western-page2.png",
+ "orn": "content:\"\\2605\";position:absolute;top:50%;font:400 12px/1 sans-serif;color:#fff;transform:translateY(-50%)",
+ "app_replace": [
+  [
+   "Light weapon (dagger, knife, sling)",
+   "Light weapon (knife, derringer, hatchet)"
+  ],
+  [
+   "Standard weapon (sword, axe, mace, spear)",
+   "Standard weapon (revolver, saber, hatchet, club)"
+  ],
+  [
+   "[\"Bow\",20",
+   "[\"Rifle or bow\",20"
+  ],
+  [
+   "Cap or helm",
+   "Hat or cap"
+  ],
+  [
+   "Chain or armored coat",
+   "Duster or heavy coat"
+  ],
+  [
+   "[\"Plate\",450",
+   "[\"Iron plate\",450"
+  ],
+  [
+   "[\"Shield\",50",
+   "[\"Skillet\",50"
+  ],
+  [
+   "Bracers or vambraces",
+   "Bracers or cuffs"
+  ],
+  [
+   "Charm, symbol, hood or relic",
+   "Charm, badge, hat or keepsake"
+  ],
+  [
+   "(herbs, salve)",
+   "(bandages, whiskey)"
+  ],
+  [
+   "(tea, tonic)",
+   "(coffee, tobacco)"
+  ],
+  [
+   "[\"Pack animal\",50",
+   "[\"Horse or mule\",50"
+  ],
+  [
+   "Magic, prayer or miracles.",
+   "Prayer, hexes or miracles."
+  ],
+  [
+   "[\"Thief\"",
+   "[\"Outlaw\""
+  ],
+  [
+   "[\"Medic\"",
+   "[\"Doc\""
+  ],
+  [
+   "[\"Hunter\"",
+   "[\"Tracker\""
+  ],
+  [
+   "[\"Sailor\",\"Navigation, ships, ropes, weather\",\"50 ft of rope\"]",
+   "[\"Rancher\",\"Riding, roping, herds, weather\",\"50 ft of rope\"]"
+  ],
+  [
+   "\"Mystic\",\"Omens, strange lore, rituals\"",
+   "\"Preacher\",\"Scripture, omens, strange lore\""
+  ],
+  [
+   "[\"Smith\",\"Metalwork, locks, repair\",\"A heavy tool (as a mace)\"]",
+   "[\"Blacksmith\",\"Metalwork, horseshoes, repair\",\"A heavy hammer (as a club)\"]"
+  ],
+  [
+   "Loaded dice, fine clothes",
+   "Marked cards, fine clothes"
+  ],
+  [
+   "\"A shield\"",
+   "\"A vest\""
+  ]
+ ],
+ "dv": ".dv i{width:auto;height:auto;background:none;transform:none;font-style:normal;font-size:13px;line-height:1;color:#fff;letter-spacing:.05em}.dv i::before{content:\"\\2605\"}"
+}

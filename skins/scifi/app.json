@@ -1,0 +1,109 @@
+{
+ "head": [
+  "Orbitron",
+  "orbitron.woff2"
+ ],
+ "label": [
+  "Rajdhani",
+  "rajdhani.woff2"
+ ],
+ "body": [
+  "Share Tech Mono",
+  "sharetech.woff2"
+ ],
+ "transform": "uppercase",
+ "cur": "credits",
+ "key": "bnb-scifi-v1",
+ "edition": "Sci-Fi Edition",
+ "svg": "ws/p-sheet-composite.svg",
+ "page2": "scifi-page2.png",
+ "orn": "content:\"///\";position:absolute;top:50%;font:700 12px/1 Rajdhani,sans-serif;color:#fff;transform:translateY(-50%)",
+ "app_replace": [
+  [
+   "Light weapon (dagger, knife, sling)",
+   "Light weapon (knife, stun baton, holdout pistol)"
+  ],
+  [
+   "Standard weapon (sword, axe, mace, spear)",
+   "Standard weapon (blaster pistol, laser pistol, vibro-blade)"
+  ],
+  [
+   "[\"Bow\",20",
+   "[\"Carbine\",20"
+  ],
+  [
+   "Cap or helm",
+   "Helmet"
+  ],
+  [
+   "Padded, leather or vest",
+   "Padded weave or vest"
+  ],
+  [
+   "Chain or armored coat",
+   "Armor weave or coat"
+  ],
+  [
+   "[\"Plate\",450",
+   "[\"Powered frame\",450"
+  ],
+  [
+   "[\"Shield\",50",
+   "[\"Riot shield\",50"
+  ],
+  [
+   "Bracers or vambraces",
+   "Bracers or gauntlets"
+  ],
+  [
+   "Charm, symbol, hood or relic",
+   "Implant, visor, module or keepsake"
+  ],
+  [
+   "(lantern, oil lamp)",
+   "(lantern, battery lamp)"
+  ],
+  [
+   "[\"Lockpicks\",20",
+   "[\"Hacking kit\",20"
+  ],
+  [
+   "(herbs, salve)",
+   "(medkit, stims)"
+  ],
+  [
+   "(tea, tonic)",
+   "(tea, tranquilizer)"
+  ],
+  [
+   "[\"Pack animal\",50",
+   "[\"Cargo drone\",50"
+  ],
+  [
+   "Magic, prayer or miracles.",
+   "Tech, implants or psionics."
+  ],
+  [
+   "Sneaking, locks, pockets, traps",
+   "Sneaking, locks, pockets, hacking"
+  ],
+  [
+   "\"Lockpicks\"]",
+   "\"Hacking kit\"]"
+  ],
+  [
+   "[\"Sailor\",\"Navigation, ships, ropes, weather\",\"50 ft of rope\"]",
+   "[\"Pilot\",\"Navigation, ships, vehicles, systems\",\"50 ft of cable\"]"
+  ],
+  [
+   "[\"Smith\",\"Metalwork, locks, repair\",\"A heavy tool (as a mace)\"]",
+   "[\"Mechanic\",\"Metalwork, machines, repair\",\"A heavy tool (as a club)\"]"
+  ],
+  [
+   "\"A shield\"",
+   "\"A riot shield\""
+  ]
+ ],
+ "css": ".bar{font-size:clamp(17px,5vw,23px)!important}h1.title{font-size:clamp(30px,8.5vw,44px)!important}.bar .aux{font-size:10px}",
+ "dv": ".dv i{width:auto;height:auto;background:none;transform:none;font-style:normal;font-size:13px;line-height:1;color:#fff;letter-spacing:.05em}.dv i::before{content:\"///\"}"
+}

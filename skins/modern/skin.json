@@ -1,0 +1,437 @@
+{
+ "skin": "modern",
+ "title": "Brain & Brawn: Modern",
+ "replace": [
+  [
+   "set in a world of swords, sorcery and dark places",
+   "set in the modern day, in cities, back roads and places nobody should go"
+  ],
+  [
+   "Gold, silver, favors, debts",
+   "Cash, favors, credit, debts"
+  ],
+  [
+   "a town, a keep, a camp, a hideout",
+   "an apartment, a warehouse, a safehouse, a hideout"
+  ],
+  [
+   "A town, a keep, a camp, a hideout",
+   "An apartment, a warehouse, a safehouse, a hideout"
+  ],
+  [
+   "a chapel, a mill, a watchtower",
+   "a church, a laundromat, a water tower"
+  ],
+  [
+   "counted in gold pieces",
+   "counted in dollars"
+  ],
+  [
+   "Prices are in gold pieces.",
+   "Prices are in dollars."
+  ],
+  [
+   "willpower and magic",
+   "willpower and strange gifts"
+  ],
+  [
+   "spell backlash",
+   "psychic backlash"
+  ],
+  [
+   "mental or magical attack",
+   "mental or supernatural attack"
+  ],
+  [
+   "Swords, bows, tools, bare hands",
+   "Pistols, rifles, tools, bare hands"
+  ],
+  [
+   "Dagger, knife, sling",
+   "Knife, taser, pocket pistol"
+  ],
+  [
+   "Sword, axe, mace, spear",
+   "Pistol, revolver, machete, bat"
+  ],
+  [
+   ">Bow<",
+   ">Rifle<"
+  ],
+  [
+   "Crossbow. Reloading takes your action",
+   "Shotgun or hunting rifle. Reloading takes your action"
+  ],
+  [
+   "Greatsword, halberd, maul, heavy tool",
+   "Sledgehammer, fire axe, heavy tool"
+  ],
+  [
+   "a sword (1d6)",
+   "a pistol (1d6)"
+  ],
+  [
+   "1d4 sword",
+   "1d4 pistol"
+  ],
+  [
+   "1d6 sword",
+   "1d6 pistol"
+  ],
+  [
+   "1d10 sword",
+   "1d10 pistol"
+  ],
+  [
+   ">Cap or helm<",
+   ">Cap or helmet<"
+  ],
+  [
+   ">Padded, leather or vest<",
+   ">Leather jacket or vest<"
+  ],
+  [
+   ">Chain or armored coat<",
+   ">Kevlar vest or heavy coat<"
+  ],
+  [
+   ">Plate<",
+   ">Riot gear<"
+  ],
+  [
+   ">Shield<",
+   ">Riot shield<"
+  ],
+  [
+   ">Bracers or vambraces<",
+   ">Wristguards or gloves<"
+  ],
+  [
+   "a charm, symbol, hood or relic",
+   "a charm, badge, hoodie or keepsake"
+  ],
+  [
+   ">Charm, symbol, hood or relic<",
+   ">Charm, badge, hoodie or keepsake<"
+  ],
+  [
+   "cap 0/+1",
+   "cap 0/+1"
+  ],
+  [
+   "padded or leather 0/+1",
+   "leather jacket 0/+1"
+  ],
+  [
+   "chain 0/+2",
+   "kevlar 0/+2"
+  ],
+  [
+   "plate 0/+3",
+   "riot gear 0/+3"
+  ],
+  [
+   "shield 0/+1",
+   "riot shield 0/+1"
+  ],
+  [
+   "Plate armor fills",
+   "Riot gear fills"
+  ],
+  [
+   "Helm, hat, hood, circlet",
+   "Cap, hat, hood, sunglasses"
+  ],
+  [
+   "Helm, hat, hood",
+   "Cap, hat, hood, sunglasses"
+  ],
+  [
+   "Armor, robes, cloak, vest",
+   "Jacket, vest, hoodie, coat"
+  ],
+  [
+   "Weapons, shield, torch, tool, charm, anything you are holding",
+   "Weapons, shield, flashlight, tool, phone, anything you are holding"
+  ],
+  [
+   "Weapons, shield, torch, tool, anything you are holding",
+   "Weapons, shield, flashlight, tool, anything you are holding"
+  ],
+  [
+   "Bracers, vambraces, a bangle",
+   "Wristguards, a bangle, a smartwatch"
+  ],
+  [
+   "Bracers, bangle",
+   "Wristguards, bangle, smartwatch"
+  ],
+  [
+   "(torch, candle)",
+   "(flashlight, lighter)"
+  ],
+  [
+   "(torches, flares)",
+   "(flares, candles)"
+  ],
+  [
+   "(lantern, oil lamp)",
+   "(lantern, work light)"
+  ],
+  [
+   "torches, rations, arrows, vials",
+   "flares, rations, ammo, bottles"
+  ],
+  [
+   "(torches, rations, arrows)",
+   "(flares, rations, ammo)"
+  ],
+  [
+   ">Sailor<",
+   ">Driver<"
+  ],
+  [
+   "Navigation, ships, ropes, weather",
+   "Driving, maps, vehicles, traffic"
+  ],
+  [
+   "50 ft of rope",
+   "A toolkit"
+  ],
+  [
+   ">Smith<",
+   ">Mechanic<"
+  ],
+  [
+   "Metalwork, locks, repair",
+   "Metalwork, engines, repair"
+  ],
+  [
+   "A heavy tool (as a mace)",
+   "A heavy tool (as a club)"
+  ],
+  [
+   "Rites, comfort, talking people down",
+   "Therapy, comfort, talking people down"
+  ],
+  [
+   "(herbs, salve)",
+   "(first-aid kit, painkillers)"
+  ],
+  [
+   "(tea, tonic)",
+   "(coffee, cigarettes)"
+  ],
+  [
+   "Needs a pack animal or a team",
+   "Needs a driver and gas"
+  ],
+  [
+   "Pack animal",
+   "Car"
+  ],
+  [
+   "Cart or wagon",
+   "Van"
+  ],
+  [
+   "Containers, mules and stashes",
+   "Containers, cars and stashes"
+  ],
+  [
+   "They are magic, prayer, miracles or curses",
+   "They are tech, tradecraft, strange gifts or curses"
+  ],
+  [
+   "They might be magic, prayer or miracles",
+   "They might be tech, tradecraft or strange gifts"
+  ],
+  [
+   "a scroll, a ritual page, a sealed charm",
+   "a burner phone, a flash drive, a sealed envelope"
+  ],
+  [
+   "a wand, a rod, a talisman",
+   "a scanner, a radio, a talisman"
+  ],
+  [
+   "a spellbook, a prayer book, a grimoire",
+   "a laptop, a case file, a journal"
+  ],
+  [
+   "a scroll, ritual page or sealed charm",
+   "a burner phone, flash drive or sealed envelope"
+  ],
+  [
+   "a wand, rod or talisman",
+   "a scanner, radio or talisman"
+  ],
+  [
+   "a spellbook, prayer book or grimoire",
+   "a laptop, case file or journal"
+  ],
+  [
+   "(holy symbol, rod, flute)",
+   "(badge, baton, megaphone)"
+  ],
+  [
+   "(symbol, rod)",
+   "(badge, baton)"
+  ],
+  [
+   "relic staff, ritual drum",
+   "bullhorn, boombox"
+  ],
+  [
+   "relic staff, both hands",
+   "bullhorn, both hands"
+  ],
+  [
+   "goblin, thug, pirate",
+   "thug, gangster, smuggler"
+  ],
+  [
+   "skeleton, automaton",
+   "drone, animatronic"
+  ],
+  [
+   "ogre, troll",
+   "bruiser, enforcer"
+  ],
+  [
+   "wraith, banshee",
+   "ghost, poltergeist"
+  ],
+  [
+   "A crypt or storeroom of mindless guardians",
+   "A basement or storeroom of mindless guardians"
+  ],
+  [
+   "Monsters, raiders, undead",
+   "Monsters, criminals, cultists"
+  ],
+  [
+   "Silver candlesticks",
+   "Stolen watches"
+  ],
+  [
+   "A bag of gems",
+   "A bag of diamonds"
+  ],
+  [
+   "A magic item (Referee decides)",
+   "A strange artifact (Referee decides)"
+  ],
+  [
+   "finds a hoard",
+   "finds a stash"
+  ],
+  [
+   "Coins are free up to 1,000",
+   "Cash is free up to 1,000"
+  ],
+  [
+   "each 1,000 coins",
+   "each 1,000 dollars"
+  ],
+  [
+   "bundles, coins, vials",
+   "bundles, cash, bottles"
+  ],
+  [
+   "A pouch of coins",
+   "A wad of cash"
+  ],
+  [
+   "A heavy purse of coins",
+   "A fat envelope of cash"
+  ],
+  [
+   "Vests, robes, wards, mail",
+   "Vests, jackets, shields, helmets"
+  ],
+  [
+   "Magic, prayer, miracles, curses",
+   "Tech, tradecraft, strange gifts, curses"
+  ],
+  [
+   "A painted tapestry",
+   "A stolen painting"
+  ],
+  [
+   "A jeweled idol",
+   "A jeweled necklace"
+  ],
+  [
+   "a rope or cable bridge",
+   "a catwalk"
+  ]
+ ],
+ "sheet_replace": [
+  [
+   "Light (dagger, sling)",
+   "Light (knife, taser)"
+  ],
+  [
+   "Standard (sword, axe)",
+   "Standard (pistol, machete)"
+  ],
+  [
+   "<td>Bow</td>",
+   "<td>Rifle</td>"
+  ],
+  [
+   "Heavy ranged (crossbow)",
+   "Heavy ranged (shotgun)"
+  ],
+  [
+   "Two-hander (maul)",
+   "Two-hander (sledgehammer)"
+  ],
+  [
+   "Cap, helm",
+   "Cap, helmet"
+  ],
+  [
+   "Chain, coat",
+   "Kevlar, coat"
+  ],
+  [
+   "Plate, frame",
+   "Riot gear"
+  ],
+  [
+   "<td>Shield</td>",
+   "<td>Riot shield</td>"
+  ],
+  [
+   "Charm, hood or relic",
+   "Charm, hoodie or keepsake"
+  ],
+  [
+   "Magic, prayer or miracles.",
+   "Tech, tradecraft or strange gifts."
+  ],
+  [
+   "(scroll)",
+   "(flash drive)"
+  ],
+  [
+   "(wand)",
+   "(scanner)"
+  ],
+  [
+   "Prices use your setting&#8217;s money.",
+   "Prices are in dollars."
+  ],
+  [
+   "pack animal +4",
+   "car +4"
+  ],
+  [
+   "Plate fills Torso",
+   "Riot gear fills Torso"
+  ]
+ ],
+ "art_style": "stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty hand-inked look of 1980s urban-horror comics and tabletop RPG rulebooks. White background, no text, no border."
+}

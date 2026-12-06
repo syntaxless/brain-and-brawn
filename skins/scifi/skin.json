@@ -292,7 +292,7 @@
   ],
   [
    "ogre, troll",
-   "ogre, cyborg"
+   "bruiser, cyborg"
   ],
   [
    "wraith, banshee",
@@ -353,6 +353,70 @@
   [
    "Magic, prayer, miracles, curses",
    "Tech, implants, psionics, curses"
+  ],
+  [
+   "Containers, mules and stashes",
+   "Containers, drones and stashes"
+  ],
+  [
+   "Cart or wagon",
+   "Cargo sled"
+  ],
+  [
+   "Needs a cargo drone or an engine",
+   "Needs a cargo drone or a tug"
+  ],
+  [
+   "when you leave the road",
+   "when you leave the ship"
+  ],
+  [
+   "A pick and a lamp",
+   "A cutter and a glow-lamp"
+  ],
+  [
+   "Darkness, tunnels, stonework",
+   "Darkness, tunnels, hull work"
+  ],
+  [
+   "(holy symbol, rod, flute)",
+   "(emitter, rod, tuning fork)"
+  ],
+  [
+   "(symbol, rod)",
+   "(emitter, rod)"
+  ],
+  [
+   "relic staff, ritual drum",
+   "psi staff, resonance drum"
+  ],
+  [
+   "relic staff, both hands",
+   "psi staff, both hands"
+  ],
+  [
+   "a rope or cable bridge",
+   "a cable bridge"
+  ],
+  [
+   "(a chapel, a depot, a research station)",
+   "(a hangar, a depot, a research station)"
+  ],
+  [
+   "has slipped into a sinkhole",
+   "has dropped into a crater"
+  ],
+  [
+   "A painted tapestry",
+   "A sealed art crate"
+  ],
+  [
+   "A jeweled idol",
+   "An alien idol"
+  ],
+  [
+   "a puzzle, a talker, a shrine",
+   "a puzzle, a talker, an alien relic"
   ]
  ],
  "sheet_replace": [
