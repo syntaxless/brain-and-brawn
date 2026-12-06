@@ -130,8 +130,8 @@ details>summary::-webkit-details-marker{display:none}
   <details id="idDetails" open>
     <summary class="bar fold"><span>character</span><span class="aux" id="idToggle">tap to fold</span></summary>
     <div class="bd">
-      <div class="row" style="align-items:flex-start;flex-wrap:nowrap;gap:12px">
-        <div style="flex:none">
+      <div class="row" style="flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:12px">
+        <div style="flex:none;width:150px">
           <div class="portrait" id="portrait"></div>
           <div class="row" style="margin-top:6px;gap:6px">
             <button class="btn alt sm" id="portBtn" style="flex:1">Portrait</button>
@@ -140,7 +140,8 @@ details>summary::-webkit-details-marker{display:none}
           <input type="file" id="portFile" accept="image/*" hidden>
         </div>
         <div style="flex:1;min-width:0">
-          <div class="grid2">
+          <div><label class="f">Name</label><input type="text" data-k="name"></div>
+          <div class="grid2" style="margin-top:8px">
             <div><label class="f">Race</label><input type="text" data-k="race"></div>
             <div><label class="f">Background</label><input type="text" data-k="bg"></div>
           </div>
@@ -151,9 +152,6 @@ details>summary::-webkit-details-marker{display:none}
             <div><label class="f">Weight</label><input type="text" data-k="weight"></div>
             <div><label class="f">Eyes</label><input type="text" data-k="eyes"></div>
             <div><label class="f">Hair</label><input type="text" data-k="hair"></div>
-          </div>
-          <div style="margin-top:8px"><label class="f">Name</label><input type="text" data-k="name"></div>
-          <div class="grid3" style="margin-top:8px">
             <div style="grid-column:1/-1"><label class="f">Wealth</label>
               <div class="step" style="justify-content:flex-start;max-width:200px"><button data-gold="-10">−</button><input type="number" inputmode="numeric" data-k="gold" style="text-align:center"><button data-gold="10">+</button></div>
             </div>
