@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brain &amp; Brawn</title>
 <meta name="theme-color" content="#000000">
-<meta name="description" content="A rules-lite game for epic encounters. No classes, no levels, one die. Fantasy, Western and Sci-Fi editions.">
+<meta name="description" content="A rules-lite game for epic encounters. No classes, no levels, one die. Fantasy, Western, Sci-Fi, Modern and Victorian editions.">
 <meta property="og:title" content="Brain &amp; Brawn">
 <meta property="og:description" content="A rules-lite game for epic encounters. No classes, no levels, one die.">
 <meta property="og:image" content="https://brainandbrawn.itschefff.com/icons/og-image.png">
@@ -21,6 +21,12 @@
 @font-face{font-family:'Orbitron';src:url(fonts/orbitron.woff2) format('woff2')}
 @font-face{font-family:'Rajdhani';src:url(fonts/rajdhani.woff2) format('woff2')}
 @font-face{font-family:'Share Tech Mono';src:url(fonts/sharetech.woff2) format('woff2')}
+@font-face{font-family:'Bebas Neue';src:url(fonts/bebas.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';src:url(fonts/barlow.woff2) format('woff2')}
+@font-face{font-family:'Courier Prime';src:url(fonts/courier.woff2) format('woff2')}
+@font-face{font-family:'Pirata One';src:url(fonts/pirata.woff2) format('woff2')}
+@font-face{font-family:'Cinzel';src:url(fonts/cinzel.woff2) format('woff2')}
+@font-face{font-family:'IM Fell English';src:url(fonts/fellen.woff2) format('woff2')}
 *{box-sizing:border-box}html{background:#000}
 :root{--h:'Trade Winds',serif;--l:'IM Fell English SC',serif;--b:'Special Elite',monospace;--tf:lowercase}
 body{margin:0;background:#000;color:#fff;font:400 17px/1.5 var(--b);-webkit-text-size-adjust:100%}
@@ -32,9 +38,9 @@ h1{font:400 clamp(44px,13vw,78px)/.98 var(--h);text-transform:var(--tf);text-ali
 .dv{display:flex;align-items:center;gap:10px;margin:0 0 24px}.dv::before,.dv::after{content:"";flex:1;border-top:1px solid #fff}
 .dv i{font-style:normal;font-size:13px;line-height:1;white-space:nowrap}.dv i.d{width:8px;height:8px;background:#fff;transform:rotate(45deg);font-size:0}
 .pick{font:400 14px var(--l);letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:0 0 10px;color:#bbb}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 26px}
+.tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:0 0 26px}
 .tabs button{appearance:none;background:#000;color:#fff;border:2px solid #fff;padding:12px 4px 10px;cursor:pointer;font-size:clamp(15px,4.6vw,20px);line-height:1.1}
-.tabs button[aria-pressed=true]{background:#fff;color:#000}
+.tabs button{grid-column:span 2}.tabs button:nth-child(n+4){grid-column:span 3}.tabs button[aria-pressed=true]{background:#fff;color:#000}
 .tabs button:focus-visible{outline:2px dashed #fff;outline-offset:3px}
 ul{list-style:none;margin:0;padding:0}li{margin:0 0 14px}
 a.c{display:block;color:#fff;text-decoration:none;border:2px solid #fff;padding:15px 18px 13px}
@@ -57,7 +63,7 @@ a.c:hover,a.c:focus-visible{background:#fff;color:#000;outline:none}a.c:hover .d
 <p class="note">The rules and numbers are identical in every setting. Only the names, the gear and the look change.</p>
 </main>
 <noscript><p class="note"><a style="color:#fff" href="character-creator/">Character creator</a> · <a style="color:#fff" href="pdfs/Brain-and-Brawn-Fantasy-Rules.pdf">Rules</a></p></noscript>
-<script>var D={"fantasy": {"name": "Fantasy", "h": "'Trade Winds',serif", "l": "'IM Fell English SC',serif", "b": "'Special Elite',monospace", "tf": "lowercase", "orn": "d", "title": "brain &amp; brawn", "tag": "A Rules-Lite Fantasy Setting for Epic Encounters", "blurb": "Swords, sorcery and dark places.", "edition": "Fantasy Edition", "creator": "/character-creator/", "pdf": ["Brain-and-Brawn-Fantasy-Character-Sheet.pdf", "Brain-and-Brawn-Fantasy-Rules.pdf", "Brain-and-Brawn-Fantasy-Players-Reference.pdf"]}, "western": {"name": "Western", "h": "'Rye',serif", "l": "'Sancreek',serif", "b": "'Special Elite',monospace", "tf": "capitalize", "orn": "&#9733;", "title": "Brain &amp; Brawn", "tag": "A Rules-Lite Western Setting for Epic Encounters", "blurb": "Dust, revolvers and hexes on the frontier.", "edition": "Western Edition", "creator": "/character-creator/western/", "pdf": ["Brain-and-Brawn-Western-Character-Sheet.pdf", "Brain-and-Brawn-Western-Rules.pdf", "Brain-and-Brawn-Western-Players-Reference.pdf"]}, "scifi": {"name": "Sci-Fi", "h": "'Orbitron',sans-serif", "l": "'Rajdhani',sans-serif", "b": "'Share Tech Mono',monospace", "tf": "uppercase", "orn": "///", "title": "Brain &amp; Brawn", "tag": "A Rules-Lite Sci-Fi Setting for Epic Encounters", "blurb": "Blasters, stations and strange signals.", "edition": "Sci-Fi Edition", "creator": "/character-creator/scifi/", "pdf": ["Brain-and-Brawn-SciFi-Character-Sheet.pdf", "Brain-and-Brawn-SciFi-Rules.pdf", "Brain-and-Brawn-SciFi-Players-Reference.pdf"]}};
+<script>var D={"fantasy": {"name": "Fantasy", "h": "'Trade Winds',serif", "l": "'IM Fell English SC',serif", "b": "'Special Elite',monospace", "tf": "lowercase", "orn": "d", "title": "brain &amp; brawn", "tag": "A Rules-Lite Fantasy Setting for Epic Encounters", "blurb": "Swords, sorcery and dark places.", "edition": "Fantasy Edition", "creator": "/character-creator/", "pdf": ["Brain-and-Brawn-Fantasy-Character-Sheet.pdf", "Brain-and-Brawn-Fantasy-Rules.pdf", "Brain-and-Brawn-Fantasy-Players-Reference.pdf"]}, "western": {"name": "Western", "h": "'Rye',serif", "l": "'Sancreek',serif", "b": "'Special Elite',monospace", "tf": "capitalize", "orn": "&#9733;", "title": "Brain &amp; Brawn", "tag": "A Rules-Lite Western Setting for Epic Encounters", "blurb": "Dust, revolvers and hexes on the frontier.", "edition": "Western Edition", "creator": "/character-creator/western/", "pdf": ["Brain-and-Brawn-Western-Character-Sheet.pdf", "Brain-and-Brawn-Western-Rules.pdf", "Brain-and-Brawn-Western-Players-Reference.pdf"]}, "scifi": {"name": "Sci-Fi", "h": "'Orbitron',sans-serif", "l": "'Rajdhani',sans-serif", "b": "'Share Tech Mono',monospace", "tf": "uppercase", "orn": "///", "title": "Brain &amp; Brawn", "tag": "A Rules-Lite Sci-Fi Setting for Epic Encounters", "blurb": "Blasters, stations and strange signals.", "edition": "Sci-Fi Edition", "creator": "/character-creator/scifi/", "pdf": ["Brain-and-Brawn-SciFi-Character-Sheet.pdf", "Brain-and-Brawn-SciFi-Rules.pdf", "Brain-and-Brawn-SciFi-Players-Reference.pdf"]}, "modern": {"name": "Modern", "h": "'Bebas Neue',sans-serif", "l": "'Barlow Condensed',sans-serif", "b": "'Courier Prime',monospace", "tf": "uppercase", "orn": "&#9632;", "title": "Brain &amp; Brawn", "tag": "A Rules-Lite Modern Setting for Epic Encounters", "blurb": "Dark streets and things that should not exist.", "edition": "Modern Edition", "creator": "/character-creator/modern/", "pdf": ["Brain-and-Brawn-Modern-Character-Sheet.pdf", "Brain-and-Brawn-Modern-Rules.pdf", "Brain-and-Brawn-Modern-Players-Reference.pdf"]}, "victorian": {"name": "Victorian", "h": "'Pirata One',serif", "l": "'Cinzel',serif", "b": "'IM Fell English',serif", "tf": "capitalize", "orn": "&#10022;", "title": "Brain &amp; Brawn", "tag": "A Rules-Lite Victorian Setting for Epic Encounters", "blurb": "Fog, gaslight, vampires and werewolves.", "edition": "Victorian Edition", "creator": "/character-creator/victorian/", "pdf": ["Brain-and-Brawn-Victorian-Character-Sheet.pdf", "Brain-and-Brawn-Victorian-Rules.pdf", "Brain-and-Brawn-Victorian-Players-Reference.pdf"]}};
 var CARDS=[['character creator','Build, track and print a character.'],['character sheet','Black and white. Print at 100%.'],['rules','The full rulebook.'],['players reference','Everything a player needs at the table.']];
 function $(i){return document.getElementById(i)}
 function get(){var h=(location.hash||'').slice(1);if(D[h])return h;try{var s=localStorage.getItem('bnb-setting');if(D[s])return s}catch(e){}return 'fantasy'}
