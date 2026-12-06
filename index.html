@@ -53,7 +53,6 @@ a.c:hover,a.c:focus-visible{background:#fff;color:#000;outline:none}a.c:hover .d
 <body>
 <main>
 <h1 id="title">brain &amp; brawn</h1>
-<p class="sub" id="ed">Fantasy Edition</p>
 <p class="tag" id="tag"></p>
 <p class="rules">No classes. No levels. <strong>One die.</strong></p>
 <div class="dv"><i id="orn" class="d"></i></div>
@@ -71,7 +70,7 @@ function fit(){var t=$('tag');t.style.fontSize='';var w=t.clientWidth,f=parseFlo
 window.addEventListener('resize',fit);if(document.fonts){document.fonts.ready.then(fit);document.fonts.addEventListener('loadingdone',fit)}setTimeout(fit,400);
 function apply(k,save){var s=D[k],r=document.documentElement.style;
  r.setProperty('--h',s.h);r.setProperty('--l',s.l);r.setProperty('--b',s.b);r.setProperty('--tf',s.tf);
- $('title').innerHTML=s.title;$('ed').textContent=s.edition;$('tag').textContent=s.tag;
+ $('title').innerHTML=s.title;$('tag').textContent=s.tag;
  var o=$('orn');o.className=s.orn==='d'?'d':'';o.innerHTML=s.orn==='d'?'':s.orn;
  var hs=['/pdfs/'+s.pdf[0],'/pdfs/'+s.pdf[1],'/pdfs/'+s.pdf[2]],hrefs=[s.creator].concat(hs.map(function(x){return x.slice(1)}));
  var L=document.querySelectorAll('a.c');for(var i=0;i<L.length;i++){L[i].setAttribute('href',i==0?s.creator:'pdfs/'+s.pdf[i-1]);L[i].querySelector('.d2').style.fontFamily=s.b}
