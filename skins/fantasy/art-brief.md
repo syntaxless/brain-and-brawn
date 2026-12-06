@@ -9,7 +9,7 @@ Every image below is already placed in the PDFs at exactly this pixel size, so a
 | cover.png | 1229 × 1280 | 0.96:1 | Rules PDF cover, large centre panel |
 | heroes.png | 1618 × 971 | 1.67:1 | Rules, section 'What Is Brain & Brawn?' |
 | portraits.png | 1598 × 698 | 2.29:1 | Rules, section 'Making a Character' |
-| referee.png | 1619 × 960 | 1.69:1 | Rules, section 'Running the Game' |
+| steward.png | 1619 × 960 | 1.69:1 | Rules, section 'Running the Game' |
 | fight.png | 2172 × 315 | 6.90:1 | Rules, 'Combat' banner (very wide and short) |
 | loot.png | 2172 × 493 | 4.41:1 | Rules, 'Gear and Treasure' banner (wide) |
 | qbanner.png | 2172 × 340 | 6.39:1 | Players Reference, top banner (very wide and short) |
@@ -36,8 +36,8 @@ Four framed character portraits in a row, each in its own thin rectangular borde
 
 **GPT notes:** Ask GPT for a 3:2 landscape image (1536x1024) with the subject centered and at least 10% empty margin on every side, then crop to 1598x698. Pure white background (#FFFFFF), black ink only, no gray wash, no color, no text or lettering, no frame. Redo it if any of those appear.
 
-### referee.png (1619 × 960 px)
-A hooded Referee hiding behind a three-panel screen decorated with occult sigils, only the glowing eyes and two gripping hands showing over the top. A melting candle, a heap of skulls and scattered polyhedral dice on the table in front. Style: stark black-and-white pen-and-ink woodcut illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty engraved look of classic fantasy rulebook art. White background, no text, no border.
+### steward.png (1619 × 960 px)
+A hooded Steward hiding behind a three-panel screen decorated with occult sigils, only the glowing eyes and two gripping hands showing over the top. A melting candle, a heap of skulls and scattered polyhedral dice on the table in front. Style: stark black-and-white pen-and-ink woodcut illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty engraved look of classic fantasy rulebook art. White background, no text, no border.
 
 **GPT notes:** Ask GPT for a 3:2 landscape image (1536x1024); it is resized to 1619x960, so keep key detail off the outer 5%. Pure white background (#FFFFFF), black ink only, no gray wash, no color, no text or lettering, no frame. Redo it if any of those appear.
 

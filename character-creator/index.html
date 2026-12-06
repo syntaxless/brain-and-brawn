@@ -233,7 +233,7 @@ details>summary::-webkit-details-marker{display:none}
     </div>
     <div class="row" style="margin-top:10px"><button class="btn" id="rollBtn" style="flex:1">Roll 1d20</button></div>
     <div class="result" id="rollOut" hidden></div>
-    <div class="hint" style="margin-top:8px">Against a foe, the DC is its Brain Defense (mental) or Brawn Defense (physical). You never roll to defend: the Referee rolls for foes.</div>
+    <div class="hint" style="margin-top:8px">Against a foe, the DC is its Brain Defense (mental) or Brawn Defense (physical). You never roll to defend: the Steward rolls for foes.</div>
 
     <div class="row" style="margin-top:12px;border-top:2px solid #fff;padding-top:10px">
       <span class="f" style="margin:0;font:400 12px 'IM Fell English SC',serif;letter-spacing:.07em;text-transform:uppercase">Damage</span>
@@ -718,7 +718,7 @@ document.getElementById("restCamp").onclick=function(){
     var lost=maxOf(p)-curOf(p);var back=Math.ceil(lost/2);setCur(p,curOf(p)+back);
     msg.push(POOL[p].name+" +"+back);
   });
-  changed();restNote("Camp: "+msg.join(", ")+". The Referee rolls for wanderers.");
+  changed();restNote("Camp: "+msg.join(", ")+". The Steward rolls for wanderers.");
 };
 document.getElementById("restSafe").onclick=function(){
   S.cur.health=null;S.cur.nerve=null;S.breath=false;changed();restNote("Safe rest: Brain and Brawn are full, and Catch Your Breath is ready again.");

@@ -9,7 +9,7 @@ Every image below is already placed in the PDFs at exactly this pixel size, so a
 | cover.png | 1229 × 1280 | 0.96:1 | Rules PDF cover, large centre panel |
 | heroes.png | 1618 × 971 | 1.67:1 | Rules, section 'What Is Brain & Brawn?' |
 | portraits.png | 1598 × 698 | 2.29:1 | Rules, section 'Making a Character' |
-| referee.png | 1619 × 960 | 1.69:1 | Rules, section 'Running the Game' |
+| steward.png | 1619 × 960 | 1.69:1 | Rules, section 'Running the Game' |
 | fight.png | 2172 × 315 | 6.90:1 | Rules, 'Combat' banner (very wide and short) |
 | loot.png | 2172 × 493 | 4.41:1 | Rules, 'Gear and Treasure' banner (wide) |
 | qbanner.png | 2172 × 340 | 6.39:1 | Players Reference, top banner (very wide and short) |
@@ -36,8 +36,8 @@ A row of four head-and-shoulders character portraits in simple box frames: a ste
 
 **GPT notes:** Ask GPT for a 3:2 landscape image (1536x1024) with the subject centered and at least 10% empty margin on every side, then crop to 1598x698. Pure white background (#FFFFFF), black ink only, no gray wash, no color, no text or lettering, no frame. Redo it if any of those appear.
 
-### referee.png (1619 × 960 px)
-A shadowed Referee behind a tall folding screen scrawled with scribbled maps and bullet holes, only eyes under a hat brim and hands visible, scattered dice, a stack of silver dollars, a stack of skulls and a guttering lantern beside them. Style: stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty engraved look of Old West dime-novel and pulp illustrations. White background, no text, no border.
+### steward.png (1619 × 960 px)
+A shadowed Steward behind a tall folding screen scrawled with scribbled maps and bullet holes, only eyes under a hat brim and hands visible, scattered dice, a stack of silver dollars, a stack of skulls and a guttering lantern beside them. Style: stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty engraved look of Old West dime-novel and pulp illustrations. White background, no text, no border.
 
 **GPT notes:** Ask GPT for a 3:2 landscape image (1536x1024); it is resized to 1619x960, so keep key detail off the outer 5%. Pure white background (#FFFFFF), black ink only, no gray wash, no color, no text or lettering, no frame. Redo it if any of those appear.
 
