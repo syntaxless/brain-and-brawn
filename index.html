@@ -5,45 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brain &amp; Brawn</title>
 <meta name="theme-color" content="#000000">
+<meta name="description" content="A rules-lite game of dangerous encounters. No classes, no levels, one die. Fantasy, Western and Sci-Fi editions.">
+<meta property="og:title" content="Brain &amp; Brawn">
+<meta property="og:description" content="A rules-lite game of dangerous encounters. No classes, no levels, one die.">
+<meta property="og:image" content="https://brainandbrawn.itschefff.com/icons/og-image.png">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta property="og:title" content="Brain &amp; Brawn">
-<meta property="og:description" content="A rules-lite game of dangerous encounters. No classes, no levels, one die.">
-<meta property="og:image" content="https://brainandbrawn.itschefff.com/icons/og-image.png">
-<meta name="description" content="A rules-lite game of dangerous encounters. No classes, no levels, one die.">
-<style>@font-face{font-family:'Trade Winds';src:url(fonts/tradewinds.woff2) format('woff2')}@font-face{font-family:'IM Fell English SC';src:url(fonts/fell.woff2) format('woff2')}@font-face{font-family:'Rye';src:url(fonts/rye.woff2) format('woff2')}@font-face{font-family:'Sancreek';src:url(fonts/sancreek.woff2) format('woff2')}@font-face{font-family:'Special Elite';src:url(fonts/elite.woff2) format('woff2')}@font-face{font-family:'Orbitron';src:url(fonts/orbitron.woff2) format('woff2')}@font-face{font-family:'Rajdhani';src:url(fonts/rajdhani.woff2) format('woff2')}@font-face{font-family:'Share Tech Mono';src:url(fonts/sharetech.woff2) format('woff2')}*{box-sizing:border-box}html{background:#000}
-body{margin:0;background:#000;color:#fff;font:400 17px/1.5 'Special Elite',monospace;-webkit-text-size-adjust:100%}
-main{max-width:560px;margin:0 auto;padding:48px 22px 40px}
-.back{display:inline-block;font:400 13px 'IM Fell English SC',serif;letter-spacing:.1em;text-transform:uppercase;color:#bbb;text-decoration:none;margin-bottom:26px}
-h1{font:400 clamp(44px,13vw,78px)/.98 'Trade Winds',serif;text-transform:lowercase;text-align:center;margin:0 0 14px}
-.sub{font:400 clamp(14px,4vw,18px) 'IM Fell English SC',serif;letter-spacing:.1em;text-transform:uppercase;text-align:center;margin:0}
-.tag{text-align:center;margin:6px 0 34px;color:#ddd}.tag strong{font-weight:700;color:#fff}
-.dv{display:flex;align-items:center;gap:10px;margin:0 0 26px}.dv::before,.dv::after{content:"";flex:1;border-top:1px solid #fff}
-.dv .d{width:8px;height:8px;background:#fff;transform:rotate(45deg)}.dv .s{font-style:normal;font-size:13px;line-height:1}
+<style>@font-face{font-family:'Trade Winds';src:url(fonts/tradewinds.woff2) format('woff2')}
+@font-face{font-family:'IM Fell English SC';src:url(fonts/fell.woff2) format('woff2')}
+@font-face{font-family:'Special Elite';src:url(fonts/elite.woff2) format('woff2')}
+@font-face{font-family:'Rye';src:url(fonts/rye.woff2) format('woff2')}
+@font-face{font-family:'Sancreek';src:url(fonts/sancreek.woff2) format('woff2')}
+@font-face{font-family:'Orbitron';src:url(fonts/orbitron.woff2) format('woff2')}
+@font-face{font-family:'Rajdhani';src:url(fonts/rajdhani.woff2) format('woff2')}
+@font-face{font-family:'Share Tech Mono';src:url(fonts/sharetech.woff2) format('woff2')}
+*{box-sizing:border-box}html{background:#000}
+:root{--h:'Trade Winds',serif;--l:'IM Fell English SC',serif;--b:'Special Elite',monospace;--tf:lowercase}
+body{margin:0;background:#000;color:#fff;font:400 17px/1.5 var(--b);-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:44px 22px 40px}
+h1{font:400 clamp(44px,13vw,78px)/.98 var(--h);text-transform:var(--tf);text-align:center;margin:0 0 14px}
+.sub{font:400 clamp(14px,4vw,18px) var(--l);letter-spacing:.1em;text-transform:uppercase;text-align:center;margin:0}
+.tag{text-align:center;margin:8px 0 6px;color:#ddd}.tag strong{font-weight:700;color:#fff}
+.rules{text-align:center;margin:0 0 30px;color:#ddd}.rules strong{color:#fff}
+.dv{display:flex;align-items:center;gap:10px;margin:0 0 24px}.dv::before,.dv::after{content:"";flex:1;border-top:1px solid #fff}
+.dv i{font-style:normal;font-size:13px;line-height:1;white-space:nowrap}.dv i.d{width:8px;height:8px;background:#fff;transform:rotate(45deg);font-size:0}
+.pick{font:400 14px var(--l);letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:0 0 10px;color:#bbb}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 26px}
+.tabs button{appearance:none;background:#000;color:#fff;border:2px solid #fff;padding:12px 4px 10px;cursor:pointer;font-size:clamp(15px,4.6vw,20px);line-height:1.1}
+.tabs button[aria-pressed=true]{background:#fff;color:#000}
+.tabs button:focus-visible{outline:2px dashed #fff;outline-offset:3px}
 ul{list-style:none;margin:0;padding:0}li{margin:0 0 14px}
-a.c,div.c{display:block;color:#fff;text-decoration:none;border:2px solid #fff;padding:15px 18px 13px;position:relative}
-.c .t{display:block;font:400 clamp(22px,6.4vw,30px)/1.1 'Trade Winds',serif;text-transform:lowercase}
-.c .d2{display:block;margin-top:5px;font:400 clamp(11px,3.2vw,14px)/1.35 'Special Elite',monospace;color:#cfcfcf}
+a.c{display:block;color:#fff;text-decoration:none;border:2px solid #fff;padding:15px 18px 13px}
+.c .t{display:block;font:400 clamp(22px,6.4vw,30px)/1.1 var(--h);text-transform:var(--tf)}
+.c .d2{display:block;margin-top:5px;font:400 clamp(11px,3.2vw,14px)/1.35 var(--b);color:#cfcfcf}
 a.c:hover,a.c:focus-visible{background:#fff;color:#000;outline:none}a.c:hover .d2,a.c:focus-visible .d2{color:#333}
-div.c.soon{border-style:dashed;border-color:#777;color:#999}div.c.soon .d2{color:#777}
-.note{margin:26px 0 0;text-align:center;color:#aaa;font:400 14px/1.45 'Special Elite',monospace}
+.note{margin:26px 0 0;text-align:center;color:#aaa;font:400 14px/1.45 var(--b)}
 </style>
 </head>
 <body>
 <main>
-<h1>brain &amp;<br>brawn</h1>
-<p class="sub">A Rules-Lite Game<br>of Dangerous Encounters</p>
-<p class="tag">No classes. No levels. <strong>One die.</strong></p>
-<div class="dv"><i class="d"></i></div>
-<p class="sub" style="margin-bottom:16px">Choose your setting</p>
-<ul>
-<li><a class="c" href="fantasy/"><span class="t" style="font-family:'Trade Winds',serif;text-transform:lowercase">Fantasy</span><span class="d2" style="font-family:'Special Elite',monospace">Swords, sorcery and dark places.</span></a></li>
-<li><a class="c" href="western/"><span class="t" style="font-family:'Rye',serif;text-transform:none">Western</span><span class="d2" style="font-family:'Special Elite',monospace">Dust, revolvers and hexes on the frontier.</span></a></li>
-<li><a class="c" href="scifi/"><span class="t" style="font-family:'Orbitron',sans-serif;text-transform:uppercase">Sci-Fi</span><span class="d2" style="font-family:'Share Tech Mono',monospace">Blasters, stations and strange signals.</span></a></li>
-</ul>
+<h1 id="title">brain &amp; brawn</h1>
+<p class="sub" id="ed">Fantasy Edition</p>
+<p class="tag" id="tag"></p>
+<p class="rules">No classes. No levels. <strong>One die.</strong></p>
+<div class="dv"><i id="orn" class="d"></i></div>
+<p class="pick">Choose your setting</p>
+<div class="tabs" id="tabs"></div>
+<ul id="cards"></ul>
 <p class="note">The rules and numbers are identical in every setting. Only the names, the gear and the look change.</p>
 </main>
+<noscript><p class="note"><a style="color:#fff" href="character-creator/">Character creator</a> · <a style="color:#fff" href="pdfs/Brain-and-Brawn-Fantasy-Rules.pdf">Rules</a></p></noscript>
+<script>var D={"fantasy": {"name": "Fantasy", "h": "'Trade Winds',serif", "l": "'IM Fell English SC',serif", "b": "'Special Elite',monospace", "tf": "lowercase", "orn": "d", "title": "brain &amp; brawn", "tag": "A Rules-Lite Fantasy of Dangerous Encounters", "blurb": "Swords, sorcery and dark places.", "edition": "Fantasy Edition", "creator": "/character-creator/", "pdf": ["Brain-and-Brawn-Fantasy-Character-Sheet.pdf", "Brain-and-Brawn-Fantasy-Rules.pdf", "Brain-and-Brawn-Fantasy-Players-Reference.pdf"]}, "western": {"name": "Western", "h": "'Rye',serif", "l": "'Sancreek',serif", "b": "'Special Elite',monospace", "tf": "none", "orn": "&#9733;", "title": "Brain &amp; Brawn", "tag": "A Rules-Lite Western of Dangerous Encounters", "blurb": "Dust, revolvers and hexes on the frontier.", "edition": "Western Edition", "creator": "/character-creator/western/", "pdf": ["Brain-and-Brawn-Western-Character-Sheet.pdf", "Brain-and-Brawn-Western-Rules.pdf", "Brain-and-Brawn-Western-Players-Reference.pdf"]}, "scifi": {"name": "Sci-Fi", "h": "'Orbitron',sans-serif", "l": "'Rajdhani',sans-serif", "b": "'Share Tech Mono',monospace", "tf": "uppercase", "orn": "///", "title": "Brain &amp; Brawn", "tag": "A Rules-Lite Sci-Fi of Dangerous Encounters", "blurb": "Blasters, stations and strange signals.", "edition": "Sci-Fi Edition", "creator": "/character-creator/scifi/", "pdf": ["Brain-and-Brawn-SciFi-Character-Sheet.pdf", "Brain-and-Brawn-SciFi-Rules.pdf", "Brain-and-Brawn-SciFi-Players-Reference.pdf"]}};
+var CARDS=[['character creator','Build, track and print a character.'],['character sheet','Black and white. Print at 100%.'],['rules','The full rulebook.'],['players reference','Everything a player needs at the table.']];
+function $(i){return document.getElementById(i)}
+function get(){var h=(location.hash||'').slice(1);if(D[h])return h;try{var s=localStorage.getItem('bnb-setting');if(D[s])return s}catch(e){}return 'fantasy'}
+function apply(k,save){var s=D[k],r=document.documentElement.style;
+ r.setProperty('--h',s.h);r.setProperty('--l',s.l);r.setProperty('--b',s.b);r.setProperty('--tf',s.tf);
+ $('title').innerHTML=s.title;$('ed').textContent=s.edition;$('tag').textContent=s.tag;
+ var o=$('orn');o.className=s.orn==='d'?'d':'';o.innerHTML=s.orn==='d'?'':s.orn;
+ var hs=['/pdfs/'+s.pdf[0],'/pdfs/'+s.pdf[1],'/pdfs/'+s.pdf[2]],hrefs=[s.creator].concat(hs.map(function(x){return x.slice(1)}));
+ var L=document.querySelectorAll('a.c');for(var i=0;i<L.length;i++){L[i].setAttribute('href',i==0?s.creator:'pdfs/'+s.pdf[i-1]);L[i].querySelector('.d2').style.fontFamily=s.b}
+ var B=document.querySelectorAll('.tabs button');for(var j=0;j<B.length;j++){B[j].setAttribute('aria-pressed',B[j].dataset.k===k?'true':'false')}
+ document.title='Brain & Brawn: '+s.name+' Edition';
+ if(save){try{localStorage.setItem('bnb-setting',k)}catch(e){}if(history.replaceState)history.replaceState(null,'','#'+k)}}
+var T=$('tabs');Object.keys(D).forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=D[k].name;b.style.fontFamily=D[k].h;b.style.textTransform=D[k].tf;b.onclick=function(){apply(k,true)};T.appendChild(b)});
+var CL=$('cards');CARDS.forEach(function(c){var li=document.createElement('li');li.innerHTML='<a class="c" href="#"><span class="t">'+c[0]+'</span><span class="d2">'+c[1]+'</span></a>';CL.appendChild(li)});
+window.addEventListener('hashchange',function(){apply(get(),false)});
+apply(get(),false);</script>
 </body>
 </html>
