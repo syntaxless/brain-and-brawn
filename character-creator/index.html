@@ -195,12 +195,12 @@ details>summary::-webkit-details-marker{display:none}
       <button class="btn alt sm" id="restSafe">Safe rest (all back)</button>
     </div>
     <div class="row" style="margin-top:8px">
-      <span class="hint">Catch your breath once per delve: pick the pool to heal.</span>
+      <span class="hint">Catch your breath once per milestone: pick the pool to heal.</span>
       <div class="seg" style="min-width:170px"><button id="bpNerve" class="on">Brain</button><button id="bpHealth">Brawn</button></div>
     </div>
     <div class="row" style="margin-top:8px;gap:12px">
       <label class="sq" style="display:flex;grid-template-columns:none;margin:0"><label class="tr" style="gap:8px"><input type="checkbox" id="breathUsed"> Catch Your Breath used</label></label>
-      <button class="btn alt sm" id="newDelve">New delve</button>
+      <button class="btn alt sm" id="newDelve">New milestone</button>
     </div>
     <div class="hint" id="restNote" style="margin-top:6px"></div>
   </div>
@@ -706,12 +706,12 @@ document.getElementById("bpHealth").onclick=function(){breathPool="health";setSe
 document.getElementById("bpNerve").onclick=function(){breathPool="nerve";setSeg(["bpHealth","bpNerve"],"bpNerve");};
 function d(n){return 1+Math.floor(Math.random()*n);}
 document.getElementById("restBreath").onclick=function(){
-  if(S.breath){restNote("You already caught your breath this delve. Tap New delve to clear it.");return;}
+  if(S.breath){restNote("You already caught your breath this milestone. Tap New milestone to clear it.");return;}
   var r=d(6);setCur(breathPool,curOf(breathPool)+r);S.breath=true;changed();
-  restNote("Caught your breath: rolled 1d6 = "+r+", +"+r+" "+POOL[breathPool].name+". Once per delve.");
+  restNote("Caught your breath: rolled 1d6 = "+r+", +"+r+" "+POOL[breathPool].name+". Once per milestone.");
 };
 document.getElementById("breathUsed").onchange=function(){S.breath=this.checked;save();};
-document.getElementById("newDelve").onclick=function(){S.breath=false;changed();restNote("New delve: Catch Your Breath is ready again.");};
+document.getElementById("newDelve").onclick=function(){S.breath=false;changed();restNote("New milestone: Catch Your Breath is ready again.");};
 document.getElementById("restCamp").onclick=function(){
   var msg=[];
   ["nerve","health"].forEach(function(p){
