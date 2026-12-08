@@ -81,7 +81,7 @@ function apply(k,save){var s=D[k],r=document.documentElement.style;
  document.title='Brain & Brawn: '+s.name+' Edition';
  if(save){try{localStorage.setItem('bnb-setting',k)}catch(e){}if(history.replaceState)history.replaceState(null,'','/'+k+'/')}}
 var T=$('tabs');Object.keys(D).forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=D[k].name;b.style.fontFamily=D[k].h;b.style.textTransform=D[k].tf;b.onclick=function(){apply(k,true)};T.appendChild(b)});
-var CL=$('cards');var HD={0:'create a character',3:'play the game'};CARDS.forEach(function(c,n){if(HD[n]){var h=document.createElement('li');h.className='hd';h.textContent=HD[n];CL.appendChild(h)}var li=document.createElement('li');li.innerHTML='<a class="c" href="#"><span class="t">'+c[0]+'</span><span class="d2">'+c[1]+'</span></a>';CL.appendChild(li)});
+var CL=$('cards');var HD={0:'create a character',2:'play the game'};CARDS.forEach(function(c,n){if(HD[n]){var h=document.createElement('li');h.className='hd';h.textContent=HD[n];CL.appendChild(h)}var li=document.createElement('li');li.innerHTML='<a class="c" href="#"><span class="t">'+c[0]+'</span><span class="d2">'+c[1]+'</span></a>';CL.appendChild(li)});
 window.addEventListener('hashchange',function(){apply(get(),false)});
 apply(get(),false);
 if(D[(location.hash||'').slice(1)]&&history.replaceState)history.replaceState(null,'','/'+get()+'/');</script>

@@ -52,4 +52,4 @@ Your file starts with a small header (see `Pieces/01-cover.md`), then normal Mar
 
 ## Using the Brain & Brawn name
 
-Please say clearly that your work is unofficial, and credit Brain & Brawn (itschefff.com) as the game. Do not copy official modules or art. The kit itself is yours to use for making supplements.
+Please say clearly that your work is unofficial, and credit Brain & Brawn (BrainAndBrawnRPG.com) as the game. Do not copy official modules or art. The kit itself is yours to use for making supplements.
