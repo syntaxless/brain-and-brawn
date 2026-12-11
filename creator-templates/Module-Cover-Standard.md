@@ -25,9 +25,9 @@ Brain & Brawn        [Setting] · Module [N]        [Player tier]
 | Top center | **[Setting] · Module [N]**, for example "Western · Module 2". |
 | Top right | **Player tier**: how well the players know the game, not character level. |
 | Title banner | The module title, in Trade Winds. Long titles shrink to fit between the diamonds. |
-| Art | Square, black-and-white ink, white background. |
+| Art | Square (1:1), black-and-white ink on a white background, 2250 x 2250 px. It runs the full width of the title banner and is shown whole, never cropped. Save it as grayscale with at most 8 gray levels to keep the PDF small. |
 | Tagline | One line: what it is, how many players, how many sessions. About 70 characters. |
-| Revised | **Revised [Mon. D, YYYY]**, set automatically on every build. |
+| Revised | **Revised [Mon. D, YYYY]**, set automatically on every build. Rebuild whenever anything changes, text or art, so the date tells readers which copy they have. |
 | Credit | The copyright line, bottom right. |
 
 ## Player tiers
@@ -44,5 +44,7 @@ Brain & Brawn        [Setting] · Module [N]        [Player tier]
 All cover text except the title is Special Elite. The three top-row items and the tagline are the same size (14 pt) and use mixed case, so the longest setting name, module number, and tier all fit on one line.
 
 ## Dates
+
+Every module PDF carries a Revised date, and it changes every time the PDF changes, including art-only updates. Nobody types it; the build sets it.
 
 Use the short form (Dec. 7, 2026). Months of four letters or fewer are not abbreviated (May, June, July).
