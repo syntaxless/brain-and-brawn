@@ -5,7 +5,7 @@ title: The Sunken Sanctum
 setting: Fantasy
 module: 1
 tier: New Players
-tagline: A starter adventure for 3-5 players, played over about two sessions
+tagline: Bells long silent ring out, luring you in. Was this a mistake?
 cover: art/cover.png
 coverprompt: A leaning drowned bell tower rising from a sinkhole at dusk, a knotted rope hanging from a dead tree, a stack of bell-stamped coins in a chalk ring on a flat stone, three small bells hanging in mist.
 credit: ©2026 itschefff.ltd
