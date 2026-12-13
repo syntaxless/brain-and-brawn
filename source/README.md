@@ -40,4 +40,6 @@ When adding a boon or a setting, give it a Cost column entry the same way.
 
 On Dec 13, 2026, rebuilding from this folder reproduced every published Rules,
 Players Reference, Stewards Reference (all five settings) and the three Fantasy
-modules with identical text and page counts.
+modules with identical text and page counts, and page images matching what's published
+(compared at low resolution). The only differences are the Fantasy boon Cost pages, which
+main was missing.
