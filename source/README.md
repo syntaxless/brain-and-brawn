@@ -22,6 +22,13 @@ python3 source/modules/build_modules.py         # all modules, or e.g. `fantasy-
 If Playwright can't find its own Chromium, set `BNB_CHROMIUM=/path/to/chromium`.
 
 The book HTML files are self-contained (fonts inlined). Edit the text right in the HTML.
+Before every page is printed, `source/typeset.py` keeps a single word from sitting alone on the
+last line of a paragraph, bullet or table cell. It tries, in order: letting Chromium rewrap the block,
+gluing the last two words (tightening letters by at most 0.03em if they almost fit), and in a table
+letting the columns share out the width again. It keeps a change only if it leaves fewer one-word lines
+and no box grows, so nothing else on the page moves. It prints how many it fixed and lists any
+it couldn't as `STILL ALONE`. `BNB_TYPESET_VERBOSE=1` lists every fix.
+
 Each setting's `pdf.py` holds its footer and page-fitting; `build_books.py` runs it,
 renders the one-page Stewards Reference (shrinking zoom until it fits on one page), and re-encodes
 Fantasy and module images as gray (this replaces the old `shrink.py` step, same file sizes).

@@ -1,5 +1,5 @@
 ---
-revised: Dec. 11, 2026
+revised: Dec. 13, 2026
 file: Brain-and-Brawn-Fantasy-Module-1-The-Sunken-Sanctum.pdf
 title: The Sunken Sanctum
 setting: Fantasy
