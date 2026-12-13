@@ -1,0 +1,35 @@
+# Publishes the website to GitHub Pages.
+# Everything in the repo is published EXCEPT the build sources and repo docs
+# listed in the rsync excludes below, so the site only serves what it needs.
+# One-time setup: Settings > Pages > Build and deployment > Source: "GitHub Actions".
+name: Publish website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect the public site
+        run: |
+          mkdir _site
+          rsync -a ./ _site/ \
+            --exclude '.git' --exclude '.github' --exclude '_site' \
+            --exclude 'source' --exclude 'skins' --exclude 'creator-templates' \
+            --exclude 'README.md' --exclude 'CLAUDE.md'
+          du -sh _site
+      - uses: actions/upload-pages-artifact@v3
+      - id: deployment
+        uses: actions/deploy-pages@v4

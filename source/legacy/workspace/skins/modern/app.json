@@ -1,0 +1,97 @@
+{
+ "head": [
+  "Bebas Neue",
+  "bebas.woff2"
+ ],
+ "label": [
+  "Barlow Condensed",
+  "barlow.woff2"
+ ],
+ "body": [
+  "Courier Prime",
+  "courier.woff2"
+ ],
+ "transform": "uppercase",
+ "cur": "dollars",
+ "key": "bnb-modern-v1",
+ "edition": "Modern Edition",
+ "svg": "wm/p-sheet-composite.svg",
+ "page2": "modern-page2.png",
+ "orn": "content:\"\\25A0\";position:absolute;top:50%;font:400 11px/1 sans-serif;color:#fff;transform:translateY(-50%)",
+ "dv": ".dv i{width:auto;height:auto;background:none;transform:none;font-style:normal;font-size:12px;line-height:1;color:#fff}.dv i::before{content:\"\\25A0\"}",
+ "css": ".bar{font-size:clamp(18px,5.4vw,25px)!important;letter-spacing:.04em}h1.title{font-size:clamp(36px,10vw,54px)!important}",
+ "app_replace": [
+  [
+   "Light weapon (dagger, knife, sling)",
+   "Light weapon (knife, taser, pocket pistol)"
+  ],
+  [
+   "Standard weapon (sword, axe, mace, spear)",
+   "Standard weapon (pistol, revolver, machete, bat)"
+  ],
+  [
+   "[\"Bow\",20",
+   "[\"Rifle\",20"
+  ],
+  [
+   "Cap or helm",
+   "Cap or helmet"
+  ],
+  [
+   "Padded, leather or vest",
+   "Leather jacket or vest"
+  ],
+  [
+   "Chain or armored coat",
+   "Kevlar vest or heavy coat"
+  ],
+  [
+   "[\"Plate\",450",
+   "[\"Riot gear\",450"
+  ],
+  [
+   "[\"Shield\",50",
+   "[\"Riot shield\",50"
+  ],
+  [
+   "Bracers or vambraces",
+   "Wristguards or gloves"
+  ],
+  [
+   "Charm, symbol, hood or relic",
+   "Charm, badge, hoodie or keepsake"
+  ],
+  [
+   "(lantern, oil lamp)",
+   "(lantern, work light)"
+  ],
+  [
+   "(herbs, salve)",
+   "(first-aid kit, painkillers)"
+  ],
+  [
+   "(tea, tonic)",
+   "(coffee, cigarettes)"
+  ],
+  [
+   "[\"Pack animal\",50",
+   "[\"Car\",50"
+  ],
+  [
+   "Magic, prayer or miracles.",
+   "Tech, tradecraft or strange gifts."
+  ],
+  [
+   "[\"Sailor\",\"Navigation, ships, ropes, weather\",\"50 ft of rope\"]",
+   "[\"Driver\",\"Driving, maps, vehicles, traffic\",\"A toolkit\"]"
+  ],
+  [
+   "[\"Smith\",\"Metalwork, locks, repair\",\"A heavy tool (as a mace)\"]",
+   "[\"Mechanic\",\"Metalwork, engines, repair\",\"A heavy tool (as a club)\"]"
+  ],
+  [
+   "\"A shield\"",
+   "\"A riot shield\""
+  ]
+ ]
+}

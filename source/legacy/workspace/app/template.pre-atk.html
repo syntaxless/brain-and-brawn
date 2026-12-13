@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain &amp; Brawn: Character Creator</title>
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brain &amp; Brawn: Character Creator">
+<meta property="og:description" content="A rules-lite game of dangerous encounters. No classes, no levels, one die.">
+<meta property="og:image" content="https://brainandbrawnrpg.com/icons/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://brainandbrawnrpg.com/icons/og-image.png">
+
+<style id="fontcss"></style>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#000;color-scheme:dark}
+body{margin:0;background:#000;color:#fff;font:400 15px/1.45 'Special Elite',monospace}
+.wrap{max-width:640px;margin:0 auto;padding:36px 16px 24px}
+a{color:#fff}
+.back{display:inline-block;font:400 13px 'IM Fell English SC',serif;letter-spacing:.1em;text-transform:uppercase;color:#bbb;text-decoration:none;margin-bottom:18px}
+.back:hover{color:#fff;text-decoration:underline}
+h1.title{font:400 clamp(40px,11vw,60px)/.95 'Trade Winds',serif;text-transform:lowercase;text-align:center;margin:0 0 14px;padding:0;background:none;box-shadow:none;display:block}
+h1.title::before,h1.title::after{display:none}
+.dv{display:flex;align-items:center;gap:10px;margin:0 0 22px}.dv::before,.dv::after{content:"";flex:1;border-top:1px solid #fff}.dv i{width:8px;height:8px;background:#fff;transform:rotate(45deg)}
+/* panels: white double line on black; title in Trade Winds with a rule */
+.card{border:2px solid #fff;background:#000;margin-bottom:14px}
+.bar{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;font:400 clamp(24px,6.4vw,30px)/1.1 'Trade Winds',serif;text-transform:lowercase;color:#fff;background:none;text-align:center;padding:12px 40px 10px;border-bottom:2px solid #fff}
+.bar::before,.bar::after{content:"";position:absolute;top:50%;width:8px;height:8px;background:#fff;transform:translateY(-50%) rotate(45deg)}
+.bar::before{left:16px}.bar::after{right:16px}
+.bar .aux{position:absolute;right:30px;top:50%;transform:translateY(-50%);font:400 11px 'IM Fell English SC',serif;letter-spacing:.06em;text-transform:uppercase;color:#bbb}
+.bar.fold{cursor:pointer;list-style:none}
+.bd{padding:13px 14px 15px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}}
+label.f{display:block;font:400 11px/1 'IM Fell English SC',serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;color:#bbb}
+input[type=text],input[type=number],textarea,select{width:100%;border:1.5px solid #fff;border-radius:0;background:#000;font:400 15px/1.25 'Rock Salt',cursive;padding:7px 8px;color:#fff}
+input::placeholder,textarea::placeholder{color:#777}
+input:focus,textarea:focus{outline:2px solid #fff;outline-offset:2px}
+textarea{min-height:70px;resize:vertical}
+input[type=number]{-moz-appearance:textfield}
+button{font-family:'IM Fell English SC',serif;color:#fff}
+.dg{font-family:'Special Elite',monospace;letter-spacing:0;text-transform:none}
+.btn{background:#fff;color:#000;border:2px solid #fff;font:400 15px/1 'IM Fell English SC',serif;letter-spacing:.06em;text-transform:uppercase;padding:10px 13px;cursor:pointer;min-height:42px}
+.btn.alt{background:#000;color:#fff}
+.btn.alt:hover,.btn.alt:focus-visible{background:#fff;color:#000}
+.btn.sm{padding:7px 10px;min-height:34px;font-size:14px}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.5}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.box{border:1.5px solid #fff;padding:4px 6px 6px;min-height:56px}
+.box .v{font:400 21px/1.3 'Rock Salt',cursive;color:#fff}
+.box .l{font:400 10px/1 'IM Fell English SC',serif;letter-spacing:.08em;text-transform:uppercase;color:#bbb}
+.step{display:flex;justify-content:center;gap:4px;align-items:center}
+.step button{width:30px;height:30px;border:1.5px solid #fff;background:#000;font:400 18px/1 'IM Fell English SC',serif;cursor:pointer;padding:0}
+.step button:hover{background:#fff;color:#000}
+.pool{border:2px solid #fff;padding:9px 12px;margin:0 0 8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+.box.lg{border-width:2px;padding:6px 8px 8px;text-align:left}
+.box.lg .v{font-size:28px;line-height:1.35}
+.box .n{font:400 10px/1 'Special Elite',monospace;color:#999;margin-top:2px}
+.box.sm{min-height:0;text-align:center}
+.box.sm .v{font-size:16px}
+.box.sm .l{font-size:9px}
+.box.sm .step button{width:26px;height:26px}
+.pool .top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pool .big{font:400 34px/1.35 'Rock Salt',cursive;color:#fff}
+.pool .big small{font:400 12px 'IM Fell English SC',serif;letter-spacing:.06em;color:#bbb}
+.pm{display:flex;gap:6px;margin-top:6px}
+.pm .btn{flex:1;font-size:17px}
+.status{font:400 13px/1.3 'IM Fell English SC',serif;letter-spacing:.04em;text-transform:uppercase;padding:6px 9px;border:2px solid #fff;background:#fff;color:#000;margin-top:6px}
+.slot{border:1.5px solid #fff;padding:6px 7px}
+.slot .nm{font:400 12px/1 'IM Fell English SC',serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.slot .mods{display:grid;grid-template-columns:repeat(2,1fr);gap:5px;margin-top:5px}
+.slot .mods span{font:400 10px/1 'IM Fell English SC',serif;letter-spacing:.06em;text-transform:uppercase;display:block;color:#bbb;margin-bottom:2px}
+.slot .mods input{padding:4px 5px;font-size:14px;text-align:center}
+.slots{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(max-width:380px){.slots{grid-template-columns:1fr}}
+.seg{display:flex}
+.seg button{flex:1;border:1.5px solid #fff;background:#000;font:400 14px/1 'IM Fell English SC',serif;letter-spacing:.06em;text-transform:uppercase;padding:9px 4px;cursor:pointer;margin-left:-1.5px}
+.seg button:first-child{margin-left:0}
+.seg button.on{background:#fff;color:#000}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1.5px solid #fff;background:#000;color:#fff;padding:6px 9px;font:400 12px/1 'IM Fell English SC',serif;text-transform:uppercase;letter-spacing:.05em;cursor:pointer}
+.chip.on{background:#fff;color:#000}
+.result{border:2px solid #fff;padding:8px;margin-top:8px;text-align:center}
+.result .n{font:700 37px/1 'Special Elite',monospace}
+.result .d{font:400 14px 'Special Elite',monospace;color:#ddd}
+.result .tag{display:inline-block;margin-top:4px;padding:4px 10px;font:400 15px/1 'IM Fell English SC',serif;letter-spacing:.06em;text-transform:uppercase;background:#fff;color:#000}
+.result .tag.bad{background:#000;color:#fff;border:2px solid #fff}
+.log{margin:8px 0 0;padding:0;list-style:none;font-size:13px;color:#bbb}
+.log li{padding:2px 0;border-top:1px dotted #666}
+.hint{font-size:13px;color:#bbb}
+.tiny{font-size:12px;color:#999}
+.pack{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.pack input{font-size:13px}
+details>summary{cursor:pointer;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+.sq{display:grid;grid-template-columns:96px 1fr auto;gap:6px;align-items:center;margin-bottom:6px}
+.sq .seg button{padding:8px 2px;font-size:12px}
+.sq label.tr{display:flex;gap:5px;align-items:center;font:400 12px 'IM Fell English SC',serif;letter-spacing:.06em;text-transform:uppercase}
+.sq input[type=checkbox],input[type=checkbox]{width:20px;height:20px;accent-color:#fff}
+.ph{border:2px dashed #666;background:#0d0d0d;color:#888;font:400 12px/1.3 'IM Fell English SC',serif;letter-spacing:.08em;text-transform:uppercase;text-align:center;display:flex;align-items:center;justify-content:center;padding:10px}
+.portrait{width:150px;height:122px;border:2px solid #fff;background:#000 center/cover no-repeat;flex:none}
+.foot{text-align:right;font:400 13px 'IM Fell English SC',serif;letter-spacing:.07em;color:#aaa;margin:10px 2px 0}
+.foot a{color:#aaa}
+.pdfnote{font-size:12px;color:#999;margin-top:6px}
+.pdfnote.x{color:#bbb}
+.card .hint[style*="border-top"]{border-top-color:#fff!important}
+.row[style*="border-top"]{border-top-color:#fff!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../">← brain &amp; brawn</a>
+<h1 class="title">character creator</h1>
+<div class="dv"><i></i></div>
+
+<!-- Identity -->
+<div class="card">
+  <details id="idDetails" open>
+    <summary class="bar fold"><span>character</span><span class="aux" id="idToggle">tap to fold</span></summary>
+    <div class="bd">
+      <div class="row" style="align-items:flex-start;flex-wrap:nowrap;gap:12px">
+        <div style="flex:none">
+          <div class="portrait" id="portrait"></div>
+          <div class="row" style="margin-top:6px;gap:6px">
+            <button class="btn alt sm" id="portBtn" style="flex:1">Portrait</button>
+            <button class="btn alt sm" id="portDel" title="Remove portrait">×</button>
+          </div>
+          <input type="file" id="portFile" accept="image/*" hidden>
+        </div>
+        <div style="flex:1;min-width:0">
+          <div><label class="f">Name</label><input type="text" data-k="name"></div>
+          <div class="grid2" style="margin-top:8px">
+            <div><label class="f">Race</label><input type="text" data-k="race"></div>
+            <div><label class="f">Background</label><input type="text" data-k="bg"></div>
+          </div>
+          <div style="margin-top:8px"><label class="f">Known for</label><input type="text" data-k="known" placeholder="the one thing everyone in town knows"></div>
+          <div class="grid3" style="margin-top:8px">
+            <div><label class="f">Age</label><input type="text" data-k="age"></div>
+            <div><label class="f">Height</label><input type="text" data-k="height"></div>
+            <div><label class="f">Weight</label><input type="text" data-k="weight"></div>
+            <div><label class="f">Eyes</label><input type="text" data-k="eyes"></div>
+            <div><label class="f">Hair</label><input type="text" data-k="hair"></div>
+            <div style="grid-column:1/-1"><label class="f">Wealth</label>
+              <div class="step" style="justify-content:flex-start;max-width:200px"><button data-gold="-10">−</button><input type="number" inputmode="numeric" data-k="gold" style="text-align:center"><button data-gold="10">+</button></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin-top:10px">
+            <button class="btn alt sm" id="wealthRoll" type="button">Roll Wealth</button>
+          </div>
+          <div id="rollNote" class="hint" style="margin-top:6px"></div>
+        </div>
+      </div>
+    </div>
+  </details>
+</div>
+
+<!-- Set Base -->
+<div class="card">
+  <div class="bar"><span>set base</span></div>
+  <div class="bd">
+    <div class="hint">Both start at +0. To specialize, shift points: every point added to one stat comes off the other (limit −5 to +5).</div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn alt sm" id="shBrain"><span class="dg">+1</span> Brain / <span class="dg">−1</span> Brawn</button>
+      <button class="btn alt sm" id="shBrawn"><span class="dg">−1</span> Brain / <span class="dg">+1</span> Brawn</button>
+      <button class="btn alt sm" id="shReset">Reset to <span class="dg">+0</span> / <span class="dg">+0</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- Stats -->
+<div class="grid2">
+  <div class="card stat" id="card-brain"></div>
+  <div class="card stat" id="card-brawn"></div>
+</div>
+
+<!-- Rest -->
+<div class="card">
+  <div class="bar"><span>rest</span></div>
+  <div class="bd">
+    <div class="row">
+      <button class="btn alt sm" id="restBreath">Catch your breath (1d6)</button>
+      <button class="btn alt sm" id="restCamp">Camp (half back)</button>
+      <button class="btn alt sm" id="restSafe">Safe rest (all back)</button>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <span class="hint">Catch your breath once per delve: pick the pool to heal.</span>
+      <div class="seg" style="min-width:170px"><button id="bpNerve" class="on">Brain</button><button id="bpHealth">Brawn</button></div>
+    </div>
+    <div class="row" style="margin-top:8px;gap:12px">
+      <label class="sq" style="display:flex;grid-template-columns:none;margin:0"><label class="tr" style="gap:8px"><input type="checkbox" id="breathUsed"> Catch Your Breath used</label></label>
+      <button class="btn alt sm" id="newDelve">New delve</button>
+    </div>
+    <div class="hint" id="restNote" style="margin-top:6px"></div>
+  </div>
+</div>
+
+<!-- Roller -->
+<div class="card">
+  <div class="bar"><span>roll</span></div>
+  <div class="bd">
+    <div class="grid2">
+      <div>
+        <label class="f">Stat</label>
+        <div class="seg"><button id="rsBrain" class="on">Brain</button><button id="rsBrawn">Brawn</button></div>
+      </div>
+      <div>
+        <label class="f">Dice</label>
+        <div class="seg"><button id="rmAdv">Adv</button><button id="rmNorm" class="on">Normal</button><button id="rmDis">Dis</button></div>
+      </div>
+    </div>
+    <div class="row" style="margin-top:8px">
+      <div style="width:100px"><label class="f">Extra +/−</label><input type="number" inputmode="numeric" id="extra" value="0"></div>
+      <div style="width:100px"><label class="f">DC</label><input type="number" inputmode="numeric" id="dc" placeholder="none"></div>
+    </div>
+    <div class="chips" style="margin-top:8px" id="dcChips">
+      <button class="chip" data-dc="8">Easy 8</button>
+      <button class="chip" data-dc="12">Standard 12</button>
+      <button class="chip" data-dc="16">Hard 16</button>
+      <button class="chip" data-dc="20">Heroic 20</button>
+      <button class="chip" data-dc="">No DC</button>
+    </div>
+    <div class="row" style="margin-top:10px"><button class="btn" id="rollBtn" style="flex:1">Roll 1d20</button></div>
+    <div class="result" id="rollOut" hidden></div>
+    <div class="hint" style="margin-top:8px">Against a foe, the DC is its Brain Defense (mental) or Brawn Defense (physical). You never roll to defend: the Referee rolls for foes.</div>
+
+    <div class="row" style="margin-top:12px;border-top:2px solid #fff;padding-top:10px">
+      <span class="f" style="margin:0;font:400 12px 'IM Fell English SC',serif;letter-spacing:.07em;text-transform:uppercase">Damage</span>
+      <button class="chip" data-die="1">Fists 1</button>
+      <button class="chip" data-die="4">1d4</button>
+      <button class="chip" data-die="6">1d6</button>
+      <button class="chip" data-die="8">1d8</button>
+      <button class="chip" data-die="10">1d10</button>
+      <label class="chip" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="critDmg"> Crit (twice)</label>
+    </div>
+    <div class="result" id="dmgOut" hidden></div>
+    <ul class="log" id="log"></ul>
+  </div>
+</div>
+
+<!-- Slots -->
+<div class="card">
+  <div class="bar"><span>gear slots</span></div>
+  <div class="bd">
+    <div class="hint" style="margin-bottom:8px">Anything in a slot counts. Put each item's Brain / Brawn modifiers in its boxes (like −5 / +3) and the Modifiers above update. Armor and charms are just gear: they add to Brawn or Brain, and Defense is 10 + the Modifier.</div>
+    <div class="slots" id="slots"></div>
+  </div>
+</div>
+
+<!-- Inventory and knacks -->
+<div class="card">
+  <div class="bar"><span>inventory</span><span class="aux" id="packCount"></span></div>
+  <div class="bd">
+    <div class="row" style="margin-bottom:8px">
+      <div style="width:150px"><label class="f">Extra slots (containers)</label><input type="number" inputmode="numeric" data-k="extraPack"></div>
+      <div class="hint" style="flex:1;min-width:180px">Six slots to start. Belt pouch +2, satchel +4, backpack +6, pack animal +4, cart +12. Bundles of 6 small items share a slot. Coins are free to 1,000.</div>
+    </div>
+    <div class="pack" id="pack"></div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="bar"><span>powers</span></div>
+  <div class="bd"><div class="hint" style="margin-bottom:8px">Magic, tech, psionics or miracles. The sheet has six lines.</div><div id="powers"></div></div>
+</div>
+
+<div class="grid2">
+  <div class="card">
+    <div class="bar"><span>knacks</span></div>
+    <div class="bd" id="knacks"></div>
+  </div>
+  <div class="card">
+    <div class="bar"><span>quirks &amp; scars</span></div>
+    <div class="bd">
+      <div class="hint" style="margin-bottom:8px">Each untreated Quirk lowers Max Brain by 1. Each untreated Scar lowers Max Brawn by 1. Tick Treated when it is healed.</div>
+      <div id="sqList"></div>
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="bar"><span>notes</span></div>
+  <div class="bd"><textarea data-k="notes" style="min-height:90px"></textarea></div>
+</div>
+
+<!-- Print and save -->
+<div class="card">
+  <div class="bar"><span>print &amp; save</span></div>
+  <div class="bd">
+    <div class="row" style="margin-bottom:6px">
+      <button class="btn" id="pdfBtn" style="flex:1">Download filled sheet (PDF)</button>
+    </div>
+    <label class="row" style="gap:8px;font:400 13px 'IM Fell English SC',serif;letter-spacing:.05em;text-transform:uppercase"><input type="checkbox" id="pdfRef" checked style="width:18px;height:18px;accent-color:#fff"> Include the quick reference page</label>
+    <div class="pdfnote" id="pdfNote">Makes a US Letter PDF with your character written in. Print it at 100% (actual size).</div>
+    <div class="hint" style="margin-top:14px;border-top:2px solid #fff;padding-top:10px">Your character saves in this browser automatically. To move it to another device, or keep a backup, copy the code below and paste it back in later.</div>
+    <div class="row" style="margin:8px 0">
+      <button class="btn alt sm" id="copyBtn">Copy my character</button>
+      <button class="btn alt sm" id="loadBtn">Load from box</button>
+      <button class="btn alt sm" id="resetBtn">New character</button>
+    </div>
+    <textarea id="io" placeholder="Paste a saved character here, then tap Load from box"></textarea>
+    <div class="hint" id="ioNote" style="margin-top:4px"></div>
+  </div>
+</div>
+<div class="foot">Brain &amp; Brawn &nbsp;|&nbsp; Character Creator &nbsp; ©2026 itschefff.ltd</div>
+</div>
+
+<script>
+"use strict";
+var FONTS=/*FONTS*/{};
+var GEOM=/*GEOM*/{};
+var STATIC_SVG=/*STATIC_SVG*/"";
+var PAGE2_JPEG=/*PAGE2*/"";
+</script>
+<script>
+(function(){
+"use strict";
+/* ---- fonts, embedded so the app works offline and prints the same ---- */
+var FACES={'Trade Winds':FONTS.ts,'IM Fell English SC':FONTS.fell,'Special Elite':FONTS.elite,'Rock Salt':FONTS.salt};
+function fontCss(){var c="";for(var k in FACES)c+="@font-face{font-family:'"+k+"';src:url(data:font/woff2;base64,"+FACES[k]+") format('woff2');font-display:swap}";return c;}
+document.getElementById("fontcss").textContent=fontCss();
+
+var SLOTS=[["head","Head"],["neck","Neck"],["torso","Torso"],["lhand","Left hand"],["rhand","Right hand"],["lwrist","Wrist (left)"],["rwrist","Wrist (right)"],["lring","Ring (left)"],["rring","Ring (right)"],["belt","Belt"],["legs","Legs"],["feet","Feet"]];
+var KEY="bnb-character-v3";
+function blank(){
+  var s={name:"",bg:"",race:"",rep:"",age:"",height:"",weight:"",eyes:"",hair:"",known:"",gold:0,
+    base:{brain:0,brawn:0},cur:{health:null,nerve:null},
+    bgk:"",bgi:"",slots:{},pack:[],extraPack:0,knacks:["","",""],powers:["","","","","",""],sq:[],notes:"",breath:false,portrait:""};
+  SLOTS.forEach(function(x){s.slots[x[0]]={n:"",brain:0,brawn:0,c:0};});
+  s.packc=[];for(var i=0;i<26;i++){s.pack.push("");s.packc.push(0);}
+  for(var j=0;j<5;j++)s.sq.push({t:"",k:j%2?"quirk":"scar",x:false});
+  return s;
+}
+var S=blank();
+var mem=null;
+function load(){
+  try{var t=localStorage.getItem(KEY);if(t){merge(JSON.parse(t));return;}}catch(e){}
+  if(mem){try{merge(JSON.parse(mem));}catch(e){}}
+}
+function merge(o){
+  var b=blank();
+  if(!o||typeof o!=="object")return;
+  Object.keys(b).forEach(function(k){
+    if(!(k in o))return;
+    if(k==="slots"){SLOTS.forEach(function(x){var v=o.slots&&o.slots[x[0]];if(v)b.slots[x[0]]={n:String(v.n||""),brain:num(v.brain),brawn:num(v.brawn),c:num(v.c)};});}
+    else if(k==="base"){["brain","brawn"].forEach(function(f){if(o.base&&f in o.base)b.base[f]=num(o.base[f]);});}
+    else if(k==="cur"){["health","nerve"].forEach(function(f){var v=o.cur&&o.cur[f];b.cur[f]=(v===null||v===undefined)?null:num(v);});}
+    else if(k==="pack"||k==="knacks"||k==="powers"){if(Array.isArray(o[k]))o[k].forEach(function(v,i){if(i<b[k].length)b[k][i]=String(v||"");});}
+    else if(k==="packc"){if(Array.isArray(o.packc))o.packc.forEach(function(v,i){if(i<26)b.packc[i]=num(v);});}
+    else if(k==="sq"){if(Array.isArray(o.sq))o.sq.forEach(function(v,i){if(i<5&&v)b.sq[i]={t:String(v.t||""),k:v.k==="quirk"?"quirk":"scar",x:!!v.x};});}
+    else if(k==="gold"||k==="extraPack"){b[k]=num(o[k]);}
+    else if(k==="breath"){b.breath=!!o.breath;}
+    else{b[k]=String(o[k]==null?"":o[k]);}
+  });
+  // older saves: free-text scars/quirks and counters become entries
+  if(!Array.isArray(o.sq)){
+    var n=0;
+    if(o.scars){b.sq[n++]={t:String(o.scars),k:"scar",x:false};}
+    if(o.quirks){b.sq[n++]={t:String(o.quirks),k:"quirk",x:false};}
+    var hs=o.adj&&num(o.adj.health),ns=o.adj&&num(o.adj.nerve);
+    var have={scar:o.scars?1:0,quirk:o.quirks?1:0};
+    while(n<5&&have.scar<hs){b.sq[n++]={t:"Scar",k:"scar",x:false};have.scar++;}
+    while(n<5&&have.quirk<ns){b.sq[n++]={t:"Quirk",k:"quirk",x:false};have.quirk++;}
+  }
+  S=b;
+}
+function save(){
+  var t=JSON.stringify(S);mem=t;
+  try{localStorage.setItem(KEY,t);}catch(e){}
+}
+function num(v){var n=parseInt(v,10);return isFinite(n)?n:0;}
+function sgn(n){return (n>=0?"+":"−")+Math.abs(n);}
+
+/* derived */
+function gear(stat){var t=0;SLOTS.forEach(function(x){t+=S.slots[x[0]][stat];});return t;}
+function total(stat){return S.base[stat]+gear(stat);}
+function defOf(stat){return 10+total(stat);}
+var POOL={health:{stat:"brawn",name:"Brawn",pc:"brawn",kind:"scar"},nerve:{stat:"brain",name:"Brain",pc:"brain",kind:"quirk"}};
+function adj(p){var n=0;S.sq.forEach(function(e){if(e.k===POOL[p].kind&&!e.x&&e.t.trim())n++;});return n;}
+function maxOf(p){return Math.max(1,10+total(POOL[p].stat)-adj(p));}
+function curOf(p){var m=maxOf(p);var c=S.cur[p];if(c===null)return m;return Math.max(0,Math.min(c,m));}
+function setCur(p,v){var m=maxOf(p);v=Math.max(0,Math.min(m,v));S.cur[p]=(v>=m)?null:v;}
+
+/* ui builders */
+function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e;}
+function buildStat(host,statKey,title,sub,pool){
+  host.textContent="";
+  var bar=el("div","bar");bar.appendChild(el("span",null,title));host.appendChild(bar);
+  var bd=el("div","bd");host.appendChild(bd);
+  var pl=el("div","pool");bd.appendChild(pl);
+  var top=el("div","top");pl.appendChild(top);
+  var left=el("div");left.appendChild(el("label","f",POOL[pool].name+" now / max"));
+  var big=el("div","big");left.appendChild(big);top.appendChild(left);
+  var right=el("div","hint");top.appendChild(right);
+  var pm=el("div","pm");
+  var dn=el("button","btn alt","− 1 hurt"),up=el("button","btn alt","+ 1 heal");
+  var dn5=el("button","btn alt","− 5");
+  pm.appendChild(dn5);pm.appendChild(dn);pm.appendChild(up);pl.appendChild(pm);
+  dn.onclick=function(){setCur(pool,curOf(pool)-1);changed();};
+  dn5.onclick=function(){setCur(pool,curOf(pool)-5);changed();};
+  up.onclick=function(){setCur(pool,curOf(pool)+1);changed();};
+  var status=el("div","status");status.hidden=true;pl.appendChild(status);
+  var two=el("div","two");bd.appendChild(two);
+  var bTot=el("div","box lg");bTot.appendChild(el("div","l","Modifier"));var tv=el("div","v","+0");bTot.appendChild(tv);bTot.appendChild(el("div","n","Base + Gear"));
+  var bDef=el("div","box lg");bDef.appendChild(el("div","l","Defense"));var dbig=el("div","v","10");bDef.appendChild(dbig);bDef.appendChild(el("div","n","10 + Modifier"));
+  two.appendChild(bTot);two.appendChild(bDef);
+  var three=el("div","three");bd.appendChild(three);
+  var bBase=el("div","box sm"),bGear=el("div","box sm"),bAdj=el("div","box sm");
+  bBase.appendChild(el("div","l","Base"));
+  var st=el("div","step");
+  var m=el("button",null,"−"),p=el("button",null,"+");
+  var bv=el("div","v","0");bv.style.minWidth="30px";
+  st.appendChild(m);st.appendChild(bv);st.appendChild(p);bBase.appendChild(st);
+  m.onclick=function(){S.base[statKey]--;changed();};
+  p.onclick=function(){S.base[statKey]++;changed();};
+  bGear.appendChild(el("div","l","Gear"));var gv=el("div","v","+0");bGear.appendChild(gv);
+  bAdj.appendChild(el("div","l",pool==="health"?"Scars":"Quirks"));
+  var av=el("div","v","0");bAdj.appendChild(av);
+  three.appendChild(bBase);three.appendChild(bGear);three.appendChild(bAdj);
+  host._u=function(){
+    bv.textContent=sgn(S.base[statKey]);
+    gv.textContent=sgn(gear(statKey));
+    tv.textContent=sgn(total(statKey));
+    dbig.textContent=String(defOf(statKey));
+    var mx=maxOf(pool),cu=curOf(pool);
+    big.textContent="";big.appendChild(document.createTextNode(String(cu)));
+    big.appendChild(el("small",null,"  / "+mx+" max"));
+    var tm=total(statKey),ad=adj(pool);right.textContent="10 "+(tm<0?"− ":"+ ")+Math.abs(tm)+(ad?" − "+ad:"")+" = "+mx;
+    av.textContent=String(ad);
+    if(cu<=0){status.hidden=false;status.textContent=(pool==="health")
+      ?"Dead Dead. Dead in 10 minutes unless tended. Tended: wake with 1 Brawn, Max −1, roll a scar."
+      :"Brain Dead. Lost for good in an hour unless calmed. Calmed: wake with 1 Brain, Max −1, roll a quirk.";}
+    else status.hidden=true;
+  };
+}
+
+var WEAR=["head","neck","torso","lwrist","rwrist"],HANDS=["lhand","rhand"];
+var CAT=[
+["Light weapon (dagger, knife, sling)",5,0,0,HANDS],["Standard weapon (sword, axe, mace, spear, pistol)",15,0,0,HANDS],["Bow or carbine",20,0,0,HANDS],["Heavy ranged weapon",40,0,0,HANDS],["Two-hander",40,0,0,HANDS],
+["Cap, helm or hardhat",50,0,1,["head"]],["Padded, leather or vest",50,0,1,["torso"]],["Chain or armored coat",200,0,2,["torso"]],["Plate or powered frame",450,0,3,["torso"]],
+["Shield or riot shield",50,0,1,HANDS],["Bracers or vambraces",50,0,1,["lwrist","rwrist"]],["Charm, symbol, hood or implant",50,1,0,WEAR],
+["Good light (lantern, battery lamp)",10,0,0,HANDS.concat(["belt","pack"])],["Basic light, bundle of 6",1,0,0,["pack"]],["Rations, bundle of 6 days",5,0,0,["pack"]],["Rope or cable, 50 ft",3,0,0,["pack"]],["Crowbar, pole, hammer and spikes, or similar tool",3,0,0,HANDS.concat(["belt","pack"])],["Lockpicks or hacking kit",20,0,0,["pack"]],["Healing supplies (herbs, medkit)",10,0,0,["pack"]],["Calming supplies (tea, tranquilizer)",10,0,0,["pack"]],["Pack animal or cargo drone",50,0,0,["pack"]]
+];
+function catFor(where){return CAT.filter(function(c){return c[4].indexOf(where)>=0;});}
+function catFind(name,where){var n=String(name).trim().toLowerCase();for(var i=0;i<CAT.length;i++){if(CAT[i][4].indexOf(where)>=0&&CAT[i][0].toLowerCase()===n)return CAT[i];}return null;}
+function mkList(id,where){
+  var dl=document.getElementById(id);if(dl)dl.remove();
+  dl=document.createElement("datalist");dl.id=id;
+  catFor(where).forEach(function(c){var o=document.createElement("option");o.value=c[0];
+    o.label=c[1]+" gold"+((c[2]||c[3])?" ("+(c[2]>=0?"+":"")+c[2]+"/"+(c[3]>=0?"+":"")+c[3]+")":"");dl.appendChild(o);});
+  document.body.appendChild(dl);return id;
+}
+
+function pickBtn(where,onpick,refund){
+  var w=el("div");w.style.cssText="position:relative;flex:none;width:40px;border:1.5px solid #fff;background:#000;display:flex;align-items:center;justify-content:center;font:400 16px/1 'IM Fell English SC',serif";
+  w.textContent="\u25BE";
+  var sel=document.createElement("select");sel.setAttribute("aria-label","Pick gear from the list");
+  sel.style.cssText="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px";
+  var o=document.createElement("option");o.value="";o.textContent="Pick gear…";sel.appendChild(o);
+  catFor(where).forEach(function(c,i){var x=document.createElement("option");x.value=CAT.indexOf(c);
+    x.textContent=c[0]+" \u2013 "+c[1]+((c[2]||c[3])?" ("+(c[2]>=0?"+":"")+c[2]+"/"+(c[3]>=0?"+":"")+c[3]+")":"");sel.appendChild(x);});
+  
+  
+  sel.onchange=function(){var v=sel.value;sel.value="";if(v==="")return;var c=CAT[+v];onpick(c);warnIfNeg();};
+  w.appendChild(sel);return w;
+}
+
+var toastT=null;
+function toast(t){
+  var e=document.getElementById("toast");
+  if(!e){e=document.createElement("div");e.id="toast";e.setAttribute("role","alert");
+    e.style.cssText="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);max-width:92vw;background:#fff;color:#000;border:2px solid #000;outline:2px solid #fff;padding:10px 14px;font:400 14px/1.3 'IM Fell English SC',serif;letter-spacing:.05em;text-transform:uppercase;z-index:99;text-align:center";
+    document.body.appendChild(e);}
+  e.textContent=t;e.style.display="block";clearTimeout(toastT);toastT=setTimeout(function(){e.style.display="none";},3500);
+}
+function canPay(){return true;}
+function overNote(){var e=document.getElementById("overNote");if(!e){var f=document.querySelector('[data-k="gold"]');if(!f)return;e=document.createElement("div");e.id="overNote";e.className="hint";e.style.cssText="color:#fff;text-transform:uppercase;font-family:'IM Fell English SC',serif;letter-spacing:.05em;margin-top:4px";f.closest("div[style*='grid-column']").appendChild(e);}
+  e.textContent=num(S.gold)<0?"Over budget by "+(-num(S.gold))+".":"";}
+function warnIfNeg(){overNote();if(num(S.gold)<0)toast("Heads up: this puts Wealth at "+num(S.gold)+".");}
+function setGold(v){S.gold=v;var f=document.querySelector('[data-k="gold"]');if(f)f.value=v;overNote();}
+function costInput(get,set){
+  var w=el("div");w.appendChild(el("span",null,"Cost"));
+  var i=el("input");i.type="number";i.inputMode="numeric";i.min="0";i.value=get()||"";i.placeholder="0";i.setAttribute("aria-label","Cost, subtracted from Wealth");
+  i.onchange=function(){var nv=Math.max(0,num(i.value));setGold(num(S.gold)+get()-nv);set(nv);i.value=nv||"";save();warnIfNeg();};
+  w.appendChild(i);w._i=i;return w;
+}
+function buildSlots(){
+  var host=document.getElementById("slots");host.textContent="";
+  SLOTS.forEach(function(x){
+    var k=x[0],d=S.slots[k];
+    var s=el("div","slot");s.appendChild(el("div","nm",x[1]));
+    var inp=el("input");inp.type="text";inp.value=d.n;inp.setAttribute("aria-label",x[1]+" item");
+    inp.placeholder="type or pick";
+    inp.oninput=function(){S.slots[k].n=inp.value;save();};
+    var cw;
+    inp.onchange=function(){
+      S.slots[k].n=inp.value;
+      if(!inp.value.trim()&&S.slots[k].c){setGold(num(S.gold)+S.slots[k].c);S.slots[k].c=0;save();buildSlots();}
+      else save();
+    };
+    var ir=el("div");ir.style.cssText="display:flex;gap:5px;align-items:stretch";inp.style.flex="1";inp.style.minWidth="0";
+    ir.appendChild(inp);
+    ir.appendChild(pickBtn(k,function(c){S.slots[k].n=c[0];setGold(num(S.gold)+(S.slots[k].c||0)-c[1]);S.slots[k].c=c[1];S.slots[k].brain=c[2];S.slots[k].brawn=c[3];changed();buildSlots();},function(){return S.slots[k].c||0;}));
+    s.appendChild(ir);
+    var mods=el("div","mods");
+    [["brain","Brain"],["brawn","Brawn"]].forEach(function(f){
+      var w=el("div");w.appendChild(el("span",null,f[1]));
+      var i=el("input");i.type="number";i.inputMode="numeric";i.value=d[f[0]]||0;i.setAttribute("aria-label",x[1]+" "+f[1]);
+      i.onchange=function(){S.slots[k][f[0]]=num(i.value);changed();};
+      w.appendChild(i);mods.appendChild(w);
+    });
+    cw=costInput(function(){return S.slots[k].c||0;},function(v){S.slots[k].c=v;});cw.style.gridColumn="1/-1";mods.appendChild(cw);
+    s.appendChild(mods);host.appendChild(s);
+  });
+}
+function buildPack(){
+  var host=document.getElementById("pack");host.textContent="";
+  var n=6+Math.max(0,S.extraPack);n=Math.min(n,S.pack.length);
+  for(var i=0;i<n;i++){
+    (function(i){
+      var row=el("div");row.style.cssText="display:flex;gap:6px;align-items:stretch;grid-column:1/-1";
+      var inp=el("input");inp.type="text";inp.value=S.pack[i];inp.placeholder=(i+1)+(i>=6?" (extra)":"");inp.style.flex="1";inp.style.minWidth="0";
+      var cw=costInput(function(){return S.packc[i]||0;},function(v){S.packc[i]=v;});
+      cw.firstChild.style.display="none";cw.style.width="70px";cw._i.placeholder="cost";
+      inp.oninput=function(){S.pack[i]=inp.value;save();updPackCount();};
+      inp.onchange=function(){
+        S.pack[i]=inp.value;
+        if(!inp.value.trim()&&S.packc[i]){setGold(num(S.gold)+S.packc[i]);S.packc[i]=0;cw._i.value="";}
+        save();
+      };
+      row.appendChild(inp);
+      row.appendChild(pickBtn("pack",function(c){S.pack[i]=c[0];inp.value=c[0];setGold(num(S.gold)+(S.packc[i]||0)-c[1]);S.packc[i]=c[1];cw._i.value=c[1];save();updPackCount();},function(){return S.packc[i]||0;}));
+      row.appendChild(cw);host.appendChild(row);
+    })(i);
+  }
+  updPackCount();
+}
+function updPackCount(){
+  var n=6+Math.max(0,S.extraPack);n=Math.min(n,S.pack.length);
+  var used=0;for(var i=0;i<n;i++)if(S.pack[i].trim())used++;
+  document.getElementById("packCount").textContent=used+" / "+n+" slots";
+}
+function buildKnacks(){
+  var host=document.getElementById("knacks");host.textContent="";
+  S.knacks.forEach(function(v,i){
+    var w=el("div");w.style.marginBottom="6px";
+    w.appendChild(el("label","f","Knack "+(i+1)));
+    var inp=el("input");inp.type="text";inp.value=v;
+    inp.oninput=function(){S.knacks[i]=inp.value;save();};
+    w.appendChild(inp);host.appendChild(w);
+  });
+}
+function buildPowers(){
+  var host=document.getElementById("powers");host.textContent="";
+  S.powers.forEach(function(v,i){
+    var w=el("div");w.style.marginBottom="6px";
+    var inp=el("input");inp.type="text";inp.value=v;inp.placeholder="Power "+(i+1);
+    inp.oninput=function(){S.powers[i]=inp.value;save();};
+    w.appendChild(inp);host.appendChild(w);
+  });
+}
+function buildSQ(){
+  var host=document.getElementById("sqList");host.textContent="";
+  S.sq.forEach(function(e,i){
+    var r=el("div","sq");
+    var seg=el("div","seg");
+    var a=el("button",e.k==="scar"?"on":"","Scar"),b=el("button",e.k==="quirk"?"on":"","Quirk");
+    a.onclick=function(){e.k="scar";changed();buildSQ();};
+    b.onclick=function(){e.k="quirk";changed();buildSQ();};
+    seg.appendChild(a);seg.appendChild(b);
+    var inp=el("input");inp.type="text";inp.value=e.t;inp.setAttribute("aria-label","Scar or quirk "+(i+1));
+    inp.oninput=function(){e.t=inp.value;changed();};
+    var lab=el("label","tr");var cb=el("input");cb.type="checkbox";cb.checked=!!e.x;
+    cb.onchange=function(){e.x=cb.checked;changed();};
+    lab.appendChild(cb);lab.appendChild(document.createTextNode("Treated"));
+    r.appendChild(seg);r.appendChild(inp);r.appendChild(lab);host.appendChild(r);
+  });
+}
+
+/* portrait */
+function paintPortrait(){
+  var p=document.getElementById("portrait");
+  if(S.portrait){p.style.backgroundImage="url("+S.portrait+")";p.textContent="";}
+  else{p.style.backgroundImage="none";p.textContent="portrait";p.className="portrait ph";}
+  if(S.portrait)p.className="portrait";
+}
+
+function setPortraitFromSrc(src,done,fail){
+  var im=new Image();
+  im.onload=function(){
+    var W=480,H=Math.round(W*190/150);
+    var c=document.createElement("canvas");c.width=W;c.height=H;
+    var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);
+    var sc=Math.max(W/im.width,H/im.height),w=im.width*sc,h=im.height*sc;
+    x.drawImage(im,(W-w)/2,(H-h)/2,w,h);
+    S.portrait=c.toDataURL("image/jpeg",0.82);save();paintPortrait();if(done)done();
+  };
+  im.onerror=function(){if(fail)fail();};
+  im.src=src;
+}
+document.getElementById("portBtn").onclick=function(){document.getElementById("portFile").click();};
+document.getElementById("portDel").onclick=function(){S.portrait="";save();paintPortrait();};
+document.getElementById("portFile").onchange=function(){
+  var f=this.files&&this.files[0];if(!f)return;
+  var fr=new FileReader();
+  fr.onload=function(){setPortraitFromSrc(fr.result);};
+  fr.readAsDataURL(f);this.value="";
+};
+
+/* bind simple fields */
+function bindFields(){
+  document.querySelectorAll("[data-k]").forEach(function(e){
+    var k=e.getAttribute("data-k");
+    if(e.type==="number")e.value=S[k]||0;else e.value=S[k]==null?"":S[k];
+    e.oninput=function(){
+      if(e.type==="number"){S[k]=num(e.value);if(k==="extraPack"){buildPack();}if(k==="gold")overNote();}else S[k]=e.value;
+      save();
+    };
+  });
+  document.querySelectorAll("[data-gold]").forEach(function(b){
+    b.onclick=function(){S.gold=num(S.gold)+num(b.getAttribute("data-gold"));document.querySelector('[data-k="gold"]').value=S.gold;save();};
+  });
+}
+
+
+/* backgrounds and wealth */
+var BGS=[["Thief","Sneaking, locks, pockets, hacking","Lockpicks or a hacking kit"],["Soldier","Drill, tactics, war stories","A shield or riot shield"],["Medic","First aid, remedies, poisons","2 healing supplies"],["Scholar","Languages, maps, records, forgery","Journal and writing tools"],["Hunter","Tracking, snares, ranged weapons","A ranged weapon and ammo"],["Pilot or sailor","Navigation, vehicles, ropes, weather","50 ft of rope or a vehicle key"],["Mystic","Omens, strange lore, rituals","One random power"],["Mechanic","Metalwork, machines, repair","A heavy tool (as a mace)"],["Gambler","Bluffing, odds, cheating","Loaded dice, fine clothes"],["Counselor","Rites, comfort, talking people down","A symbol of faith, 1 calming supply"],["Laborer","Darkness, tunnels, stonework","A pick and a lamp"],["Entertainer","Songs, rumors, high society","An instrument"]];
+(function(){
+  var fld0=document.querySelector('[data-k="bg"]');
+  var wrap=document.createElement("div");wrap.style.cssText="display:flex;gap:5px;align-items:stretch";
+  fld0.parentNode.insertBefore(wrap,fld0);wrap.appendChild(fld0);fld0.style.flex="1";fld0.style.minWidth="0";fld0.placeholder="type or pick";
+  var pb=document.createElement("div");pb.style.cssText="position:relative;flex:none;width:40px;border:1.5px solid #fff;background:#000;display:flex;align-items:center;justify-content:center;font:400 16px/1 'IM Fell English SC',serif";
+  pb.textContent="\u25BE";
+  var sel=document.createElement("select");sel.setAttribute("aria-label","Pick a background");
+  sel.style.cssText="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px";
+  var o=document.createElement("option");o.value="";o.textContent="Pick a background…";sel.appendChild(o);
+  var ro=document.createElement("option");ro.value="roll";ro.textContent="Roll 1d12 (random)";sel.appendChild(ro);
+  BGS.forEach(function(b,i){var x=document.createElement("option");x.value=i;x.textContent=(i+1)+". "+b[0];sel.appendChild(x);});
+  pb.appendChild(sel);wrap.appendChild(pb);
+  function note(t){document.getElementById("rollNote").textContent=t;}
+  function apply(i){
+    var b=BGS[i];S.bg=b[0];
+    var fld=document.querySelector('[data-k="bg"]');if(fld)fld.value=S.bg;
+    var msg=b[0]+": Knack "+b[1]+"; starting item "+b[2]+".";
+    if(!S.knacks[0].trim()||S.knacks[0]===S.bgk){S.knacks[0]=b[1];S.bgk=b[1];buildKnacks();}else msg+=" (Knack 1 was typed in by you, so it was left alone.)";
+    var n=Math.min(6+Math.max(0,S.extraPack),S.pack.length),placed=false,j;
+    if(S.bgi){for(j=0;j<n;j++){if(S.pack[j]===S.bgi&&!S.packc[j]){S.pack[j]=b[2];placed=true;break;}}}
+    if(!placed){for(j=0;j<n;j++){if(!S.pack[j].trim()){S.pack[j]=b[2];placed=true;break;}}}
+    if(placed){S.bgi=b[2];buildPack();}else msg+=" Pack is full, so add the item yourself.";
+    save();note(msg);
+  }
+  sel.onchange=function(){var v=sel.value;sel.value="";if(v==="")return;if(v==="roll"){var r=d(12);note("Rolled "+r+" on 1d12.");apply(r-1);var m=document.getElementById("rollNote");m.textContent="Rolled "+r+" on 1d12. "+m.textContent;}else apply(+v);};
+  document.getElementById("wealthRoll").onclick=function(){
+    var a=d(6),b=d(6),c=d(6),t=(a+b+c)*10;S.gold=t;
+    var fld=document.querySelector('[data-k="gold"]');if(fld)fld.value=t;
+    save();note("Wealth: 3d6 ("+a+"+"+b+"+"+c+") × 10 = "+t+".");
+  };
+})();
+
+function shift(a,b){if(S.base[a]>=5||S.base[b]<=-5)return;S.base[a]++;S.base[b]--;changed();}
+document.getElementById("shBrain").onclick=function(){shift("brain","brawn");};
+document.getElementById("shBrawn").onclick=function(){shift("brawn","brain");};
+document.getElementById("shReset").onclick=function(){S.base.brain=0;S.base.brawn=0;changed();};
+function changed(){save();refresh();}
+function refresh(){
+  document.getElementById("card-brain")._u();
+  document.getElementById("card-brawn")._u();
+  document.getElementById("breathUsed").checked=!!S.breath;
+  updRoll();
+}
+
+/* rest */
+var breathPool="nerve";
+function restNote(t){document.getElementById("restNote").textContent=t;}
+function setSeg(ids,on){ids.forEach(function(id){document.getElementById(id).classList.toggle("on",id===on);});}
+document.getElementById("bpHealth").onclick=function(){breathPool="health";setSeg(["bpHealth","bpNerve"],"bpHealth");};
+document.getElementById("bpNerve").onclick=function(){breathPool="nerve";setSeg(["bpHealth","bpNerve"],"bpNerve");};
+function d(n){return 1+Math.floor(Math.random()*n);}
+document.getElementById("restBreath").onclick=function(){
+  if(S.breath){restNote("You already caught your breath this delve. Tap New delve to clear it.");return;}
+  var r=d(6);setCur(breathPool,curOf(breathPool)+r);S.breath=true;changed();
+  restNote("Caught your breath: rolled 1d6 = "+r+", +"+r+" "+POOL[breathPool].name+". Once per delve.");
+};
+document.getElementById("breathUsed").onchange=function(){S.breath=this.checked;save();};
+document.getElementById("newDelve").onclick=function(){S.breath=false;changed();restNote("New delve: Catch Your Breath is ready again.");};
+document.getElementById("restCamp").onclick=function(){
+  var msg=[];
+  ["nerve","health"].forEach(function(p){
+    var lost=maxOf(p)-curOf(p);var back=Math.ceil(lost/2);setCur(p,curOf(p)+back);
+    msg.push(POOL[p].name+" +"+back);
+  });
+  changed();restNote("Camp: "+msg.join(", ")+". The Referee rolls for wanderers.");
+};
+document.getElementById("restSafe").onclick=function(){
+  S.cur.health=null;S.cur.nerve=null;S.breath=false;changed();restNote("Safe rest: Brain and Brawn are full, and Catch Your Breath is ready again.");
+};
+
+/* roller */
+var R={stat:"brain",mode:"norm",dc:""};
+var logArr=[];
+function updRoll(){
+  var t=total(R.stat);
+  var b=document.getElementById("rollBtn");
+  var ex=num(document.getElementById("extra").value);
+  var tot=t+ex;
+  b.textContent="Roll 1d20 "+sgn(tot);
+  document.querySelectorAll("#dcChips .chip").forEach(function(c){c.classList.toggle("on",String(c.getAttribute("data-dc"))===String(R.dc));});
+}
+document.getElementById("rsBrawn").onclick=function(){R.stat="brawn";setSeg(["rsBrawn","rsBrain"],"rsBrawn");updRoll();};
+document.getElementById("rsBrain").onclick=function(){R.stat="brain";setSeg(["rsBrawn","rsBrain"],"rsBrain");updRoll();};
+document.getElementById("rmAdv").onclick=function(){R.mode="adv";setSeg(["rmAdv","rmNorm","rmDis"],"rmAdv");};
+document.getElementById("rmNorm").onclick=function(){R.mode="norm";setSeg(["rmAdv","rmNorm","rmDis"],"rmNorm");};
+document.getElementById("rmDis").onclick=function(){R.mode="dis";setSeg(["rmAdv","rmNorm","rmDis"],"rmDis");};
+document.getElementById("extra").oninput=updRoll;
+document.getElementById("dc").oninput=function(){R.dc=this.value;updRoll();};
+document.querySelectorAll("#dcChips .chip").forEach(function(c){
+  c.onclick=function(){R.dc=c.getAttribute("data-dc");document.getElementById("dc").value=R.dc;updRoll();};
+});
+function addLog(s){logArr.unshift(s);logArr=logArr.slice(0,6);var u=document.getElementById("log");u.textContent="";logArr.forEach(function(x){u.appendChild(el("li",null,x));});}
+document.getElementById("rollBtn").onclick=function(){
+  var a=d(20),b2=(R.mode==="norm")?null:d(20);
+  var kept=a;
+  if(b2!==null)kept=(R.mode==="adv")?Math.max(a,b2):Math.min(a,b2);
+  var ex=num(document.getElementById("extra").value);
+  var mod=total(R.stat)+ex;
+  var tot=kept+mod;
+  var out=document.getElementById("rollOut");out.hidden=false;out.textContent="";
+  out.appendChild(el("div","n",String(tot)));
+  var detail=(b2===null?"1d20: "+a:"2d20: "+a+" and "+b2+" ("+(R.mode==="adv"?"keep higher":"keep lower")+"), kept "+kept)+" "+sgn(mod)+" ("+(R.stat==="brawn"?"Brawn":"Brain")+""+(ex?" + extra":"")+")";
+  out.appendChild(el("div","d",detail));
+  var dcv=(R.dc===""||R.dc==null)?null:num(R.dc);
+  var tag,good=null;
+  if(kept===20){tag="Natural 20: critical success";good=true;}
+  else if(kept===1){tag="Natural 1: fumble";good=false;}
+  else if(dcv!==null){good=tot>=dcv;tag=(good?"Success":"Fail")+" vs DC "+dcv;}
+  if(tag){var t=el("div","tag"+(good?"":" bad"),tag);out.appendChild(t);}
+  addLog((R.stat==="brawn"?"Brawn":"Brain")+" roll: "+tot+(tag?" ("+tag+")":""));
+};
+document.querySelectorAll("[data-die]").forEach(function(b){
+  b.onclick=function(){
+    var n=num(b.getAttribute("data-die"));
+    var crit=document.getElementById("critDmg").checked;
+    var r1=(n===1)?1:d(n),r2=crit?((n===1)?1:d(n)):null;
+    var tot=r1+(r2||0);
+    var out=document.getElementById("dmgOut");out.hidden=false;out.textContent="";
+    out.appendChild(el("div","n",String(tot)));
+    out.appendChild(el("div","d",(n===1?"Fists":"1d"+n)+": "+r1+(r2!==null?" + "+r2+" (critical, rolled twice)":"")+" damage"));
+    addLog("Damage "+(n===1?"fists":"1d"+n)+(crit?" crit":"")+": "+tot);
+  };
+});
+
+/* backup */
+function note(t){document.getElementById("ioNote").textContent=t;}
+document.getElementById("copyBtn").onclick=function(){
+  var t=JSON.stringify(S);var io=document.getElementById("io");io.value=t;io.focus();io.select();
+  var done=false;
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){note("Copied. Paste it somewhere safe.");},function(){note("Select all and copy the code in the box.");});done=true;}}catch(e){}
+  if(!done)note("Select all and copy the code in the box.");
+};
+document.getElementById("loadBtn").onclick=function(){
+  var t=document.getElementById("io").value.trim();
+  if(!t){note("Paste a saved character into the box first.");return;}
+  try{var o=JSON.parse(t);merge(o);save();init();note("Character loaded.");}
+  catch(e){note("That doesn't look like a saved character.");}
+};
+var resetArmed=false;
+document.getElementById("resetBtn").onclick=function(){
+  var b=this;
+  if(!resetArmed){resetArmed=true;b.textContent="Tap again to erase";setTimeout(function(){resetArmed=false;b.textContent="New character";},3500);return;}
+  resetArmed=false;b.textContent="New character";S=blank();save();init();note("Started a fresh character.");
+};
+
+/* ================= PDF export ================= */
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+var _ctx=null;
+function measure(s,size){if(!_ctx)_ctx=document.createElement("canvas").getContext("2d");_ctx.font=size+"px 'Rock Salt'";return _ctx.measureText(s).width;}
+function sheetSVG(){
+  var g=GEOM,out=[];
+  var BASE_OFF=0.28; // baseline offset (em) for Rock Salt, centred on cy
+  function ink(txt,x,cy,size,o){
+    txt=String(txt==null?"":txt);if(!txt.trim())return;
+    o=o||{};
+    if(o.maxW){var w=measure(txt,size);if(w>o.maxW)size=Math.max(7,size*o.maxW/w);}
+    var anchor=o.mid?"middle":"start";
+    out.push('<text x="'+x.toFixed(1)+'" y="'+(cy+BASE_OFF*size).toFixed(1)+'" font-family="Rock Salt" font-size="'+size.toFixed(1)+'" fill="#1b2a52" text-anchor="'+anchor+'">'+esc(txt)+'</text>');
+  }
+  function n(v){return v<0?"-"+Math.abs(v):(v>0?"+"+v:"0");}
+  /* stat cards */
+  function card(x,pool,stat){
+    var y0=g.CY+g.CBAR,hw=(g.CWC-20-8)/2,bw=(g.CWC-20-16)/3;
+    ink(curOf(pool),x+g.CWC*0.25,y0+44,22,{mid:1});ink(maxOf(pool),x+g.CWC*0.75,y0+44,22,{mid:1});
+    ink(n(total(stat)),x+10+hw-22,y0+90,17,{mid:1});ink(defOf(stat),x+18+2*hw-22,y0+90,17,{mid:1});
+    var vals=[n(S.base[stat]),n(gear(stat)),String(adj(pool))];
+    for(var i=0;i<3;i++)ink(vals[i],x+10+i*(bw+8)+bw-15,y0+135,12.5,{mid:1});
+  }
+  card(g.LX,"nerve","brain");card(g.CRX,"health","brawn");
+  /* slots */
+  var LS=["head","neck","rhand","rwrist","rring","belt"],RS=["torso","lhand","lwrist","lring","legs","feet"];
+  [[LS,g.SLOT_X[0]],[RS,g.SLOT_X[1]]].forEach(function(p){
+    p[0].forEach(function(k,i){
+      var d=S.slots[k],x=p[1],y=g.S0+i*g.SP;
+      var has=d.n.trim()||d.brain||d.brawn;
+      if(!has)return;
+      ink(d.n,x+11,y+g.SH-12,13.8,{maxW:g.SW-8-92-11-8});
+      var bx=x+g.SW-8-92,by=y+(g.SH-26)/2+3;
+      ink(n(d.brain),bx+23,by+14,15,{mid:1});ink(n(d.brawn),bx+69,by+14,15,{mid:1});
+    });
+  });
+  /* catch your breath, wealth */
+  var gw=16+9+135,gx=g.PORT_X+(g.PORT_W-gw)/2,cyb=g.S0+g.CBH/2;
+  if(S.breath)out.push('<path d="M'+(gx+3)+' '+(cyb)+' L'+(gx+7)+' '+(cyb+5)+' L'+(gx+14)+' '+(cyb-6)+'" fill="none" stroke="#1b2a52" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>');
+  ink(S.gold||"",g.PORT_X+98,g.WEALTH_Y+28,19.2,{maxW:g.PORT_W-98-12});
+  /* identity */
+  var w1=(768-28)/3,w2=(768-48)/5;
+  function fld(i,row,lw,s,w,y,size){ink(s,g.LX+i*(w+(row===1?14:12))+lw,y+13,size||15.6,{maxW:w-lw-4});}
+  fld(0,1,50,S.name,w1,g.ID1);fld(1,1,50,S.race,w1,g.ID1);fld(2,1,94,S.bg,w1,g.ID1);
+  fld(0,2,36,S.age,w2,g.ID2);fld(1,2,56,S.height,w2,g.ID2);fld(2,2,58,S.weight,w2,g.ID2);fld(3,2,42,S.eyes,w2,g.ID2);fld(4,2,44,S.hair,w2,g.ID2);
+  ink(S.known,g.LX+84,g.ID3+13,15.6,{maxW:768-84-4});
+  for(var pi=0;pi<6;pi++){var py2=g.PORT_Y+g.BAR+30+((g.PH-g.BAR-52)/5.0)*pi;ink(S.powers[pi],g.PORT_X+12,py2-10,12.6,{maxW:g.PORT_W-24});}
+  /* inventory (the sheet has 12 lines) */
+  var bt=g.P0+g.BAR,shown=0,total12=0;
+  for(var i=0;i<12;i++){
+    var y=(i<6)?bt+20+22*i:bt+178+22*(i-6);
+    ink(S.pack[i],g.LX+40,y-10,13.2,{maxW:g.CW-40-14});
+  }
+  var more=0;for(var j=12;j<S.pack.length;j++)if(S.pack[j].trim())more++;
+  if(more)ink("+"+more+" more in your app",g.LX+g.CW-14,bt+154-9,9,{mid:0});
+  /* knacks */
+  for(var k=0;k<3;k++)ink(S.knacks[k],g.RX+34,bt+30+32*k-11,13.2,{maxW:g.CW-34-14});
+  /* scars and quirks */
+  var sb=g.SCAR_Y+g.BAR;
+  S.sq.forEach(function(e,i){
+    var y=sb+28+28*i;
+    if(e.t.trim())ink((e.k==="scar"?"Scar: ":"Quirk: ")+e.t,g.RX+14,y-11,13.2,{maxW:g.CW-92-14-6});
+    if(e.x)out.push('<path d="M'+(g.RX+g.CW-77)+' '+(y-6)+' L'+(g.RX+g.CW-73)+' '+(y-1)+' L'+(g.RX+g.CW-66)+' '+(y-11)+'" fill="none" stroke="#1b2a52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>');
+  });
+  /* portrait inside the knotwork */
+  var pic="";
+  if(S.portrait){
+    var px=g.PTX+17.5,py=g.CY+17.5,pw=g.PTW-35,ph=g.PTH-35;
+    pic='<clipPath id="pc"><rect x="'+px+'" y="'+py+'" width="'+pw+'" height="'+ph+'"/></clipPath><image href="'+S.portrait+'" x="'+px+'" y="'+py+'" width="'+pw+'" height="'+ph+'" preserveAspectRatio="xMidYMid slice" clip-path="url(#pc)"/>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="2550" height="3300" viewBox="0 0 '+g.W+' '+g.H+'"><style>'+fontCss()+'</style><rect width="'+g.W+'" height="'+g.H+'" fill="#fff"/>'+STATIC_SVG+pic+out.join("")+'</svg>';
+}
+function b64bytes(b){var s=atob(b),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return a;}
+function jpegInfo(b){
+  var i=2;
+  while(i<b.length){
+    if(b[i]!==0xFF){i++;continue;}
+    var m=b[i+1];
+    if(m>=0xC0&&m<=0xCF&&m!==0xC4&&m!==0xC8&&m!==0xCC){return {h:(b[i+5]<<8)|b[i+6],w:(b[i+7]<<8)|b[i+8],c:b[i+9]};}
+    i+=2+((b[i+2]<<8)|b[i+3]);
+  }
+  throw new Error("bad jpeg");
+}
+function enc(s){var a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i)&255;return a;}
+function makePDF(pages){
+  var chunks=[],pos=0,offs=[];
+  function put(u8){chunks.push(u8);pos+=u8.length;}
+  function putS(s){put(enc(s));}
+  putS("%PDF-1.4\n%\xE2\xE3\xCF\xD3\n");
+  function obj(id,body){offs[id]=pos;putS(id+" 0 obj\n"+body+"\nendobj\n");}
+  var kids=[],N=pages.length;
+  for(var i=0;i<N;i++)kids.push((3+3*i)+" 0 R");
+  obj(1,"<< /Type /Catalog /Pages 2 0 R >>");
+  obj(2,"<< /Type /Pages /Kids ["+kids.join(" ")+"] /Count "+N+" >>");
+  for(var p=0;p<N;p++){
+    var pg=pages[p],id=3+3*p,info=jpegInfo(pg);
+    obj(id,"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /XObject << /Im0 "+(id+2)+" 0 R >> >> /Contents "+(id+1)+" 0 R >>");
+    var cs="q 612 0 0 792 0 0 cm /Im0 Do Q";
+    obj(id+1,"<< /Length "+cs.length+" >>\nstream\n"+cs+"\nendstream");
+    offs[id+2]=pos;
+    putS((id+2)+" 0 obj\n<< /Type /XObject /Subtype /Image /Width "+info.w+" /Height "+info.h+" /ColorSpace /"+(info.c===1?"DeviceGray":"DeviceRGB")+" /BitsPerComponent 8 /Filter /DCTDecode /Length "+pg.length+" >>\nstream\n");
+    put(pg);putS("\nendstream\nendobj\n");
+  }
+  var xr=pos,tot=3*N+3;
+  putS("xref\n0 "+tot+"\n0000000000 65535 f \n");
+  for(var k=1;k<tot;k++)putS(("0000000000"+offs[k]).slice(-10)+" 00000 n \n");
+  putS("trailer\n<< /Size "+tot+" /Root 1 0 R >>\nstartxref\n"+xr+"\n%%EOF\n");
+  return new Blob(chunks,{type:"application/pdf"});
+}
+function setPdfNote(t){document.getElementById("pdfNote").textContent=t;}
+document.getElementById("pdfBtn").onclick=function(){
+  var btn=this;btn.disabled=true;btn.textContent="Making your PDF…";
+  var done=function(msg){btn.disabled=false;btn.textContent="Download filled sheet (PDF)";if(msg)setPdfNote(msg);};
+  var fam=["Rock Salt","Trade Winds","IM Fell English SC","Special Elite"];
+  Promise.all(fam.map(function(f){return document.fonts.load("16px '"+f+"'");})).then(function(){
+    var svg=sheetSVG();
+    var url=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));
+    var img=new Image();
+    img.onload=function(){
+      var go=function(){
+        var c=document.createElement("canvas");c.width=2550;c.height=3300;
+        var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,2550,3300);x.drawImage(img,0,0,2550,3300);
+        URL.revokeObjectURL(url);
+        c.toBlob(function(b){
+          if(!b){done("Your browser could not make the PDF. Try a desktop browser.");return;}
+          b.arrayBuffer().then(function(buf){
+            var pages=[new Uint8Array(buf)];
+            if(document.getElementById("pdfRef").checked)pages.push(b64bytes(PAGE2_JPEG));
+            var pdf=makePDF(pages);
+            var nm=(S.name||"character").replace(/[^A-Za-z0-9 _-]/g,"").trim().replace(/\s+/g,"-")||"character";
+            var fn="Brain-and-Brawn-"+nm+".pdf";
+            var plain=function(){var u=URL.createObjectURL(pdf),a=document.createElement("a");a.href=u;a.download=fn;document.body.appendChild(a);a.click();setTimeout(function(){document.body.removeChild(a);URL.revokeObjectURL(u);},800);done("PDF ready. If it did not download, allow downloads for this page, then try again.");};
+            var cl=window.claude&&window.claude.use?window.claude.use("downloads"):Promise.resolve(null);
+            Promise.race([cl,new Promise(function(r){setTimeout(function(){r(null);},2500);})]).then(function(dl){
+              if(dl&&dl.save){dl.save({filename:fn,data:pdf}).then(function(){done("PDF saved.");},function(e){done(e&&e.code==="declined"?"Download cancelled.":"Could not save the PDF here. Open the app in a full browser tab and try again.");});}
+              else plain();
+            },plain);
+            return;
+            done("PDF ready. If it did not download, allow downloads for this page, then try again.");
+          });
+        },"image/jpeg",0.94);
+      };
+      if(img.decode){img.decode().then(function(){setTimeout(go,120);},function(){setTimeout(go,300);});}else setTimeout(go,300);
+    };
+    img.onerror=function(){done("Could not draw the sheet. Try again.");};
+    img.src=url;
+  }).catch(function(){done("Could not load the fonts. Try again.");});
+};
+
+function init(){
+  buildStat(document.getElementById("card-brain"),"brain","brain","wits · lore · will. Your Modifier adds to rolls.","nerve");
+  buildStat(document.getElementById("card-brawn"),"brawn","brawn","might · speed · grit. Your Modifier adds to rolls.","health");
+  buildSlots();buildPack();buildKnacks();buildPowers();buildSQ();bindFields();overNote();paintPortrait();refresh();
+}
+load();init();
+})();
+</script>
+</body>
+</html>

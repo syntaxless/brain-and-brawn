@@ -1,0 +1,5 @@
+GOOD STATE: 2026-12-03 (sheet v7: centred reference text, zebra rows, Catch Your Breath frame)
+Design artifact 3029f458-e947-4fd7-ac47-9ff226872c2a -> version 1796365463-2413
+App artifact ba6c4199-4d99-49cc-9dda-ffd1236fc0f1 -> version 1796363927-ad28
+Rules doc rev ~126, Quick Ref rev 46
+Local: /home/claude/bnb-snapshots/bnb-v7-good-2026-12-03.tgz  (tar xzf to restore)

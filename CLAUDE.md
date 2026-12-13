@@ -1,0 +1,38 @@
+# Brain & Brawn: working rules
+
+**This repo is the single source of truth.** Everything published is built from `source/`
+(see `source/README.md`). Never rebuild from a private copy, a chat's own scratch files, or
+the old archive on the author's drive.
+
+1. Change the source (`source/books/<setting>/*.html`, `source/modules/<module>/*.md`, art), then rebuild:
+   `python3 source/books/build_books.py <setting>` / `python3 source/modules/build_modules.py <module>`.
+2. Commit the source change **and** the rebuilt PDFs together.
+3. Work on a branch and open a pull request. Don't push straight to `main`.
+4. Before opening the PR, check the rebuilt PDF only changed where you meant to:
+   `diff <(pdftotext old.pdf - ) <(pdftotext new.pdf -)` and the page count.
+5. Don't edit a PDF without its source. If a published file has no source in `source/`
+   yet (character sheets, character creator, see `source/legacy/README.md`), move its
+   pipeline into `source/` first.
+
+Rules content that must survive every rebuild (it lives in the HTML, not in a post-build step):
+- Boons have a Cost of 1-3 (see "Boon Cost" in `source/README.md`). A new boon needs a Cost.
+- Fantasy boons can use Brawn (marked *). The other four settings don't have that yet.
+
+## Decisions (from the author)
+
+- **Fantasy only for now.** Polish changes in Fantasy. Don't touch Western, Sci-Fi, Modern or Victorian until the author asks for a roll-out.
+- **Difficulty:** DC 12 is fair, 16 is hard or dangerous, 20 is heroic.
+- **Revision dates:** a module's cover date changes with every PDF update. Set `revised:` in the module's front matter when you rebuild it.
+- **Art:** Midjourney, one engraved style. Add `--sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png` to every prompt (default model V9, `--v 7` when using `--oref`). Process art before it goes in `art/` (grayscale, sharpen, resize to the slot, cut to 8 gray levels); the exact recipe, slot sizes and every prompt are in `source/art-briefs/midjourney-prompts.md`. Generate banners at 4:1 (see `source/art-briefs/Art-Ratios.md`). The page shows them cropped in a 5:1 slot (combat) or 5.5:1 slot (ruins), because full 4:1 pushed the Rules to 10 pages and the Players Reference to 5.
+- **Page counts must hold:** Fantasy Rules 9, Players Reference 4, Stewards Reference 1, Modules 1-3: 16, 8, 9.
+- **Batch art swaps** into one rebuild.
+- **Copyright line:** "©2026 itschefff.ltd".
+- **Modules:** tiers are Module 1 New Players, Module 2 Experienced Players, Module 3 Advanced Players. Taglines are the author's own wording (story teasers; avoid more taglines built on "how"). Module 1 has been redone in the Module 2/3 layout (one beat per page); a full-zoom page check was never done.
+- **Steward voice:** describe a foe's condition in words only. Leave downtime for shopping, healing and talking to townspeople. No unplanned rescues.
+
+## Known issues
+
+- Stewards Reference, "Items with boons": the lead ("Roll 1d8 ... or roll 1d12") mixes the item roll and the boon roll. Reword it in each setting's `ref.html`.
+
+The website is published by `.github/workflows/pages.yml`, which leaves out `source/`,
+`skins/`, `creator-templates/` and these docs.

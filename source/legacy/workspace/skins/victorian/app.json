@@ -1,0 +1,93 @@
+{
+ "head": [
+  "Pirata One",
+  "pirata.woff2"
+ ],
+ "label": [
+  "Cinzel",
+  "cinzel.woff2"
+ ],
+ "body": [
+  "IM Fell English",
+  "fellen.woff2"
+ ],
+ "transform": "capitalize",
+ "cur": "pounds",
+ "key": "bnb-victorian-v1",
+ "edition": "Victorian Edition",
+ "svg": "wv/p-sheet-composite.svg",
+ "page2": "victorian-page2.png",
+ "orn": "content:\"\\2726\";position:absolute;top:50%;font:400 12px/1 sans-serif;color:#fff;transform:translateY(-50%)",
+ "dv": ".dv i{width:auto;height:auto;background:none;transform:none;font-style:normal;font-size:13px;line-height:1;color:#fff}.dv i::before{content:\"\\2726\"}",
+ "css": ".bar{font-size:clamp(18px,5.4vw,25px)!important}h1.title{font-size:clamp(34px,9.5vw,50px)!important}",
+ "app_replace": [
+  [
+   "Light weapon (dagger, knife, sling)",
+   "Light weapon (knife, derringer, sword-cane)"
+  ],
+  [
+   "Standard weapon (sword, axe, mace, spear)",
+   "Standard weapon (revolver, saber, silver stake, club)"
+  ],
+  [
+   "[\"Bow\",20",
+   "[\"Rifle\",20"
+  ],
+  [
+   "Cap or helm",
+   "Hat or bowler"
+  ],
+  [
+   "Padded, leather or vest",
+   "Waistcoat or leather coat"
+  ],
+  [
+   "Chain or armored coat",
+   "Greatcoat or heavy cloak"
+  ],
+  [
+   "[\"Plate\",450",
+   "[\"Iron plate\",450"
+  ],
+  [
+   "[\"Shield\",50",
+   "[\"Buckler\",50"
+  ],
+  [
+   "Bracers or vambraces",
+   "Bracers or cuffs"
+  ],
+  [
+   "Charm, symbol, hood or relic",
+   "Charm, locket, veil or relic"
+  ],
+  [
+   "(lantern, oil lamp)",
+   "(lantern, gas lamp)"
+  ],
+  [
+   "(herbs, salve)",
+   "(smelling salts, bandages)"
+  ],
+  [
+   "Magic, prayer or miracles.",
+   "The occult, prayer or séance."
+  ],
+  [
+   "\"A shield\"",
+   "\"A buckler\""
+  ],
+  [
+   "[\"Medic\"",
+   "[\"Physician\""
+  ],
+  [
+   "[\"Mystic\",\"Omens, strange lore, rituals\"",
+   "[\"Medium\",\"Séances, omens, strange lore\""
+  ],
+  [
+   "[\"Counselor\"",
+   "[\"Parson\""
+  ]
+ ]
+}
