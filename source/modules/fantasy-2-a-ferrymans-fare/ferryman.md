@@ -54,9 +54,9 @@ Pip leans in at the Drowned Lantern. "Tall man. Soaked through, and it hasn't ra
 @@two
 :::steward
 - **The note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
-- **No deal with Harrow?** The Reeve gives the party his name and street.
-- **Pip** talks for 5 Wealth and shows the coin. The stranger has also stood under the Reeve's window.
-- **Maren Ashby**, at the Cot House, explains what the coin does.
+- **No deal with Harrow?** The Reeve gives the party Harrow's name and street.
+- **Pip** talks for 5 Wealth and shows the coin. He says the stranger has also stood under the Reeve's window.
+- **Maren Ashby**, at the Cot House, explains what the coin does, if she is asked well.
 :::
 @@|
 **Ways through.**
@@ -153,7 +153,7 @@ Steps drop between leaning houses to a blue door. Behind the house, one window h
 :::steward
 - **The date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
 - **The watch.** Sallis, the lean man from Module 1, guards the door. A heavy chest went in.
-- **Osric** has dice debts of 60 Wealth.
+- **Osric** has dice debts of 60 Wealth. He would do a great deal to clear them.
 :::
 @@|
 **Ways through.**
