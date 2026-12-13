@@ -20,12 +20,14 @@ Rules content that must survive every rebuild (it lives in the HTML, not in a po
 
 ## Decisions (from the author)
 
-- **Fantasy first.** Polish a change in Fantasy, then roll it out to Western, Sci-Fi, Modern and Victorian.
+- **Fantasy only for now.** Polish changes in Fantasy. Don't touch Western, Sci-Fi, Modern or Victorian until the author asks for a roll-out.
 - **Difficulty:** DC 12 is fair, 16 is hard or dangerous, 20 is heroic.
 - **Revision dates:** a module's cover date changes with every PDF update. Set `revised:` in the module's front matter when you rebuild it.
-- **Art:** generate banners at their slot ratio (4:1); see `source/art-briefs/Art-Ratios.md`. Midjourney art with the shared style reference has replaced the GPT art.
+- **Art:** Midjourney, one engraved style. Add `--sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png` to every prompt (default model V9, `--v 7` when using `--oref`). Reduce art to 8 gray levels before it goes in `art/`. Generate banners at 4:1 (see `source/art-briefs/Art-Ratios.md`). The page shows them cropped in a 5:1 slot (combat) or 5.5:1 slot (ruins), because full 4:1 pushed the Rules to 10 pages and the Players Reference to 5.
+- **Page counts must hold:** Fantasy Rules 9, Players Reference 4, Stewards Reference 1, Modules 1-3: 16, 8, 9.
+- **Batch art swaps** into one rebuild.
 - **Copyright line:** "©2026 itschefff.ltd".
-- **Modules:** taglines are story teasers. Module 3 is for Advanced Players. Module 1 is being redone in the Module 2/3 layout (one beat per page), with new art.
+- **Modules:** tiers are Module 1 New Players, Module 2 Experienced Players, Module 3 Advanced Players. Taglines are the author's own wording (story teasers; avoid more taglines built on "how"). Module 1 is being redone in the Module 2/3 layout (one beat per page), with new art.
 - **Steward voice:** describe a foe's condition in words only. Leave downtime for shopping, healing and talking to townspeople. No unplanned rescues.
 
 ## Known issues

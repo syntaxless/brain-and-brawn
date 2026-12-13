@@ -23,7 +23,8 @@ If Playwright can't find its own Chromium, set `BNB_CHROMIUM=/path/to/chromium`.
 
 The book HTML files are self-contained (fonts inlined). Edit the text right in the HTML.
 Each setting's `pdf.py` holds its footer and page-fitting; `build_books.py` runs it,
-renders the one-page Stewards Reference, and turns Fantasy art gray.
+renders the one-page Stewards Reference (shrinking zoom until it fits on one page), and re-encodes
+Fantasy and module images as gray (this replaces the old `shrink.py` step, same file sizes).
 
 ## Boon Cost
 
