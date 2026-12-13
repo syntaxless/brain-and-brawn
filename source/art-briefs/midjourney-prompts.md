@@ -903,3 +903,42 @@ A flat orthographic plan-view map drawn straight down from directly above, like 
 ```
 A flat orthographic plan-view map drawn straight down from directly above, like a surveyor's chart in black ink on white parchment. No perspective, no horizon, no depth, no 3D shading, no scenery. Labels none. Layout left to right: a small village of tiny roof outlines at the left edge; a round pit with a rope descending into a large flooded hall shown as a floor plan with a grid of round pillar circles; a short straight tunnel to a small chained chamber drawn as a plain rectangle; a stair drawn as parallel lines leading up to a ruined chapel drawn as a broken rectangle; a long straight causeway across marsh to a round island with a circular shrine. Old-chart feel with decorative reeds, water ripples and hatched walls. Pen-and-ink woodcut engraving linework, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame, perspective, 3D, landscape, cutaway, horizon, isometric, scene
 ```
+
+---
+
+## Optional inline images for the Module 2 and 3 second pages (not yet generated)
+
+Added Dec 13, 2026 when Modules 2 and 3 were regrouped by beat. Only the first page of a beat has a banner; the second pages have room for one small inline image each. None are required: the pages build without them. To add one, put `[[ART|<label>|<short description>|sm]]` in the page's markdown (`sm` = 78% width) and save the processed PNG as `art/<label as slug>.png`. Add `--sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png` and generate at `--ar 47:20 --v 9` (or 3:2 for a spot), then process as in "Module art" above.
+
+| Label | Goes on | Page |
+| --- | --- | --- |
+| The barge at night | Module 2, The Cressford Road: Night on the Water | after the Read aloud box |
+| The foundry in chaos | Module 2, Melt Night: The Run | after the Read aloud box |
+| Under the wheel | Module 3, The Drowned Mill: Under the Wheel | after the Read aloud box |
+| The crossbowman at the window | Module 3, Eel Stair: The Papers Inside | after the Read aloud box |
+| Annet in the pond | Module 3, The Mill Pond: Annet's Price | after the Read aloud box (the page is half empty) |
+
+### the-barge-at-night.png | The barge at night
+```
+A flat river barge poles through black water between reed banks at night, a lantern at the bow. Just off the stern, a tall drowned figure in a sodden wide-brimmed hat rises from the water to the chest, one pale hand resting on the rail. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 3:2 --v 9 --no color, gray wash, text, border, frame
+```
+
+### the-foundry-in-chaos.png | The foundry in chaos
+```
+A night foundry in uproar: a knocked crucible spills white-hot metal across a stone floor, sparks and steam, a hero in silhouette leaping the spill with a small bundle of bells under one arm, a lean swordsman filling the doorway behind. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 3:2 --v 9 --no color, gray wash, text, border, frame
+```
+
+### under-the-wheel.png | Under the wheel
+```
+A hero swimming under the huge mossy paddles of a half-sunk mill wheel, one hand reaching toward a small bright lamp wedged in the timbers below, water streaming off the slats, a sluice gate dark in the background. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 3:2 --v 9 --no color, gray wash, text, border, frame
+```
+
+### the-crossbowman-at-the-window.png | The crossbowman at the window
+```
+The front of a narrow river-town house at night, a hired crossbowman leaning from an upper window with his bow levelled, a barred blue door below, a hero pressed against the wall in the shadow of the stair. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 3:2 --v 9 --no color, gray wash, text, border, frame
+```
+
+### annet-in-the-pond.png | Annet in the pond
+```
+A pale woman in a sodden dark dress stands waist-deep in a black mill pond at night, her face lifted toward a small lit lamp held out by a trembling hand at the edge of the frame. Still water, a few ripple rings, mist. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 3:2 --v 9 --no color, gray wash, text, border, frame
+```
