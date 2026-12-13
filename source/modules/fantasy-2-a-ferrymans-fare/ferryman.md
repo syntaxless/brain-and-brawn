@@ -1,5 +1,5 @@
 ---
-revised: Dec. 12, 2026
+revised: Dec. 13, 2026
 file: Brain-and-Brawn-Fantasy-Module-2-A-Ferrymans-Fare.pdf
 title: A Ferryman’s Fare
 setting: Fantasy

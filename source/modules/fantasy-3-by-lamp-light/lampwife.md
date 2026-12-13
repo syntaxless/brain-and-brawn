@@ -1,5 +1,5 @@
 ---
-revised: Dec. 12, 2026
+revised: Dec. 13, 2026
 file: Brain-and-Brawn-Fantasy-Module-3-By-Lamp-Light.pdf
 title: By Lamp Light
 setting: Fantasy

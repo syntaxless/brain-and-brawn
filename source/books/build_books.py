@@ -15,6 +15,8 @@ import os, sys, glob, shutil, subprocess, tempfile, zlib, runpy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
+sys.path.insert(0, os.path.join(HERE, '..'))
+import typeset   # no single word alone on a last line (source/typeset.py)
 NAMES = {'fantasy': 'Fantasy', 'western': 'Western', 'scifi': 'SciFi',
          'modern': 'Modern', 'victorian': 'Victorian'}
 # Settings whose art is printed in grayscale (keeps the PDFs small).
@@ -34,6 +36,7 @@ def stewards_ref(setting, out):
     src = open(os.path.join(d, 'pdf.py')).read().split('with sync_playwright()')[0]
     ns = {'__file__': os.path.join(d, 'pdf.py'), '__name__': 'pdfdefs'}
     exec(compile(src, 'pdf.py', 'exec'), ns)          # just the footer helpers
+    typeset.install()
     with sync_playwright() as p:
         b = launch(p); pg = b.new_page()
         pg.goto('file://' + os.path.join(d, 'ref.html')); pg.wait_for_timeout(1000)
@@ -75,14 +78,16 @@ def build(setting):
     name = NAMES[setting]
     tmp = tempfile.mkdtemp(prefix='bnb-')
     env = dict(os.environ, BNB_OUT=tmp)
-    if os.environ.get('BNB_CHROMIUM'):
-        # pdf.py calls chromium.launch() with no arguments; point it at our binary.
-        shim = os.path.join(tmp, 'shim'); os.makedirs(shim)
-        open(os.path.join(shim, 'sitecustomize.py'), 'w').write(
-            "import os\nfrom playwright.sync_api._generated import BrowserType\n_o=BrowserType.launch\n"
-            "def launch(self,*a,**k):\n    k.setdefault('executable_path',os.environ['BNB_CHROMIUM']);"
-            " k.setdefault('args',['--no-sandbox']); return _o(self,*a,**k)\nBrowserType.launch=launch\n")
-        env['PYTHONPATH'] = shim + os.pathsep + env.get('PYTHONPATH', '')
+    # pdf.py runs in its own process: a sitecustomize shim installs the typesetting
+    # pass there (and points chromium.launch() at BNB_CHROMIUM when it is set).
+    shim = os.path.join(tmp, 'shim'); os.makedirs(shim)
+    open(os.path.join(shim, 'sitecustomize.py'), 'w').write(
+        f"import os, sys\nsys.path.insert(0, {os.path.join(HERE, '..')!r})\nimport typeset\ntypeset.install()\n"
+        "from playwright.sync_api._generated import BrowserType\n_o=BrowserType.launch\n"
+        "def launch(self,*a,**k):\n    if os.environ.get('BNB_CHROMIUM'):\n"
+        "        k.setdefault('executable_path',os.environ['BNB_CHROMIUM']); k.setdefault('args',['--no-sandbox'])\n"
+        "    return _o(self,*a,**k)\nBrowserType.launch=launch\n")
+    env['PYTHONPATH'] = shim + os.pathsep + env.get('PYTHONPATH', '')
     subprocess.run([sys.executable, os.path.join(HERE, setting, 'pdf.py')], env=env, check=True)
     out = {
         'Rules': glob.glob(os.path.join(tmp, 'Brain-and-Brawn*-Rules.pdf'))[0],

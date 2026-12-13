@@ -12,6 +12,10 @@ import re, sys, os, datetime, markdown, pypdf
 from playwright.sync_api import sync_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+try:   # in the repo: no single word alone on a last line (source/typeset.py)
+    sys.path.insert(0, os.path.join(HERE, '..')); import typeset; typeset.install()
+except ImportError:
+    pass
 SRC = os.path.abspath(sys.argv[1]); WORK = os.path.dirname(SRC)
 BODY_CSS = open(os.path.join(HERE, 'body.css')).read()
 COVER_CSS = open(os.path.join(HERE, 'cover.css')).read()
