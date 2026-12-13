@@ -5,7 +5,7 @@ title: The Sunken Sanctum
 setting: Fantasy
 module: 1
 tier: New Players
-tagline: The bells toll again at the old chapel. Was coming here a mistake?
+tagline: A bell rings out again at the old chapel; but was coming here a mistake?
 cover: art/cover.png
 coverprompt: A leaning drowned bell tower rising from a sinkhole at dusk, a knotted rope hanging from a dead tree, a stack of bell-stamped coins in a chalk ring on a flat stone, three small bells hanging in mist.
 credit: ©2026 itschefff.ltd
