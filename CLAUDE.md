@@ -28,7 +28,7 @@ Rules content that must survive every rebuild (it lives in the HTML, not in a po
 - **Batch art swaps** into one rebuild.
 - **Copyright line:** "©2026 itschefff.ltd".
 - **Modules:** tiers are Module 1 New Players, Module 2 Experienced Players, Module 3 Advanced Players. Taglines are the author's own wording (story teasers; avoid more taglines built on "how"). Module 1 has been redone in the Module 2/3 layout (one beat per page); a full-zoom page check was never done.
-- **No single word alone on a line**, on the website or in the PDFs, at any screen width. On the site, each page ends with a small script that keeps the last two words of every text run together; keep it when you add or rebuild a page, and check new text at 320-1440px wide.
+- **No single word alone on a line**, on the website or in the PDFs, at any screen width. On the site, each page ends with a small script that keeps the last two words of every text run together; keep it when you add or rebuild a page, and check new text at 320-1440px wide. The big stacked page titles ("brain & / brawn", "character / creator") are a designed lockup and stay stacked.
 - **Series titles:** write *Tollbrook Trilogy* capitalized and in italics, like any title.
 - **Steward voice:** describe a foe's condition in words only. Leave downtime for shopping, healing and talking to townspeople. No unplanned rescues.
 
