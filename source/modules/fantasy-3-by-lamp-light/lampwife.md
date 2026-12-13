@@ -66,6 +66,7 @@ Harrow keeps his word to the letter. Let players win on wording.
 | Change "unopened" | DC 14 to 16 |
 | Raise the advance | to 40 |
 | Cover a slip about Cassian | DC 14 |
+| Hold him to the wording later | Brain DC 14, or 16 against a clever trick; a failure binds that hero to one of his papers (one small job owed before the next milestone) |
 @@end
 
 **Between places.** The Reeve warns them to mind the letter of any deal.
@@ -148,9 +149,6 @@ A gray-hide book lies on the table. The stove door beside it stands open.
 A woman washes cloth on the far bank. The cloth never gets clean, and she never looks up.
 :::
 
-<div class="vig"><p>Sallis took the sluice, Worm took the brake, and Crow went under the wheel.</p></div>
-<p class="vp">Give every hero a job.</p>
-
 @@two
 :::steward
 - **She will talk.** She is owed the lamp, cold iron keeps her from it, and one of Harrow's blood must give it.
@@ -164,6 +162,31 @@ A woman washes cloth on the far bank. The cloth never gets clean, and she never 
 | --- | --- |
 | Work the sluice or brake | DC 12 to 14 |
 | The wheel turns | 1d4 to 1d6 |
+@@end
+
+<div style="break-before:page"></div>
+
+## The Drowned Mill: Under the Wheel
+
+:::read
+The wheel is green and enormous. Under it, below the paddles, something small and bright catches the light.
+:::
+
+<div class="vig"><p>Sallis took the sluice, Worm took the brake, and Crow went under the wheel.</p></div>
+<p class="vp">Give every hero a job.</p>
+
+@@two
+:::steward
+- **If the water is not stopped,** the wheel keeps turning and the dive is much harder.
+- **A hero who is caught** is freed only by someone on the brake or the sluice, or by their own roll. No one else arrives.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range |
+| --- | --- |
+| Dive past the paddles | Brawn DC 14 |
+| Free yourself when caught | Brawn DC 16; 1d6 each turn until free |
 
 **Ways through.**
 
@@ -184,21 +207,58 @@ A woman washes cloth on the far bank. The cloth never gets clean, and she never 
 The blue door is barred. Somewhere upstairs, a young man is shouting.
 :::
 
+@@two
+:::steward
+- **Dab** reveals that Wick is locked inside.
+- **The watch.** Two hired crossbowmen, one at the upper window and one behind the door. Harrow keeps well back from both.
+- **The prize** is Wick and every paper signed.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range |
+| --- | --- |
+| Force the barred door | Brawn DC 16 |
+| Climb to the river window, quietly | Brawn DC 14 |
+| Each crossbowman | 6 to 10 Brawn, 1d8 |
+
+**Ways through.**
+
+- **Storm the house.**
+- **Trade** the lamp for the papers.
+- **Slip in** by the river window.
+@@end
+
+<div style="break-before:page"></div>
+
+## Eel Stair: The Papers Inside
+
+:::read
+Upstairs, a young man stops shouting. Through the study door, a lamp burns on a desk piled with tied papers.
+:::
+
 <div class="vig"><p>By the lamp's light Harrow could hide nothing. He freed Wick and signed all twenty-three papers "released, paid in full".</p></div>
 <p class="vp">Spend your boons when it counts.</p>
 
 @@two
 :::steward
-- **Dab** reveals that Wick is locked inside.
-- **The prize** is Wick and every paper signed.
+- **Wick** is locked in the garret. The key is on Harrow's belt.
+- **Harrow** stands behind the desk and talks. He does not fight and will not be hurried.
+- **The lamp's light** shows a true face. Use it here and he cannot lie.
 :::
 @@|
+**Ranges.**
+
+| Thing | Range |
+| --- | --- |
+| Open Wick's door | Brawn DC 12 |
+| Talk Harrow into signing | Brain DC 16, advantage by the lamp |
+
 **Ways through.**
 
-- **Storm the house.**
-- **Trade** the lamp for the papers.
 - **Show him** his true face by its light.
-- **Slip in** by the river window.
+- **Bargain** each paper for a fair price.
+- **Take the key** and free Wick, then argue the papers.
 @@end
 
 **Between places.** Heal in Tollbrook, deliver releases, sit with Pip (one paper was his father's). The Reeve will carry 20 of them. Cassian names the Lamp Wife and hands over a sheet of things the order still owes.
@@ -213,6 +273,35 @@ The blue door is barred. Somewhere upstairs, a young man is shouting.
 Two nights before midwinter, a boat slides out with no light. A boy is poling. Harrow is not looking back.
 :::
 
+@@two
+:::steward
+- **The boat.** Harrow sits behind Kit and a hired crossbowman. He runs if cornered, and the dark helps him.
+- **The boy.** Kit Rooke poles the boat, held for his mother's debt. A bad roll sends the shot wide into the water, never into Kit.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range |
+| --- | --- |
+| Stop the boat from the bank | Brawn DC 16 |
+| Catch Harrow if he runs the causeway | Brawn DC 16, in the dark |
+| Crossbowman | 6 to 10 Brawn, 1d8 |
+
+**Ways through.**
+
+- **Stop the boat.**
+- **Persuade Harrow** to mean it.
+- **Call her by name**, Annet.
+@@end
+
+<div style="break-before:page"></div>
+
+## The Mill Pond: Annet's Price
+
+:::read
+The water goes flat. Annet stands in it to the waist, and she does not look at anyone but the lamp.
+:::
+
 <div class="vig"><p>Crow shot Harrow dead, then offered his own life for the debt. Worm talked Annet down to a lesser price: Crow's luck, for good.</p></div>
 <p class="vp">Violence settles less than you think.</p>
 
@@ -223,13 +312,12 @@ Two nights before midwinter, a boat slides out with no light. A boy is poling. H
 - **He dies.** The debt still stands. A hero may offer their own life. A strong plea wins a lesser price: that hero hangs the lamp at her old landing and gives up a boon for good.
 :::
 @@|
-**The boy.** Kit Rooke poles the boat, held for his mother's debt. He should not be a casualty of a bad roll.
+**Ranges.**
 
-**Ways through.**
-
-- **Stop the boat.**
-- **Persuade Harrow** to mean it.
-- **Call her by name**, Annet.
+| Thing | Range |
+| --- | --- |
+| Win a lesser price | Brain DC 16 |
+| A heroic offer (a name, the whole truth, said aloud and meant) | Brain DC 20; the debt ends and the hero keeps their boon |
 @@end
 
 <div style="break-before:page"></div>
@@ -244,7 +332,7 @@ The lamp catches. Out past the reeds, Annet wades toward a small figure coming t
 
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |
-| Hired crossbowman | 6 to 10 | 1d8 | Fights for pay and quits when it looks lost |
+| Hired crossbowmen (two at the blue door, one on the boat) | 6 to 10 | 1d8 | Fight for pay and quit when it looks lost |
 | Lucan Harrow | 4 to 6 | 1d4 | Runs when cornered |
 
 Annet is not a foe. She bargains.
