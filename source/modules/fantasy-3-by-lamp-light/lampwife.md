@@ -24,7 +24,7 @@ Harrow hires the heroes to fetch an old book, and the book shows what his family
 - You have final say. Lean toward the players when it is unclear and reward cleverness (the rule of cool).
 - The short passages beside a black rule show how one table played it. They are not the only answer.
 
-Harrow keeps his word to the letter. Let players win on wording.
+Harrow keeps his word to the letter. Let players win on wording. If Harrow knows the party took the bells, he hires them anyway, through the Reeve and not in person.
 
 **The shape of the adventure.**
 
@@ -151,7 +151,7 @@ A woman washes cloth on the far bank. The cloth never gets clean, and she never 
 
 @@two
 :::steward
-- **She will talk.** She is owed the lamp, cold iron keeps her from it, and one of Harrow's blood must give it.
+- **She will talk.** She gives her name, Annet, to anyone who asks. She is owed the lamp, cold iron keeps her from it, and one of Harrow's blood must give it.
 - **The lamp's light** shows a true face.
 - Recovering it is a milestone.
 :::
@@ -276,6 +276,7 @@ Two nights before midwinter, a boat slides out with no light. A boy is poling. H
 @@two
 :::steward
 - **The boat.** Harrow sits behind Kit and a hired crossbowman. He runs if cornered, and the dark helps him.
+- **The lamp.** Harrow must be the one to carry it. If the heroes kept it, they hand it to him or bring him to the landing.
 - **The boy.** Kit Rooke poles the boat, held for his mother's debt. A bad roll sends the shot wide into the water, never into Kit.
 :::
 @@|
@@ -291,7 +292,7 @@ Two nights before midwinter, a boat slides out with no light. A boy is poling. H
 
 - **Stop the boat.**
 - **Persuade Harrow** to mean it.
-- **Call her by name**, Annet.
+- **Call her by name**, Annet (from the mill woman, Cassian, his book or Harrow's letter).
 @@end
 
 <div style="break-before:page"></div>

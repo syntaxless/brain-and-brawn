@@ -343,7 +343,7 @@ A broad figure stands waist-deep in the water, wrapped in rusted chain from shou
 
 [[ART|The Sunken Chapel|Black-and-white ink illustration, a ruined chapel with a fallen roof, a hooded man seated on a pew with a crossbow and a shuttered lantern, moonlight through holes in the roof. High contrast, wide landscape.]]
 
-The stair from the Chained Chamber climbs ten minutes to a rotted door and the ruined nave beyond it, roof partly fallen in. The other way in is a side door above the pit, for any hero who walked the rim.
+The stair from the Chained Chamber climbs ten minutes to a rotted door and the nave. The side door above the pit (for heroes who walked the rim) opens beside it, and that stair leads down to the chamber.
 
 :::read
 A ruined chapel, stone pews and broken beams, gray dark showing through the holes in the roof. Forty feet away, a man in a dark traveling cloak sits on a pew with his back to you, a shuttered lantern at his feet and a crossbow across his knees. A bell-stamped coin turns between his fingers.
@@ -412,7 +412,7 @@ A pale mist hangs over the marsh. A stone road runs straight into it, awash to t
 **Ways through.**
 
 - **Pay the line.** Eight or nine coins buys a clear causeway. The ferryman will bargain.
-- **Ring from cover.** Position first (a hollow of fallen blocks above the water is good), then ring. Being ready is a reward.
+- **Ring from cover.** Position first (a hollow of fallen blocks above the water is good), then ring. Being ready is a reward. A party with no bell yet can use the handbell on the leader's belt.
 - **Wait for the collector.** The camp's owners will return. Heroes who ambush them get the seal sooner.
 
 <div style="break-before:page"></div>
