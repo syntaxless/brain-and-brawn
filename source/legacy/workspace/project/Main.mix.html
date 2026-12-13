@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brain &amp; Brawn Character Sheet and Quick Reference</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&amp;family=Special+Elite&amp;family=Pirata+One&amp;display=swap">
+<style>
+
+body{margin:0}
+.art{position:absolute;left:0;top:0;width:1536px;height:1187px}
+.sheet div{position:absolute;box-sizing:border-box;color:#000}
+.ttl{font:400 52px 'Pirata One',serif;color:#fff!important;letter-spacing:.05em;white-space:nowrap}
+.hd{font:400 21px 'Pirata One',serif;color:#fff!important;letter-spacing:.06em;white-space:nowrap}
+.capw{font:700 10.5px/1 'IM Fell English SC',serif;color:#fff!important;letter-spacing:.06em;white-space:nowrap}
+.cap{font:700 11px/1 'IM Fell English SC',serif;color:#333!important;letter-spacing:.06em;white-space:nowrap}
+.op{font:700 30px 'IM Fell English SC',serif;text-align:center}
+.pip{width:22px;height:22px;border:2px solid #000;border-radius:50%;background:#fff}
+.sl{font:400 17px/1 'Pirata One',serif;letter-spacing:.05em;white-space:nowrap}
+.mc{font:700 8px/1 'IM Fell English SC',serif;color:#333!important;text-align:center;letter-spacing:.04em}
+.mb{border:1.5px solid #000;background:#fff}
+.ln{border-top:1.2px solid #000;height:0}
+.lc{font:700 9.5px/1 'IM Fell English SC',serif;color:#444!important;letter-spacing:.05em;white-space:nowrap}
+.tk{border-left:1.2px solid #000;width:0}
+.bd{font:400 12.2px/1.26 'Special Elite',monospace;color:#000!important;overflow:hidden}
+.bd p{margin:0 0 3px}
+.bd b{font-weight:700}
+.bd ol{margin:0 0 3px;padding-left:16px}
+.bd li{margin:0}
+.bd table{border-collapse:collapse;width:100%;font-size:12px;line-height:1.3}
+.bd th{font:400 1.1em 'IM Fell English SC',serif;text-align:left;border-bottom:1.2px solid #000;padding:0 3px 1px 0}
+.bd td{padding:1px 3px 1px 0}
+.bd td,.bd th{white-space:nowrap}
+
+</style>
+</helmet>
+<div class="sheet" style="position:relative;width:1536px;height:1187px;background:#fff;overflow:hidden">
+<img class="art" src="/home/claude/bnb/art.png" alt="">
+<div class="ttl" style="left:110px;top:26.7px;text-align:center;width:570px;height:48.7px;line-height:48.7px">BRAIN &amp; BRAWN</div>
+<div class="ttl" style="left:855px;top:26.7px;text-align:center;width:570px;height:48.7px;line-height:48.7px">QUICK REFERENCE</div>
+<div class="hd" style="left:31px;top:92.7px;width:352px;text-align:center;height:24.3px;line-height:24.3px;font-size:24px">BRAIN</div>
+<div style="left:40px;top:122.9px;width:339px;height:175.0px;background:#fff"></div>
+<div style="left:51px;top:129.9px;width:318px;height:62px;border:3px solid #000;background:#fff"></div>
+<div class="cap" style="left:59px;top:136.9px;font-size:11.5px">NOW</div>
+<div class="cap" style="left:59px;top:176.9px;font-size:8.5px;color:#666!important">MAX = 10 + MODIFIER &#8722; QUIRKS</div>
+<div class="cap" style="left:361px;top:136.9px;transform:translateX(-100%);font-size:11.5px">MAX</div>
+<div style="left:210px;top:137.9px;width:0;height:32px;border-left:2px solid #000;transform:rotate(25deg)"></div>
+<div style="left:51px;top:199.9px;width:155px;height:54px;border:3px solid #000;background:#fff"></div>
+<div class="cap" style="left:59px;top:206.9px;font-size:11.5px">MODIFIER</div>
+<div class="cap" style="left:59px;top:238.9px;font-size:8.5px;color:#666!important">BASE + GEAR</div>
+<div style="left:214px;top:199.9px;width:155px;height:54px;border:3px solid #000;background:#fff"></div>
+<div class="cap" style="left:222px;top:206.9px;font-size:11.5px">BRAIN DEFENSE</div>
+<div class="cap" style="left:222px;top:238.9px;font-size:8.5px;color:#666!important">10 + MODIFIER</div>
+<div style="left:51px;top:261.9px;width:96px;height:34px;border:2px solid #000;background:#fff"></div>
+<div class="cap" style="left:59px;top:268.9px;font-size:9.5px">BASE</div>
+<div style="left:162px;top:261.9px;width:96px;height:34px;border:2px solid #000;background:#fff"></div>
+<div class="cap" style="left:170px;top:268.9px;font-size:9.5px">GEAR</div>
+<div style="left:273px;top:261.9px;width:96px;height:34px;border:2px solid #000;background:#fff"></div>
+<div class="cap" style="left:281px;top:268.9px;font-size:9.5px">QUIRKS</div>
+<div class="hd" style="left:398px;top:92.7px;width:352px;text-align:center;height:24.3px;line-height:24.3px;font-size:24px">BRAWN</div>
+<div style="left:407px;top:122.9px;width:339px;height:175.0px;background:#fff"></div>
+<div style="left:418px;top:129.9px;width:318px;height:62px;border:3px solid #000;background:#fff"></div>
+<div class="cap" style="left:426px;top:136.9px;font-size:11.5px">NOW</div>
+<div class="cap" style="left:426px;top:176.9px;font-size:8.5px;color:#666!important">MAX = 10 + MODIFIER &#8722; SCARS</div>
+<div class="cap" style="left:728px;top:136.9px;transform:translateX(-100%);font-size:11.5px">MAX</div>
+<div style="left:577px;top:137.9px;width:0;height:32px;border-left:2px solid #000;transform:rotate(25deg)"></div>
+<div style="left:418px;top:199.9px;width:155px;height:54px;border:3px solid #000;background:#fff"></div>
+<div class="cap" style="left:426px;top:206.9px;font-size:11.5px">MODIFIER</div>
+<div class="cap" style="left:426px;top:238.9px;font-size:8.5px;color:#666!important">BASE + GEAR</div>
+<div style="left:581px;top:199.9px;width:155px;height:54px;border:3px solid #000;background:#fff"></div>
+<div class="cap" style="left:589px;top:206.9px;font-size:11.5px">BRAWN DEFENSE</div>
+<div class="cap" style="left:589px;top:238.9px;font-size:8.5px;color:#666!important">10 + MODIFIER</div>
+<div style="left:418px;top:261.9px;width:96px;height:34px;border:2px solid #000;background:#fff"></div>
+<div class="cap" style="left:426px;top:268.9px;font-size:9.5px">BASE</div>
+<div style="left:529px;top:261.9px;width:96px;height:34px;border:2px solid #000;background:#fff"></div>
+<div class="cap" style="left:537px;top:268.9px;font-size:9.5px">GEAR</div>
+<div style="left:640px;top:261.9px;width:96px;height:34px;border:2px solid #000;background:#fff"></div>
+<div class="cap" style="left:648px;top:268.9px;font-size:9.5px">SCARS</div>
+<div class="sl" style="left:43px;top:318.3px">HEAD</div>
+<div class="mb" style="left:178px;top:321.3px;width:25px;height:22px"></div>
+<div class="mb" style="left:206px;top:321.3px;width:25px;height:22px"></div>
+<div class="sl" style="left:43px;top:411.0px">NECK</div>
+<div class="mb" style="left:178px;top:414.0px;width:25px;height:22px"></div>
+<div class="mb" style="left:206px;top:414.0px;width:25px;height:22px"></div>
+<div class="sl" style="left:43px;top:502.6px">RIGHT HAND</div>
+<div class="mb" style="left:178px;top:505.6px;width:25px;height:22px"></div>
+<div class="mb" style="left:206px;top:505.6px;width:25px;height:22px"></div>
+<div class="sl" style="left:43px;top:589.5px">RIGHT WRIST</div>
+<div class="mb" style="left:178px;top:592.5px;width:25px;height:22px"></div>
+<div class="mb" style="left:206px;top:592.5px;width:25px;height:22px"></div>
+<div class="sl" style="left:43px;top:680.0px">RIGHT RING</div>
+<div class="mb" style="left:178px;top:683.0px;width:25px;height:22px"></div>
+<div class="mb" style="left:206px;top:683.0px;width:25px;height:22px"></div>
+<div class="sl" style="left:43px;top:764.6px">BELT</div>
+<div class="mb" style="left:178px;top:767.6px;width:25px;height:22px"></div>
+<div class="mb" style="left:206px;top:767.6px;width:25px;height:22px"></div>
+<div class="sl" style="left:550px;top:318.3px">TORSO</div>
+<div class="mb" style="left:685px;top:321.3px;width:25px;height:22px"></div>
+<div class="mb" style="left:713px;top:321.3px;width:25px;height:22px"></div>
+<div class="sl" style="left:550px;top:411.0px">LEFT HAND</div>
+<div class="mb" style="left:685px;top:414.0px;width:25px;height:22px"></div>
+<div class="mb" style="left:713px;top:414.0px;width:25px;height:22px"></div>
+<div class="sl" style="left:550px;top:502.6px">LEFT WRIST</div>
+<div class="mb" style="left:685px;top:505.6px;width:25px;height:22px"></div>
+<div class="mb" style="left:713px;top:505.6px;width:25px;height:22px"></div>
+<div class="sl" style="left:550px;top:589.5px">LEFT RING</div>
+<div class="mb" style="left:685px;top:592.5px;width:25px;height:22px"></div>
+<div class="mb" style="left:713px;top:592.5px;width:25px;height:22px"></div>
+<div class="sl" style="left:550px;top:680.0px">LEGS</div>
+<div class="mb" style="left:685px;top:683.0px;width:25px;height:22px"></div>
+<div class="mb" style="left:713px;top:683.0px;width:25px;height:22px"></div>
+<div class="sl" style="left:550px;top:764.6px">FEET</div>
+<div class="mb" style="left:685px;top:767.6px;width:25px;height:22px"></div>
+<div class="mb" style="left:713px;top:767.6px;width:25px;height:22px"></div>
+<div style="left:262px;top:319.9px;width:246px;height:34px;border:3px solid #000;background:#fff"></div>
+<div style="left:272px;top:328.9px;width:14px;height:14px;border:2px solid #000;background:#fff"></div>
+<div class="sl" style="left:294px;top:323.9px;font-size:18px">CATCH YOUR BREATH</div>
+<div class="lc" style="left:294px;top:341.9px;font-size:8.5px;font-weight:500">once per delve &#183; 1d6 Brain or 1d6 Brawn</div>
+<div class="lc" style="left:262px;top:363.9px;width:246px;text-align:center;font-size:9px;line-height:1.5;white-space:normal">SLOT BOXES: BRAIN &#183; BRAWN<br>Write each item&#8217;s Brain / Brawn, like 0 / +2</div>
+<div class="sl" style="left:276px;top:795.2px;height:37.1px;line-height:37.1px;font-size:19px">GOLD</div>
+<div class="sl" style="left:415px;top:795.2px;height:37.1px;line-height:37.1px;font-size:19px">NOTES</div>
+<div class="hd" style="text-align:center;width:351px;left:33px;top:842.7px;height:22.0px;line-height:22.0px;font-size:20px">CHARACTER</div>
+<div class="hd" style="text-align:center;width:351px;left:33px;top:1057.2px;height:22.0px;line-height:22.0px;font-size:20px">KNACKS</div>
+<div class="hd" style="text-align:center;width:347px;left:402px;top:842.7px;height:22.0px;line-height:22.0px;font-size:20px">PACK</div>
+<div class="hd" style="text-align:center;width:347px;left:402px;top:1006.2px;height:22.0px;line-height:22.0px;font-size:20px">EXTRA SLOTS &#183; containers</div>
+<div class="lc" style="left:48px;top:872.9px">NAME</div>
+<div class="lc" style="left:48px;top:898.4px">RACE</div>
+<div class="lc" style="left:48px;top:923.9px">BACKGROUND</div>
+<div class="lc" style="left:48px;top:948.3px">REPUTATION</div>
+<div class="lc" style="left:48px;top:971.5px">AGE</div>
+<div class="lc" style="left:162px;top:971.5px">HEIGHT</div>
+<div class="lc" style="left:275px;top:971.5px">WEIGHT</div>
+<div class="lc" style="left:48px;top:995.8px">EYES</div>
+<div class="lc" style="left:217px;top:995.8px">HAIR</div>
+<div class="lc" style="left:48px;top:1020.1px">SCARS &amp; QUIRKS</div>
+<div class="lc" style="left:48px;top:1082.7px">KNACK 1</div>
+<div class="lc" style="left:48px;top:1112.3px">KNACK 2</div>
+<div class="lc" style="left:210px;top:1112.3px">KNACK 3</div>
+<div class="tk" style="left:206px;top:1113.3px;height:14px"></div>
+<div class="lc" style="left:418px;top:872.9px">1</div>
+<div class="lc" style="left:418px;top:899.6px">2</div>
+<div class="lc" style="left:418px;top:924.5px">3</div>
+<div class="lc" style="left:418px;top:948.3px">4</div>
+<div class="lc" style="left:418px;top:971.5px">5</div>
+<div class="lc" style="left:582px;top:971.5px">6</div>
+<div class="tk" style="left:576px;top:972.5px;height:14px"></div>
+<div class="lc" style="left:418px;top:1035.2px">7</div>
+<div class="lc" style="left:418px;top:1067.1px">8</div>
+<div class="lc" style="left:418px;top:1101.3px">9</div>
+<div class="lc" style="left:582px;top:1101.3px">10</div>
+<div class="tk" style="left:576px;top:1102.3px;height:14px"></div>
+<div class="hd" style="text-align:center;width:349px;left:786px;top:92.7px;height:30.1px;line-height:30.1px;font-size:21px">THE CORE ROLL</div>
+<div class="hd" style="text-align:center;width:344px;left:1162px;top:92.7px;height:30.1px;line-height:30.1px;font-size:21px">MAKING A CHARACTER</div>
+<div class="hd" style="text-align:center;width:349px;left:786px;top:308.3px;height:34.8px;line-height:34.8px;font-size:21px">ON YOUR TURN</div>
+<div class="hd" style="text-align:center;width:344px;left:1162px;top:308.3px;height:34.8px;line-height:34.8px;font-size:21px">DAMAGE &amp; REST</div>
+<div class="hd" style="text-align:center;width:349px;left:786px;top:532.1px;height:33.6px;line-height:33.6px;font-size:21px">WEAPONS</div>
+<div class="hd" style="text-align:center;width:344px;left:1162px;top:532.1px;height:33.6px;line-height:33.6px;font-size:21px">ARMOR</div>
+<div class="hd" style="text-align:center;width:349px;left:786px;top:754.6px;height:32.5px;line-height:32.5px;font-size:21px">POWERS</div>
+<div class="hd" style="text-align:center;width:344px;left:1162px;top:754.6px;height:32.5px;line-height:32.5px;font-size:21px">GROWING STRONGER</div>
+<div class="hd" style="text-align:center;width:349px;left:786px;top:957.5px;height:31.3px;line-height:31.3px;font-size:21px">GEAR MODIFIERS</div>
+<div class="hd" style="text-align:center;width:344px;left:1162px;top:957.5px;height:31.3px;line-height:31.3px;font-size:21px">CARRYING ROOM</div>
+<div class="bd" style="left:798px;top:134.8px;width:327px;height:156.6px"><p>Roll <b>1d20 + your Brain or Brawn Modifier</b>. Meet or beat the DC to succeed.</p><p><b>DC:</b> Easy 8 &#183; Standard 12 &#183; Hard 16 &#183; Heroic 20. Against a foe: its Defense.</p><p><b>Nat 20:</b> always succeed, with a bonus. <b>Nat 1:</b> always fail, with a complication.</p><p><b>Advantage:</b> 2d20, keep higher. <b>Disadvantage:</b> 2d20, keep lower. They never stack; one of each cancels.</p></div>
+<div class="bd" style="left:1174px;top:134.8px;width:322px;height:156.6px"><ol><li><b>Set Base:</b> both start at +0. Shift points between them (+1 one, &#8722;1 the other, &#8722;5 to +5).</li><li>Pick a background or roll <b>1d12</b>: a Knack and a starting item.</li><li>Roll <b>3d6 &#215; 10</b> gold.</li><li>Buy gear and fill your slots.</li><li>Name yourself; add one thing everyone knows.</li></ol><p>Max Brain = 10 + Brain Modifier. Max Brawn = 10 + Brawn Modifier. Defense = 10 + Modifier.</p></div>
+<div class="bd" style="left:798px;top:355.1px;width:327px;height:160.1px"><p><b>Brain attack:</b> 1d20 + Brain vs foe&#8217;s Brain Defense. Focus die off its Brain (1, 1d4, 1d6, 1d8). At 0 it flees.</p><p><b>Brawn attack:</b> 1d20 + Brawn vs foe&#8217;s Brawn Defense. Weapon die off its Brawn.</p><p><b>Foes&#8217; turn:</b> the Referee rolls 1d20 + Attack vs your Defense. You roll nothing.</p><p><b>Flee:</b> 1d20 + Brawn vs the best foe&#8217;s Brawn Defense.</p></div>
+<div class="bd" style="left:1174px;top:355.1px;width:322px;height:160.1px"><p>Max = 10 + Modifier &#8722; Quirks or Scars. Track current and Max in NOW / MAX.</p><p><b>Brain Dead (Brain 0):</b> shattered; lost for good in an hour unless calmed.</p><p><b>Dead (Brawn 0):</b> down; dead in 10 min unless tended.</p><p>Either way you wake at 1, Max &#8722;1, and roll a quirk or scar. 100 gp at base treats one.</p><p><b>Rest:</b> catch breath 1d6 (once per delve) &#183; camp: half back &#183; safe bed: all back.</p></div>
+<div class="bd" style="left:798px;top:577.6px;width:327px;height:160.1px"><table><tr><th>Weapon</th><th>Dmg</th><th>Hands</th><th>Cost</th></tr><tr><td>Fists, rock</td><td>1</td><td>1</td><td>0</td></tr><tr><td>Light (dagger, sling)</td><td>1d4</td><td>1</td><td>5</td></tr><tr><td>Standard (sword, pistol)</td><td>1d6</td><td>1</td><td>15</td></tr><tr><td>Bow or carbine</td><td>1d6</td><td>2</td><td>20</td></tr><tr><td>Heavy ranged (rifle)</td><td>1d8</td><td>2</td><td>40</td></tr><tr><td>Two-hander (maul)</td><td>1d8</td><td>2</td><td>40</td></tr></table></div>
+<div class="bd" style="left:1174px;top:577.6px;width:322px;height:160.1px"><table style="font-size:11.4px"><tr><th>Armor</th><th>Brain/Brawn</th><th>Cost</th><th>Slot</th></tr><tr><td>Cap, helm</td><td>0/+1</td><td>50</td><td>Head</td></tr><tr><td>Padded, leather, vest</td><td>0/+1</td><td>50</td><td>Torso</td></tr><tr><td>Chain, armored coat</td><td>0/+2</td><td>200</td><td>Torso</td></tr><tr><td>Plate, powered frame</td><td>0/+3</td><td>450</td><td>Torso + Legs</td></tr><tr><td>Shield</td><td>0/+1</td><td>50</td><td>One hand</td></tr><tr><td>Bracers</td><td>0/+1</td><td>50</td><td>One wrist</td></tr></table><p>Charm, hood or implant: +1/0, 50 gp.</p></div>
+<div class="bd" style="left:798px;top:799.0px;width:327px;height:142.7px"><p>Magic, tech, psionics or miracles. Anyone can try.</p><p>Roll <b>1d20 + Brain vs DC 12</b>. Costs 1 Brain. Fail: it backfires and you lose 1d4 Brain more. Nat 20: free, at its best.</p><p><b>One-shot</b> (scroll): used up. <b>Charged device</b> (wand): 1d6 charges, spend one instead of Brain. <b>Source book:</b> 3 powers, reusable.</p></div>
+<div class="bd" style="left:1174px;top:799.0px;width:322px;height:142.7px"><p><b>No levels.</b> Treasure is how you grow. Bring it home alive and spend it at base.</p><p><b>Train:</b> pay 100 gp &#215; the new Modifier to raise Brain or Brawn by 1 (max +5 before gear).</p><p><b>Gear:</b> a +N item costs 50 &#215; N &#215; N gp (+1 is 50, +2 is 200, +3 is 450).</p><p><b>Knacks:</b> up to 3. 150 gp for a teacher or manual, or a Referee award.</p></div>
+<div class="bd" style="left:798px;top:1000.7px;width:327px;height:132.3px"><p>Every item is written <b>Brain / Brawn</b>, like 0/+2 or &#8722;5/+3. Write the two numbers in its slot&#8217;s boxes and the totals in your <b>Gear</b> boxes.</p><p>Gear moves your Modifier, Max and Defense but never your current points. Cursed items stick. Pack items do nothing.</p></div>
+<div class="bd" style="left:1174px;top:1000.7px;width:322px;height:132.3px"><p><b>Pack:</b> 6 slots. Belt pouch +2, satchel +4, backpack +6, pack animal +4, cart +12.</p><p><b>Stashes</b> (not on you): lockbox 4, chest 8, safe 12, vault 20.</p><p>Two-hander fills both hands. Plate fills Torso + Legs. 6 small things share a slot.</p></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1536,"height":1187}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
