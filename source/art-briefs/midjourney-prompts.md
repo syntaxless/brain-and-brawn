@@ -989,7 +989,7 @@ A smithy at the edge of a flooded road, floodwater curling around the open door,
 A low stone cellar filling with black water, barrels bobbing, a round innkeeper wading with a lantern toward an iron valve wheel on the flooded back wall. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
-### the-common-room.png | The common room
+### the-eel-and-kettle.png | The Eel and Kettle
 **Status:** not generated yet.
 
 ```
