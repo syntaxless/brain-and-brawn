@@ -11,7 +11,7 @@ credit: ©2026 itschefff.ltd
 
 [[ART|Tollbrook|Black-and-white ink illustration, a marsh-edge village at dusk, a ferry landing on a brown channel, a small chapel on a hill, small iron bells hung on every doorframe.]]
 
-A Steward's page on the marsh town of the *Tollbrook Trilogy*. It keeps to what the three modules say and adds a little where they are silent. **(new)** marks an addition to keep or change.
+A Steward's page on the marsh town of the *Tollbrook Trilogy*.
 
 ### Location
 
@@ -28,7 +28,7 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 @@cols
 **Before the town.** The crossing came first. Its three bells told travelers the way was safe. Gray-robed holy men, the Gray Brothers, drowned its ferryman for his fare purse, took the bells, and built the chapel and the shrine to hide them. The modules give no date.
 
-**The old silver.** Tollbrook's old currency was bell-stamped silver, and the town still takes the tiny silver bells at face value. *(new)* Let the town's name come from the toll once paid at the crossing, which is why the silver bears a bell.
+**The old silver.** Tollbrook's old currency was bell-stamped silver, and the town still takes the tiny silver bells at face value. The town's name comes from the toll once paid at the crossing, which is why the silver bears a bell.
 
 **Sixty years back.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Wife of the lower river. The debt falls due at midwinter of the sixtieth year, and only one of his blood can give the lamp back and mean it.
 
@@ -53,9 +53,9 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 @@cols
 **What the town lives on.** Farming and fishing (eels most of all), the ferry, and marsh goods: Mother Hale buys marsh moss in bulk. Tollbrook also sits on a trade route, and the last stop before the marsh road to a bigger town gets strangers all year. Hild Ironhand says the bell metal was never cast here, and the nearest foundry the modules name is Osric Pennock's on Kiln Lane in Cressford.
 
-**Money.** The game word is Wealth, and in the Fantasy setting it counts in gold. Silver appears only as bell-stamped coin. Strangers see old coin or a curio. The drowned want it as a toll (10 for the chained figure, 9 for the line at the crossing), and Garrick Voss pays above market. The modules give no exchange rate, so a stamped coin at one gold in town is simple. *(new)*
+**Money.** The game word is Wealth, and in the Fantasy setting it counts in gold. Silver appears only as bell-stamped coin. Strangers see old coin or a curio. The drowned want it as a toll (10 for the chained figure, 9 for the line at the crossing), and Garrick Voss pays above market. In town a stamped coin passes for one gold.
 
-**Credit and debt.** Marsh country runs on paper. Harrow held twenty-three service and debt papers, one bound Pip's father, another Sallis and Wick's father, and Kit Rooke was held for his mother's debt. Osric owed sixty at the dice table. Maren Ashby keeps the book, and a paper that is not entered in it binds nobody in Tollbrook. *(new)* She will hold a hero's coin in the toll chest against a receipt, for a small cut or a favor. *(new)*
+**Credit and debt.** Marsh country runs on paper. Harrow held twenty-three service and debt papers, one bound Pip's father, another Sallis and Wick's father, and Kit Rooke was held for his mother's debt. Osric owed sixty at the dice table. Maren Ashby keeps the book, and a paper that is not entered in it binds nobody in Tollbrook. She will hold a hero's coin in the toll chest against a receipt, for a small cut or a favor.
 
 **Prices are the Steward's call:** cheap for friends, fair for strangers, steep for the rude.
 @@endcols
