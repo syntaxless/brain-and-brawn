@@ -35,7 +35,7 @@ Osric Pennock cast a great bronze sluice gate for Tollbrook's weir, and it was h
 | Kit's ferry | A cable parted, a boy aboard | A line across the river |
 | Hild's forge | A smith who will not leave her anvil | The right tools |
 | Pip's cellars | Black water and a rusted wheel | The river's weight eased |
-| The Low Water | A small ale house full of strangers | Strong backs for the rope |
+| The Lockhouse | A small ale house full of strangers | Strong backs for the rope |
 | The gate at dawn | Three jobs and a river | The town keeps its feet |
 
 [[ART|Map of the weir|Top-down hand-drawn map: a stone weir with a bronze gate across a river, a ferry cable and landing below it, a low road along the bank with a forge, an inn and a tavern with cellars, marsh beyond. No labels. Wide banner.|xxs]]
@@ -47,7 +47,7 @@ Osric Pennock cast a great bronze sluice gate for Tollbrook's weir, and it was h
 Each person has a **Knack**, a rumor that is **true**, one that is **false**, and a secret they share only if **asked well**. Asked well means a good reason, a kind word, a favor, or a Brain roll (DC 12 to 16).
 
 :::npc
-**Osric Pennock, the Founder.** Forties, soot to the elbows, flinches at every loud noise. A Cressford founder, he cast the gate and is lodging at the Low Water, by the weir, while it is hung.
+**Osric Pennock, the Founder.** Forties, soot to the elbows, flinches at every loud noise. A Cressford founder, he cast the gate and is lodging at the Drowned Lantern while it is hung.
 
 - Knack: *Knows bronze by its color.*
 - True: the slot was a hair narrow when the gate arrived.
@@ -65,7 +65,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 :::
 
 :::npc
-**Edda Wray, Keeper of the Low Water.** Old, small, runs the little ale house by the weir with a voice that carries across a flooded yard.
+**Edda Wray, Keeper of the Lockhouse.** Sixties, small and upright, widow of the weir's last lock-keeper. Her cottage by the weir is now an ale house, and her voice carries across a flooded yard.
 
 - Knack: *Can quiet any room.*
 - True: Osric asked her last night whether "a hair off" would hurt a fitting.
@@ -113,7 +113,7 @@ Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand
 @@two
 :::steward
 - **The gate.** Eight feet of bronze, cast to drop through a slot in the piers. The left guide lug has split, and one corner is wedged in the slot.
-- **Start** at the Low Water, a small ale house by the weir, with the heroes sheltering from the rain and Osric throwing dice. Wick bursts in: the gate will not close.
+- **Start** at the Lockhouse, a small ale house by the weir, with the heroes sheltering from the rain. Wick bursts in: the gate will not close. Osric is at the Drowned Lantern, throwing dice, and is fetched. He is not at the gate when it fails, and the town reads that as guilt.
 - **Osric** is the first to speak. He says the casting was perfect. He is sure of it, and sure it is his fault.
 - **The town** distrusts him. He is an outsider who delivered the gate, and talk of sabotage already points his way.
 - **Maren** stands on the weir top with Sallis and Wick. She wants the gate shut and asks the heroes to do it.
@@ -294,9 +294,9 @@ Two river-folk have come for the barrels (optional foe): they back off if shamed
 
 <div style="break-before:page"></div>
 
-## The Low Water
+## The Lockhouse
 
-[[ART|The Low Water|A crowded inn common room, wet townsfolk packed shoulder to shoulder, a tiny old woman standing on a table calming them with raised hands, a hearth glowing, wide banner.]]
+[[ART|The Lockhouse|A crowded inn common room, wet townsfolk packed shoulder to shoulder, a tiny old woman standing on a table calming them with raised hands, a hearth glowing, wide banner.]]
 
 :::read
 The common room is full to the walls: wet, frightened, and loud. In the middle of it, a very small old woman stands on a table and does not raise her voice at all.
@@ -389,9 +389,9 @@ A failed roll costs a turn, not the town.
 | Kit's ferry | The slot is fouled; add 2 to every DC at the gate |
 | Hild's forge | Add 2 to the DC to free the lug |
 | Pip's cellars | The valve is underwater (Brawn DC 20) |
-| The Low Water | The crowd scatters; add 2 to the DC to haul |
+| The Lockhouse | The crowd scatters; add 2 to the DC to haul |
 
-**Rewards.** 100 gold from the Reeve if the gate holds. A discount at Hild's forge for a year. Free beds at the Drowned Lantern and the Low Water. Osric's thanks. Each place saved is a milestone, which also resets Catch Your Breath.
+**Rewards.** 100 gold from the Reeve if the gate holds. A discount at Hild's forge for a year. Free beds at the Drowned Lantern and the Lockhouse. Osric's thanks. Each place saved is a milestone, which also resets Catch Your Breath.
 
 :::steward Loose Ends
 - **Osric.** He confesses to the Reeve or not. A forgiving town may lend him the money to recast.
