@@ -12,7 +12,7 @@ A leaning drowned bell tower rising from a sinkhole at dusk, a knotted rope hang
 ## 2. Map of the delve
 `map-of-the-delve.png`, **2250 x 956 px**
 
-Top-down hand-drawn dungeon map in black ink on white: a village at the left edge, a rope descending into a flooded pillared hall, a short tunnel to a chained chamber, a stair up to a ruined chapel, a long straight causeway across marsh to a round shrine on an island. Plain labels left blank. Style: stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty woodcut look of old fantasy rulebooks. White background, no text, no border. Exact size 2250 x 956 px, wide banner (2.35:1).
+Top-down hand-drawn dungeon map in black ink on white: the sinkhole rim at the left edge with marsh around it and no village, a rope descending into a flooded pillared hall, a short tunnel to a chained chamber, a stair up to a ruined chapel, a long straight causeway across marsh to a round shrine on an island. Plain labels left blank. Style: stark black-and-white ink illustration, no gray and no color, heavy crosshatching, stippling and bold solid blacks, in the gritty woodcut look of old fantasy rulebooks. White background, no text, no border. Exact size 2250 x 956 px, wide banner (2.35:1).
 
 ## 3. Tollbrook (small)
 `tollbrook.png`, **2250 x 956 px**

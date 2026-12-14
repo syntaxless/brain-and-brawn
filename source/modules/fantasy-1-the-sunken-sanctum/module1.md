@@ -1,5 +1,5 @@
 ---
-revised: Dec. 13, 2026
+revised: Dec. 14, 2026
 file: Brain-and-Brawn-Fantasy-Module-1-The-Sunken-Sanctum.pdf
 title: The Sunken Sanctum
 setting: Fantasy
@@ -34,7 +34,7 @@ credit: ©2026 itschefff.ltd
 | Drowned Crossing | A causeway, a camp, a line of the drowned | A bigger toll, paid one coin at a time |
 | Shrine | Nine hollows, the second bell | The collector's seal and a third bell |
 
-[[ART|Map of the delve|Top-down hand-drawn dungeon map in black ink on white: a village at the left edge, a rope descending into a flooded pillared hall, a short tunnel to a chained chamber, a stair up to a ruined chapel, a long straight causeway across marsh to a round shrine on an island. Plain labels left blank.]]
+[[ART|Map of the delve|Top-down hand-drawn dungeon map in black ink on white: the sinkhole rim at the left edge with marsh around it and no village, a rope descending into a flooded pillared hall, a short tunnel to a chained chamber, a stair up to a ruined chapel, a long straight causeway across marsh to a round shrine on an island. Plain labels left blank.]]
 
 <div style="break-before:page"></div>
 

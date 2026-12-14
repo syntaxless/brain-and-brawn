@@ -340,7 +340,7 @@ A marsh-edge village at dusk. Crooked roofs, a ferry landing on a brown channel,
 **Job id:** `cd99e24e-2ec1-486b-9f9c-e23187fada89`  
 
 ```
-Top-down hand-drawn dungeon map in black ink on white paper, no labels and no text. A small village at the left edge; a rope descending into a large flooded pillared hall; a short tunnel to a chained chamber; a stair up to a ruined chapel; a long straight causeway across marsh to a round shrine on an island. Old-chart feel, decorative reeds and ripples. Draw it flat, from above. It is a map, not a scene. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
+Top-down hand-drawn dungeon map in black ink on white paper, no labels and no text. The sinkhole rim at the left edge in open marsh, no village (Tollbrook is half a day away); a rope descending into a large flooded pillared hall; a short tunnel to a chained chamber; a stair up to a ruined chapel; a long straight causeway across marsh to a round shrine on an island. Old-chart feel, decorative reeds and ripples. Draw it flat, from above. It is a map, not a scene. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### coin-seal-and-bells.png | Coin, seal and bells
@@ -428,7 +428,7 @@ A marsh-edge village at dusk. Crooked roofs, a ferry landing on a brown channel,
 **Job id:** `1f719045-8eae-4110-bd15-48a4ea81c18e`  
 
 ```
-Top-down hand-drawn dungeon map in black ink on white paper, no labels and no text. A small village at the left edge; a rope descending into a large flooded pillared hall; a short tunnel to a chained chamber; a stair up to a ruined chapel; a long straight causeway across marsh to a round shrine on an island. Old-chart feel, decorative reeds and ripples. Draw it flat, from above. It is a map, not a scene. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
+Top-down hand-drawn dungeon map in black ink on white paper, no labels and no text. The sinkhole rim at the left edge in open marsh, no village (Tollbrook is half a day away); a rope descending into a large flooded pillared hall; a short tunnel to a chained chamber; a stair up to a ruined chapel; a long straight causeway across marsh to a round shrine on an island. Old-chart feel, decorative reeds and ripples. Draw it flat, from above. It is a map, not a scene. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### cover.png | Cover
