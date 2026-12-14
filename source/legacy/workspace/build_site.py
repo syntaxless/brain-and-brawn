@@ -185,7 +185,7 @@ chtml=f"""<!doctype html>
 <h1>Creator Kit.</h1>
 <p class="tag">Make your own modules and supplements that match the official ones.</p>
 <div class="dv"><i class="d"></i></div>
-<a class="big" href="/pdfs/{ZIP}" download><span class="t">download the kit</span><span class="d2">Zip, about {zsz} KB. Templates, pieces, style guide and renderer.</span></a>
+<a class="big" href="/pdfs/{ZIP}" download><span class="t">download the kit</span><span class="d2">Templates, style guide, and renderer.</span></a>
 <a class="big" style="background:#000;color:#fff" href="/pdfs/Brain-and-Brawn-Creator-Kit-Sample-Module.pdf"><span class="t">see a sample</span><span class="d2" style="color:#ccc">The PDF the template makes, untouched.</span></a>
 <h2>What's inside</h2>
 <ul class="in">{cards}</ul>
