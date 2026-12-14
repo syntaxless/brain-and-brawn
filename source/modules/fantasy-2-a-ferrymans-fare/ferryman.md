@@ -14,7 +14,7 @@ credit: ©2026 itschefff.ltd
 
 A drowned ferryman follows whoever holds his coin until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to melt them. This follows Module 1, *The Sunken Sanctum*.
 
-**The secret.** The bells once told travelers the crossing was safe. Gray-robed holy men drowned the ferryman for his fare purse, took the bells, and built the chapel and shrine to hide them. Harrow's grandfather wore a gray robe.
+**The secret.** The bells once told travelers the crossing was safe. Gray-robed holy men (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the chapel and shrine to hide them. Harrow's grandfather wore a gray robe.
 
 **The coin.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
 
@@ -55,8 +55,8 @@ Pip leans in at the Drowned Lantern. "Tall man. Soaked through, and it hasn't ra
 :::steward
 - **The note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
 - **No deal with Harrow?** The Reeve gives the party Harrow's name and street.
-- **Pip** talks for 5 Wealth and shows the coin. He says the stranger has also stood under the Reeve's window.
-- **Maren Ashby**, at the Cot House, explains what the coin does, if she is asked well.
+- **Pip** talks for 5 gold and shows the coin. He says the stranger has also stood under the Reeve's window.
+- **Maren Ashby**, the Reeve, explains what the coin does, if she is asked well.
 :::
 @@|
 **Ways through.**
@@ -66,7 +66,7 @@ Pip leans in at the Drowned Lantern. "Tall man. Soaked through, and it hasn't ra
 - **Ask around.** Wet footprints lead to the water.
 @@end
 
-**Between places.** Buy arrows (5 silver for six), rest at the Cot House, drink at the Drowned Lantern.
+**Between places.** Buy arrows (5 gold for six), rest at the Cot House, drink at the Drowned Lantern.
 
 <div style="break-before:page"></div>
 
@@ -152,8 +152,8 @@ Steps drop between leaning houses to a blue door. Behind the house, one window h
 @@two
 :::steward
 - **The date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
-- **The watch.** Sallis, the lean man from Module 1, guards the door. A heavy chest went in.
-- **Osric** has dice debts of 60 Wealth. He would do a great deal to clear them.
+- **The watch.** Sallis, the lean swordsman from Module 1's agents, guards the door. A heavy chest went in.
+- **Osric** has dice debts of 60 gold. He would do a great deal to clear them.
 :::
 @@|
 **Ways through.**

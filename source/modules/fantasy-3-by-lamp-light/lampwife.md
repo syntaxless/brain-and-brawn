@@ -54,8 +54,8 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 
 @@two
 :::steward
-- **Pay.** 100 silver, 30 up front.
-- **The company.** Sallis, the lean man from Module 1, goes along.
+- **Pay.** 100 gold, 30 up front.
+- **The company.** Sallis, the lean swordsman from Module 1's agents, goes along.
 - **Nine nights** will remain when the party reaches the mill.
 :::
 @@|
@@ -87,7 +87,7 @@ Sallis walks a pace behind and says little until the second mile.
 @@two
 :::steward
 - **His orders.** Silence Cassian if he has read the book.
-- **His bind.** Their late father's paper binds "one grown son" to "honest service". If Sallis fails, his brother Wick, the young crossbowman from Module 1, takes it.
+- **His bind.** Their late father's paper binds "one grown son" to "honest service". If Sallis fails, his brother Wick, the young crossbowman among Module 1's agents, takes it.
 - **The loophole.** An order to silence a man is not honest service.
 :::
 @@|
@@ -103,6 +103,15 @@ Sallis walks a pace behind and says little until the second mile.
 - **Keep him talking** and learn what Harrow fears.
 - **Lose him** and reach Cassian first.
 @@end
+
+:::npc
+**Sallis, the Sworn Son.** Lean and quiet, walks a pace behind with a sword and his father's paper.
+
+- Knack: *Keeps his word, even a bad one.*
+- True: the paper binds "one grown son" to "honest service".
+- False: he says he does not mind Harrow's work.
+- Asked well: his orders are to silence Cassian, and he does not want to.
+:::
 
 <div style="break-before:page"></div>
 
@@ -261,6 +270,15 @@ Upstairs, a young man stops shouting. Through the study door, a lamp burns on a 
 - **Take the key** and free Wick, then argue the papers.
 @@end
 
+:::npc
+**Wick, the Young Crossbowman.** Sallis's younger brother, held in the garret for their father's paper.
+
+- Knack: *Steady with a crossbow.*
+- True: Harrow keeps the garret key on his belt.
+- False: he says he is a guest.
+- Asked well: he knows which window overlooks the river.
+:::
+
 **Between places.** Heal in Tollbrook, deliver releases, sit with Pip (one paper was his father's). The Reeve will carry 20 of them. Cassian names the Lamp Wife and hands over a sheet of things the order still owes.
 
 <div style="break-before:page"></div>
@@ -333,12 +351,14 @@ The lamp catches. Out past the reeds, Annet wades toward a small figure coming t
 
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |
+| Sallis | 8 to 10 | 1d6 | Fights to hold a door, not to kill |
+| Wick | 6 to 10 | 1d8 | Wants out, not blood |
 | Hired crossbowmen (two at the blue door, one on the boat) | 6 to 10 | 1d8 | Fight for pay and quit when it looks lost |
 | Lucan Harrow | 4 to 6 | 1d4 | Runs when cornered |
 
 Annet is not a foe. She bargains.
 
-**Rewards.** The rest of Harrow's fee if collected while he lives, 180 silver in his trunks with good clothes and spectacles, the book, and his unfinished letter to Annet.
+**Rewards.** The rest of Harrow's fee if collected while he lives, 180 gold in his trunks with good clothes and spectacles, the book, and his unfinished letter to Annet.
 
 :::steward Loose Ends
 - **Cassian's sheet** lists a key, a wedding ring, a child's wooden horse and more. Use them as side jobs.
