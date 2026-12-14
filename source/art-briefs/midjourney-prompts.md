@@ -942,3 +942,14 @@ The front of a narrow river-town house at night, a hired crossbowman leaning fro
 ```
 A pale woman in a sodden dark dress stands waist-deep in a black mill pond at night, her face lifted toward a small lit lamp held out by a trembling hand at the edge of the frame. Still water, a few ripple rings, mist. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 3:2 --v 9 --no color, gray wash, text, border, frame
 ```
+
+## Tollbrook Gazetteer (Dec 14, 2026)
+
+### tollbrook.png | Gazetteer banner (full page width, 2250x956)
+**Status:** Final file v9_2 (image 3 of 4), upscaled to 2250x956, unsharp + 8 gray levels. Used only in `fantasy-tollbrook-gazetteer/art/`; Module 1 keeps its own `tollbrook.png`.
+**Job id:** `2e8ddec5-9d1f-40f6-9d68-774acb0226fd`
+
+```
+A marsh-edge village at dusk. Crooked steep-roofed houses crowd a brown channel with a ferry landing and a moored barge. A small chapel stands on a wooded hill behind, the whole chapel and steeple fully in frame with a wide band of clear sky above it. Small iron bells hang on every doorframe. Smoke from a few chimneys, reeds at the water's edge. Wide establishing shot; no large figures in the foreground. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png --no color, gray wash, text, border, frame
+```
+(A first try with `--v 7 --iref` of the old banner came out coarse; V9 without a reference was better.)
