@@ -54,7 +54,7 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 
 @@two
 :::steward
-- **Pay.** 100 Wealth, 30 up front.
+- **Pay.** 100 gold, 30 up front.
 - **The company.** Sallis, the lean swordsman from Module 1's agents, goes along.
 - **Nine nights** will remain when the party reaches the mill.
 :::
@@ -358,7 +358,7 @@ The lamp catches. Out past the reeds, Annet wades toward a small figure coming t
 
 Annet is not a foe. She bargains.
 
-**Rewards.** The rest of Harrow's fee if collected while he lives, 180 Wealth in his trunks with good clothes and spectacles, the book, and his unfinished letter to Annet.
+**Rewards.** The rest of Harrow's fee if collected while he lives, 180 gold in his trunks with good clothes and spectacles, the book, and his unfinished letter to Annet.
 
 :::steward Loose Ends
 - **Cassian's sheet** lists a key, a wedding ring, a child's wooden horse and more. Use them as side jobs.
