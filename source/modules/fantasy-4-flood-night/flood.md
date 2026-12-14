@@ -27,6 +27,7 @@ Osric Pennock cast a great bronze sluice gate for Tollbrook's weir, and it was h
 
 **The night.** The river crests at dawn. Count the night in five turns: **Dusk, Nightfall, Midnight, Small Hours, Gray Hour.** A scene takes about one turn, and a split party can cover two in the same turn. At the end of each turn the water takes one place nobody is working on. You choose which: the story is better when the water takes the place the heroes just argued about. A place the water takes is lost (see the table on the last page), and the gate gets harder, but the town survives it.
 
+@@two
 **The shape of the night.**
 
 | Place | What's there | The turn |
@@ -37,8 +38,9 @@ Osric Pennock cast a great bronze sluice gate for Tollbrook's weir, and it was h
 | Pip's cellars | Black water and a rusted wheel | The river's weight eased |
 | The Lockhouse | A small ale house full of strangers | Strong backs for the rope |
 | The gate at dawn | Three jobs and a river | The town keeps its feet |
-
-[[ART|Map of the weir|Top-down hand-drawn map: a stone weir with a bronze gate across a river, a ferry cable and landing below it, a low road along the bank with a forge, an inn and a tavern with cellars, marsh beyond. No labels. Wide banner.|xxs]]
+@@|
+[[ART|Map of the weir|Top-down hand-drawn map: a stone weir with a bronze gate across a river, a ferry cable and landing below it, a low road along the bank with a forge, an inn and a tavern with cellars, marsh beyond. No labels. Wide banner.]]
+@@end
 
 <div style="break-before:page"></div>
 
@@ -104,8 +106,6 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 
 ## The Weir: The Gate
 
-[[ART|The new gate|A huge new bronze sluice gate wedged a hand's width from shut in a stone weir at night, black river water roaring through the gap, a frightened man with a lantern, wide banner.|sm]]
-
 :::read
 Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand's width from its sill, and the whole river is trying to pass through the gap. A thin man in a leather apron stands at the winch, wringing his hands.
 :::
@@ -120,6 +120,8 @@ Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand
 - **Time.** The gate scene takes the first turn (Dusk). Everything after is a choice.
 :::
 @@|
+[[ART|The new gate|A huge new bronze sluice gate wedged a hand's width from shut in a stone weir at night, black river water roaring through the gap, a frightened man with a lantern, wide banner.]]
+
 **Ranges.**
 
 | Thing | Range |
@@ -367,8 +369,7 @@ A failed roll costs a turn, not the town.
 
 ## Dawn, Rewards, and Loose Ends
 
-[[ART|Dawn over Tollbrook|A low river town at sunrise, wet roofs and mud streets, a stone weir with a closed gate in the background, townsfolk wading out to see, wide banner.|sm]]
-
+@@two
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |
 | Opportunists (two at the cellar) | 4 to 6 | 1d4 | Back off if shamed or paid |
@@ -381,6 +382,8 @@ A failed roll costs a turn, not the town.
 | Swept by the current | 1d6, Brawn DC 14 to catch a hold |
 | Cold water, a few turns in | 1d4 Brawn or disadvantage |
 | Drift timber | 1d6 to 1d8, Brawn DC 12 to dodge |
+@@|
+[[ART|Dawn over Tollbrook|A low river town at sunrise, wet roofs and mud streets, a stone weir with a closed gate in the background, townsfolk wading out to see, wide banner.]]
 
 **What the water takes.**
 
@@ -390,6 +393,7 @@ A failed roll costs a turn, not the town.
 | Hild's forge | Add 2 to the DC to free the lug |
 | Pip's cellars | The valve is underwater (Brawn DC 20) |
 | The Lockhouse | The crowd scatters; add 2 to the DC to haul |
+@@end
 
 **Rewards.** 100 gold from the Reeve if the gate holds. A discount at Hild's forge for a year. Free beds at the Drowned Lantern and the Lockhouse. Osric's thanks. Each place saved is a milestone, which also resets Catch Your Breath.
 
