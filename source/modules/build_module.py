@@ -6,7 +6,9 @@ Needs:  pip install markdown pypdf playwright && playwright install chromium
 Reads the front matter and body from your .md file, and looks for art in ./art/
 Writes: <Setting>-Module-<N>-<Title>.pdf next to your .md file.
         Optional front matter: revised: (date shown on the cover, defaults to today)
-        and file: (output file name).
+        and file: (output file name); label: (footer text instead of "Module N: Title")
+        and nocover: true (a short handout with no cover page).
+        Flowing two-column text goes between @@cols and @@endcols.
 """
 import re, sys, os, datetime, markdown, pypdf
 from playwright.sync_api import sync_playwright
@@ -100,7 +102,17 @@ def withtwo(src):
     parts.append(render(src[p0:]))
     return '\n'.join(parts)
 
-body = _dg(withtwo(body_md))
+colsre = re.compile(r'@@cols\n(.*?)\n@@endcols\n', re.S)   # flowing two-column text
+def withcols(src):
+    parts = []; p0 = 0
+    for m in colsre.finditer(src):
+        parts.append(withtwo(src[p0:m.start()]))
+        parts.append('<div class="cols" style="break-inside:avoid">' + render(m.group(1)) + '</div>')
+        p0 = m.end()
+    parts.append(withtwo(src[p0:]))
+    return '\n'.join(parts)
+
+body = _dg(withcols(body_md))
 open(os.path.join(WORK, '_body.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{BODY_CSS}</style>{body}')
 
 d = datetime.date.today(); mon = d.strftime('%B')
@@ -125,7 +137,7 @@ open(os.path.join(WORK, '_cover.html'), 'w').write(f'<!doctype html><meta charse
 fell = re.search(r"@font-face\{[^}]*IM Fell English SC[^}]*\}", BODY_CSS).group(0)
 foot = (f'<style>{fell}</style><div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px \'IM Fell English SC\';'
         f'letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span>'
-        f'<span>Brain &amp; Brawn &nbsp;|&nbsp; Module {num}: {title} &nbsp; {T("credit")}</span></div>')
+        f'<span>Brain &amp; Brawn &nbsp;|&nbsp; {T("label") or f"Module {num}: {title}"} &nbsp; {T("credit")}</span></div>')
 out_name = T('file') or f'Brain-and-Brawn-{setting}-Module-{num}-{slug(title).title().replace(" ", "")}.pdf'.replace('--', '-')
 out_path = os.path.join(WORK, out_name)
 with sync_playwright() as p:
@@ -140,7 +152,7 @@ with sync_playwright() as p:
            margin={'top': '0', 'bottom': '0', 'left': '0', 'right': '0'})
     b.close()
 w = pypdf.PdfWriter()
-for n in ('_cover.pdf', '_body.pdf'):
+for n in (('_body.pdf',) if T('nocover') else ('_cover.pdf', '_body.pdf')):
     for x in pypdf.PdfReader(os.path.join(WORK, n)).pages: w.add_page(x)
 w.write(out_path)
 for n in ('_cover.pdf', '_body.pdf', '_body.html', '_cover.html'):

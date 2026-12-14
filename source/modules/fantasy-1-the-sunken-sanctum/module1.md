@@ -40,7 +40,7 @@ credit: ©2026 itschefff.ltd
 
 ## Tollbrook: The Starting Town
 
-[[ART|Tollbrook|Black-and-white ink illustration, a marsh-edge village at dusk, crooked roofs, a ferry landing on a brown channel, a small chapel on a hill, small iron bells hung on every doorframe. Woodcut style, wide landscape.]]
+[[ART|Tollbrook|Black-and-white ink illustration, a marsh-edge village at dusk, crooked roofs, a ferry landing on a brown channel, a small chapel on a hill, small iron bells hung on every doorframe. Woodcut style, wide landscape.|sm]]
 
 A marsh-edge village of about two hundred, half a day west of the sinkhole. The chapel that sank twenty years ago was Tollbrook's own, and the town still pays in its old bell-stamped silver. Use the town as a starting point, a market, or a place the party passes through. Every person here is optional: introduce two or three per visit and let the party find the rest.
 
