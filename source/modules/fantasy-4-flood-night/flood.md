@@ -35,7 +35,7 @@ Osric Pennock cast a great bronze sluice gate for Tollbrook's weir, and it was h
 | Kit's ferry | A cable parted, a boy aboard | A line across the river |
 | Hild's forge | A smith who will not leave her anvil | The right tools |
 | Pip's cellars | Black water and a rusted wheel | The river's weight eased |
-| Nan's inn | A common room full of strangers | Strong backs for the rope |
+| The common room | Pip's inn, full of strangers | Strong backs for the rope |
 | The gate at dawn | Three jobs and a river | The town keeps its feet |
 
 [[ART|Map of the weir|Top-down hand-drawn map: a stone weir with a bronze gate across a river, a ferry cable and landing below it, a low road along the bank with a forge, an inn and a tavern with cellars, marsh beyond. No labels. Wide banner.|xxs]]
@@ -65,12 +65,12 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 :::
 
 :::npc
-**Nan Kettle, Keeper of the Eel and Kettle.** Old, small, with a voice that carries across a flooded yard.
+**Nan Kettle, Pip's Cook.** Old, small, rules the Drowned Lantern's kitchen with a voice that carries across a flooded yard.
 
 - Knack: *Can quiet any room.*
 - True: Osric asked her last night whether "a hair off" would hurt a fitting.
 - False: she says the river never reaches her door.
-- Asked well: her whole house, down to the cook, will go to the rope for anyone who sits with the frightened first.
+- Asked well: the whole room will go to the rope for anyone who sits with the frightened first.
 :::
 
 :::npc
@@ -292,9 +292,9 @@ Two river-folk have come for the barrels (optional foe): they back off if shamed
 
 <div style="break-before:page"></div>
 
-## Nan's Inn
+## The Common Room
 
-[[ART|Nan's inn|A crowded inn common room, wet townsfolk packed shoulder to shoulder, a tiny old woman standing on a table calming them with raised hands, a hearth glowing, wide banner.]]
+[[ART|The common room|A crowded inn common room, wet townsfolk packed shoulder to shoulder, a tiny old woman standing on a table calming them with raised hands, a hearth glowing, wide banner.]]
 
 :::read
 The common room is full to the walls: wet, frightened, and loud. In the middle of it, a very small old woman stands on a table and does not raise her voice at all.
@@ -302,10 +302,11 @@ The common room is full to the walls: wet, frightened, and loud. In the middle o
 
 @@two
 :::steward
-- **Nan** keeps order, but she has no one free to do anything else.
+- **Same roof as the cellar.** This is the Drowned Lantern, above Pip's cellar. Run the two scenes together if the party is together.
+- **Nan**, Pip's cook, keeps order, but she has no one free to do anything else.
 - **The refugees** include a dozen bargemen and fishers, any of whom can haul on a rope.
 - **What the heroes get.** Strong backs on the gate's rope.
-- **If the water takes it** (the inn floods): the crowd scatters upslope and cannot be collected. Add 2 to the DC to haul the gate.
+- **If the water takes it** (the ground floor floods): the crowd scatters upslope and cannot be collected. Add 2 to the DC to haul the gate.
 :::
 @@|
 **Ranges.**
@@ -319,7 +320,7 @@ The common room is full to the walls: wet, frightened, and loud. In the middle o
 
 **Ways through.**
 
-- **Sit with the frightened** and earn Nan's whole house.
+- **Sit with the frightened** and earn Nan's whole room.
 - **Offer** gold from the Reeve for every hand that hauls.
 - **Take the bargemen** by name and let their pride do the rest.
 @@end
@@ -386,9 +387,9 @@ A failed roll costs a turn, not the town.
 | Kit's ferry | The slot is fouled; add 2 to every DC at the gate |
 | Hild's forge | Add 2 to the DC to free the lug |
 | Pip's cellars | The valve is underwater (Brawn DC 20) |
-| Nan's inn | The crowd scatters; add 2 to the DC to haul |
+| The common room | The crowd scatters; add 2 to the DC to haul |
 
-**Rewards.** 100 gold from the Reeve if the gate holds. A discount at Hild's forge for a year. Free beds at the Drowned Lantern and the Eel and Kettle. Osric's thanks. Each place saved is a milestone, which also resets Catch Your Breath.
+**Rewards.** 100 gold from the Reeve if the gate holds. A discount at Hild's forge for a year. Free beds at the Drowned Lantern. Osric's thanks. Each place saved is a milestone, which also resets Catch Your Breath.
 
 :::steward Loose Ends
 - **Osric.** He confesses to the Reeve or not. A forgiving town may lend him the money to recast.
