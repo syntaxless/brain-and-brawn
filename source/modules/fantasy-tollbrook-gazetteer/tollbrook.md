@@ -73,6 +73,8 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 @@cols
 **Flood night at the weir.** *Flood Night* (Module 4) runs this as a one-session adventure that stands alone. The new bronze gate Osric Pennock cast will not close on the night the river crests, and the low town floods by dawn unless it is saved.
 
+**Teague's man (optional, after the trilogy).** Mistress Teague of Saltreach, a widow with a counting house on stilts two days by water, buys other people's debts and pays well for old things off the river bottom: bells, lamps. Her fur-collared man left Tollbrook with the Reeve's signed statement that Pip's release stands, and he knows where Pip sleeps. If he returns, he can be the saboteur in *Flood Night*: he bought Osric's dice debts and had the gate wedged to make Tollbrook pay. Use Module 4's Sabotage cause for the details.
+
 **Cassian's sheet.** A key, a wedding ring, a child's wooden horse and more are still owed by the order. Each is a side job around the marsh.
 
 **The ferryman's widow.** Odalys Reed's husband paid the toll once and never said what it cost.
