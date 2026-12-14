@@ -9,7 +9,7 @@ credit: ©2026 itschefff.ltd
 ---
 ## Tollbrook: A Gazetteer
 
-[[ART|Tollbrook|Black-and-white ink illustration, a marsh-edge village at dusk, a ferry landing on a brown channel, a small chapel on a hill, small iron bells hung on every doorframe.|xxs]]
+[[ART|Tollbrook|Black-and-white ink illustration, a marsh-edge village at dusk, a ferry landing on a brown channel, a small chapel on a hill, small iron bells hung on every doorframe.]]
 
 A Steward's page on the marsh town of the *Tollbrook Trilogy*. It keeps to what the three modules say and adds a little where they are silent. **(new)** marks an addition to keep or change.
 
@@ -22,17 +22,6 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 
 **The river and the weir (new).** A timber-and-stone weir just above the landing holds the channel deep enough for the ferry and the eel traps. In a wet week the landing floods first and the lanes turn to mud. When the river runs high the weir is the town's gamble: open the sluice and the lower fields drown, keep it shut and the weir may go. The Reeve keeps the sluice key on her ring.
 @@endcols
-
-| Place | Who | What |
-| --- | --- | --- |
-| The Drowned Lantern | Pip Tallow | Inn, beds, meals, rumors |
-| The Reeve's house | Maren Ashby, the Reeve | The town's law, keys, notices |
-| Hill Chapel, Cot House | Father Aurel Penn, Sister Wren Aldous | A quiet word, a bed, free care for the dying |
-| Mother Hale's Stillroom | Mother Hale, Dara Quill | Healing supplies, rehab |
-| The Forge | Hild Ironhand | Weapons and repairs; she knows bell metal |
-| Brannock's General | Brannock Tuck | Rope, lanterns, rations, packs |
-| The ferry landing | Kit Rooke, Odalys Reed | Messages, crossings, the marsh |
-| The shuttered old chapel gate | Brother Cassian Vell | Keeps the memory of the three bells |
 
 ### History
 
@@ -47,6 +36,16 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 
 **After the *Tollbrook Trilogy*.** Depending on the table, Harrow's twenty-three papers are released, the families freed owe the heroes a favor, and three plain bells hang at the crossing that only the heroes know are real.
 @@endcols
+
+| Place | Who | What |
+| --- | --- | --- |
+| The Drowned Lantern | Pip Tallow | Inn, beds, meals, rumors |
+| The Reeve's house | Maren Ashby, the Reeve | The town's law, keys, notices |
+| Hill Chapel, Cot House | Father Aurel Penn, Sister Wren Aldous | A quiet word, a bed, free care for the dying |
+| Mother Hale's Stillroom | Mother Hale, Dara Quill | Healing supplies, rehab |
+| The Forge, Brannock's General | Hild Ironhand, Brannock Tuck | Weapons, repairs, rope, lanterns, rations |
+| The ferry landing | Kit Rooke, Odalys Reed | Messages, crossings, the marsh |
+| The shuttered old chapel gate | Brother Cassian Vell | Keeps the memory of the three bells |
 
 ### Economy
 
@@ -64,11 +63,8 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 | --- | --- |
 | Rumors from Pip, or a word at the bar | 5 gold |
 | Six arrows | 5 gold |
-| Healing supplies | heal 1d6 |
 | Rehab for a lost finger or bad break | about 100 |
-| A day's hire for hands | the Reeve pays 50 for the sinkhole job |
-| A paid errand of Harrow's | 100, with 30 up front |
-| A founder's dice debt | 60 |
+| Hired hands for a job (the sinkhole) | 50 |
 
 ### Hooks
 
@@ -77,8 +73,6 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 
 **Cassian's sheet.** A key, a wedding ring, a child's wooden horse and more are still owed by the order. Each is a side job around the marsh.
 
-**The three plain bells.** Someone has noticed new bells at the crossing, and the Reeve will note anyone who asks.
-
 **The ferryman's widow.** Odalys Reed's husband paid the toll once and never said what it cost.
 @@endcols
 
@@ -86,5 +80,4 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 | --- | --- |
 | Haul a neighbor out of the lane | 12 |
 | Hold the sluice gate against the current | 16 |
-| Cross the weir top in the dark | 16 |
 | Save the lower fields and the weir both | 20 |
