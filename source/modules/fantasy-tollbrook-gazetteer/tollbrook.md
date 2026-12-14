@@ -20,7 +20,7 @@ Tollbrook is a marsh-edge village of about two hundred, where the road gives out
 
 Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, and half a day past that the Drowned Crossing, where a stone causeway runs out to the shrine island. Beyond the ford and its ruined shepherd's hut, the cart road reaches Cressford, the larger river town (Eel Stair, Kiln Lane, the Eel and Kettle). A barge runs the same way by water. The drowned mill and Annet's pond lie further down the lower river, below Cressford.
 
-**The river and the weir (new).** A timber-and-stone weir just above the landing holds the channel deep enough for the ferry and the eel traps. In a wet week the landing floods first and the lanes turn to mud. When the river runs high the weir is the town's gamble: open the sluice and the lower fields drown, keep it shut and the weir may go. The Reeve keeps the sluice key on her ring.
+**The river and the weir.** A stone weir with a bronze sluice gate crosses the river just below the ferry landing. Shut, the gate holds the river off the low town (the low road, the cellars and the forge). Open, or failed, the water takes the low town by dawn. Downriver stands an old dyke, the last resort: the Reeve can open it to spare the town and flood the marsh farms. The Lockhouse by the weir was the lock-keeper's cottage.
 @@endcols
 
 ### History
@@ -41,6 +41,7 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 | --- | --- | --- |
 | The Drowned Lantern | Pip Tallow | Inn, beds, meals, rumors |
 | The Reeve's house | Maren Ashby, the Reeve | The town's law, keys, notices |
+| The Lockhouse | Edda Wray | Ale house by the weir, the lock-keeper's old cottage |
 | Hill Chapel, Cot House | Father Aurel Penn, Sister Wren Aldous | A quiet word, a bed, free care for the dying |
 | Mother Hale's Stillroom | Mother Hale, Dara Quill | Healing supplies, rehab |
 | The Forge, Brannock's General | Hild Ironhand, Brannock Tuck | Weapons, repairs, rope, lanterns, rations |
@@ -65,19 +66,14 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 | Six arrows | 5 gold |
 | Rehab for a lost finger or bad break | about 100 |
 | Hired hands for a job (the sinkhole) | 50 |
+| The Reeve's reward if the weir gate holds | 100 |
 
 ### Hooks
 
 @@cols
-**Flood night at the weir.** After days of rain the weir groans and the landing is under water. The Reeve needs hands at the sluice, Old Fenn reads the water, and Kit Rooke runs messages through the lanes. Someone must choose which fields to give up. Odalys Reed says the drowned have never harmed anyone who paid, and that tonight many will be near the water. No one is rescued by luck: a hero who goes under is pulled out by someone beside them or on a rope.
+**Flood night at the weir.** *Flood Night* (Module 4) runs this as a one-session adventure that stands alone. The new bronze gate Osric Pennock cast will not close on the night the river crests, and the low town floods by dawn unless it is saved.
 
 **Cassian's sheet.** A key, a wedding ring, a child's wooden horse and more are still owed by the order. Each is a side job around the marsh.
 
 **The ferryman's widow.** Odalys Reed's husband paid the toll once and never said what it cost.
 @@endcols
-
-| Flood night | DC |
-| --- | --- |
-| Haul a neighbor out of the lane | 12 |
-| Hold the sluice gate against the current | 16 |
-| Save the lower fields and the weir both | 20 |
