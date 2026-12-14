@@ -114,6 +114,7 @@ Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand
 :::steward
 - **The gate.** Eight feet of bronze, cast to drop through a slot in the piers. The left guide lug has split, and one corner is wedged in the slot.
 - **Osric** is the first to speak. He says the casting was perfect. He is sure of it, and sure it is his fault.
+- **The town** distrusts him. He is an outsider who delivered the gate, and talk of sabotage already points his way.
 - **Maren** stands on the weir top with Sallis and Wick. She wants the gate shut and asks the heroes to do it.
 - **Time.** The gate scene takes the first turn (Dusk). Everything after is a choice.
 :::
