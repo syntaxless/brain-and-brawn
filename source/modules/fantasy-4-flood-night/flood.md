@@ -104,7 +104,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 
 ## The Weir: The Gate
 
-[[ART|The new gate|A huge new bronze sluice gate wedged a hand's width from shut in a stone weir at night, black river water roaring through the gap, a frightened man with a lantern, wide banner.]]
+[[ART|The new gate|A huge new bronze sluice gate wedged a hand's width from shut in a stone weir at night, black river water roaring through the gap, a frightened man with a lantern, wide banner.|sm]]
 
 :::read
 Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand's width from its sill, and the whole river is trying to pass through the gap. A thin man in a leather apron stands at the winch, wringing his hands.
@@ -367,7 +367,7 @@ A failed roll costs a turn, not the town.
 
 ## Dawn, Rewards, and Loose Ends
 
-[[ART|Dawn over Tollbrook|A low river town at sunrise, wet roofs and mud streets, a stone weir with a closed gate in the background, townsfolk wading out to see, wide banner.]]
+[[ART|Dawn over Tollbrook|A low river town at sunrise, wet roofs and mud streets, a stone weir with a closed gate in the background, townsfolk wading out to see, wide banner.|sm]]
 
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |

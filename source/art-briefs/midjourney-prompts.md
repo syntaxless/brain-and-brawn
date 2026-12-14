@@ -944,67 +944,67 @@ A pale woman in a sodden dark dress stands waist-deep in a black mill pond at ni
 ```
 
 
-## Module 4: Flood Night (new, art not yet generated)
+## Module 4: Flood Night (generated Dec 13, 2026)
 Add `--sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png` to each. Save under `source/modules/fantasy-4-flood-night/art/` as the file name shown, then process as for Modules 2/3 and do all swaps in one rebuild.
 
 ### cover.png | Cover (1:1)
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 A huge bronze sluice gate stuck half open in a stone weir at night, black river water pouring through, a lone figure with a lantern on the weir top, rain slanting across the sky. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 1:1 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### map-of-the-weir.png | Map of the weir
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 Top-down hand-drawn map: a stone weir with a bronze gate across a river, a ferry cable and landing below it, a low road along the bank with a forge, an inn and a tavern with cellars, marsh beyond. No labels. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### the-new-gate.png | The new gate
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 A huge new bronze sluice gate wedged a hand's width from shut between stone piers at night, black river water roaring through the gap, a frightened thin man in a leather apron with a lantern at the winch. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### kit-s-ferry.png | Kit's ferry
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 A flat ferry torn from its cable swinging out into a black flooded river, a small boy clinging to the rail, a rope trailing, a stone weir looming below. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### hild-s-forge.png | Hild's forge
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 A smithy at the edge of a flooded road, floodwater curling around the open door, a broad burn-scarred woman at the anvil gripping a hammer, a screw jack and heavy chain in firelight. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### pip-s-cellars.png | Pip's cellars
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 A low stone cellar filling with black water, barrels bobbing, a round innkeeper wading with a lantern toward an iron valve wheel on the flooded back wall. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### the-lockhouse.png | The Lockhouse
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 A crowded inn common room, wet townsfolk packed shoulder to shoulder, a tiny old woman standing on a table calming them with raised hands, a hearth glowing. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### the-gate-at-dawn.png | The gate at dawn
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 A great bronze gate sliding down between stone piers in gray dawn light, a long human chain hauling a rope, a figure working a jack and chain at the slot, spray in the air. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
 
 ### dawn-over-tollbrook.png | Dawn over Tollbrook
-**Status:** not generated yet.
+**Status:** generated; final pick noted in the PR.
 
 ```
 A low river town at sunrise, wet roofs and muddy streets, a stone weir with a closed gate in the background, townsfolk wading out to look. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
