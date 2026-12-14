@@ -47,7 +47,7 @@ Osric Pennock cast a great bronze sluice gate for Tollbrook's weir, and it was h
 Each person has a **Knack**, a rumor that is **true**, one that is **false**, and a secret they share only if **asked well**. Asked well means a good reason, a kind word, a favor, or a Brain roll (DC 12 to 16).
 
 :::npc
-**Osric Pennock, the Founder.** Forties, soot to the elbows, flinches at every loud noise. He cast the gate.
+**Osric Pennock, the Founder.** Forties, soot to the elbows, flinches at every loud noise. A Cressford founder, he cast the gate and is lodging at the Drowned Lantern while it is hung.
 
 - Knack: *Knows bronze by its color.*
 - True: the slot was a hair narrow when the gate arrived.
