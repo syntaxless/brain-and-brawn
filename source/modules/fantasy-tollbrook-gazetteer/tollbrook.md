@@ -20,7 +20,7 @@ Tollbrook is a marsh-edge village of about two hundred, where the road gives out
 
 Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, and half a day past that the Drowned Crossing, where a stone causeway runs out to the shrine island. Beyond the ford and its ruined shepherd's hut, the cart road reaches Cressford, the larger river town (Eel Stair, Kiln Lane, the Eel and Kettle). A barge runs the same way by water. The drowned mill and Annet's pond lie further down the lower river, below Cressford.
 
-**The river and the weir.** A stone weir with a bronze sluice gate crosses the river just below the ferry landing. Shut, the gate holds the river off the low town (the low road, the cellars and the forge). Open, or failed, the water takes the low town by dawn. Downriver stands an old dyke, the last resort: the Reeve can open it to spare the town and flood the marsh farms. The Lockhouse by the weir was the lock-keeper's cottage.
+**The river and the weir.** A stone weir with a bronze sluice gate crosses the river just below the ferry landing, and the ferry and barges pass through the gate in the normal way. Shut, the gate holds the river off the low town (the low road, the cellars and the forge). If it will not shut in a flood, the water takes the low town by dawn. Downriver stands an old dyke, the last resort: the Reeve can open it to spare the town and flood the marsh farms. The Lockhouse by the weir was the lock-keeper's cottage.
 @@endcols
 
 ### History
