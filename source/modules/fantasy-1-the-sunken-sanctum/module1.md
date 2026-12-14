@@ -488,7 +488,7 @@ Every number here is a range. Pick what fits the party, then say it in words at 
 | --- | --- | --- | --- |
 | Giant lamprey-eel | 8 to 12 | 1d6 to 1d8 | Water only; flees fire and noise |
 | The chained figure | 12 to 16 | 1d6 to 1d8 | Never leaves the water; stops when the bell is held |
-| Collector's agent | 6 to 10 | 1d6 (sword), 1d8 (crossbow) | Wary if the signal fails |
+| Collector's agent | 6 to 10 | 1d6 (sword), 1d8 (crossbow) | Wary if the signal fails. Name two Sallis and Wick to carry on |
 | The drowned (each) | 5 to 8 | 1d4 to 1d6 | Peaceful until provoked or cheated |
 @@|
 **Hazards, in case the players ask.**
