@@ -946,7 +946,7 @@ A pale woman in a sodden dark dress stands waist-deep in a black mill pond at ni
 ## Tollbrook Gazetteer (Dec 14, 2026)
 
 ### tollbrook.png | Gazetteer banner (full page width, 2250x956)
-**Status:** Final file v9_2 (image 3 of 4), upscaled to 2250x956, unsharp + 8 gray levels. Used only in `fantasy-tollbrook-gazetteer/art/`; Module 1 keeps its own `tollbrook.png`.
+**Status:** Final file v9_0 (image 1 of 4), upscaled to 2250x956, unsharp + 8 gray levels. Used only in `fantasy-tollbrook-gazetteer/art/`; Module 1 keeps its own `tollbrook.png`.
 **Job id:** `2e8ddec5-9d1f-40f6-9d68-774acb0226fd`
 
 ```
