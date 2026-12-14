@@ -5,7 +5,7 @@ title: Flood Night
 setting: Fantasy
 module: 4
 tier: Experienced Players
-tagline: The river is rising and the new gate isn't holding. Is it sabotage?
+tagline: The river is rising but the new gate isn't holding. Is it sabotage?
 cover: art/cover.png
 coverprompt: A huge bronze sluice gate stuck half open in a stone weir at night, black river water pouring through, a lone figure with a lantern on the weir top, rain slanting across the sky.
 credit: ©2026 itschefff.ltd
