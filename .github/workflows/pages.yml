@@ -28,8 +28,7 @@ jobs:
           rsync -a ./ _site/ \
             --exclude '.git' --exclude '.github' --exclude '_site' \
             --exclude 'source' --exclude 'skins' --exclude 'creator-templates' \
-            --exclude 'README.md' --exclude 'CLAUDE.md' \
-            --exclude 'pdfs/Brain-and-Brawn-Fantasy-Module-4-Flood-Night.pdf'  # unreleased playtest module: remove this line to publish
+            --exclude 'README.md' --exclude 'CLAUDE.md'
           du -sh _site
       - uses: actions/upload-pages-artifact@v3
       - id: deployment
