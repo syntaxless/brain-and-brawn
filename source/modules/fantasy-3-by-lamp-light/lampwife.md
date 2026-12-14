@@ -69,7 +69,7 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 | Hold him to the wording later | Brain DC 14, or 16 against a clever trick; a failure binds that hero to one of his papers (one small job owed before the next milestone) |
 @@end
 
-**Between places.** The Reeve warns them to mind the letter of any deal.
+**Between places.** The Reeve, Maren Ashby, warns them to mind the letter of any deal, and she means it.
 
 <div style="break-before:page"></div>
 
@@ -195,7 +195,7 @@ The wheel is green and enormous. Under it, below the paddles, something small an
 - **Time the dive** between paddles.
 @@end
 
-**Between places.** An evening at the Eel and Kettle. Nan keeps the house, Osric plays dice, a bargeman talks of new bells at the crossing, and a quiet boy, Dab, has tar on his sleeve.
+**Between places.** An evening at the Eel and Kettle. Nan, an old woman, keeps the house, Osric plays dice with his usual luck, a bargeman talks of new bells at the crossing, and a quiet boy, Dab, has tar on his sleeve.
 
 <div style="break-before:page"></div>
 
@@ -277,7 +277,7 @@ Two nights before midwinter, a boat slides out with no light. A boy is poling. H
 :::steward
 - **The boat.** Harrow sits behind Kit and a hired crossbowman. He runs if cornered, and the dark helps him.
 - **The lamp.** Harrow must be the one to carry it. If the heroes kept it, they hand it to him or bring him to the landing.
-- **The boy.** Kit Rooke poles the boat, held for his mother's debt. A bad roll sends the shot wide into the water, never into Kit.
+- **The boy.** Kit Rooke, the ferry boy from Module 1, poles the boat, held for his mother's debt. A bad roll sends the shot wide into the water, never into Kit.
 :::
 @@|
 **Ranges.**
@@ -310,7 +310,7 @@ The water goes flat. Annet stands in it to the waist, and she does not look at a
 :::steward
 - **He gives the lamp and means it.** The debt ends.
 - **He gives it without meaning it, or flees.** She takes him at midwinter.
-- **He dies.** The debt still stands. A hero may offer their own life. A strong plea wins a lesser price: that hero hangs the lamp at her old landing and gives up a boon for good.
+- **He dies** (on the boat, say). The debt still stands. A hero may offer their own life. A strong plea wins a lesser price: that hero hangs the lamp at her old landing and gives up a boon for good.
 :::
 @@|
 **Ranges.**
@@ -344,5 +344,5 @@ Annet is not a foe. She bargains.
 - **Cassian's sheet** lists a key, a wedding ring, a child's wooden horse and more. Use them as side jobs.
 - **The releases.** Every family that gets one is a friend.
 - **Kit** goes home to his mother, Elsbeth.
-- **The body.** If Harrow died at the mill, someone will find him.
+- **The body.** If Harrow died on the boat, someone must hide it or answer for it. The mill's wheel pit would keep it. Left in the open, someone will find him.
 :::

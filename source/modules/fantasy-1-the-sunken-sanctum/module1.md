@@ -95,7 +95,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 
 
 :::npc
-**Reeve Maren Ashby.** Fifties, weathered, ink-stained hands and a ring of keys. Runs the town and pays hired hands 50 in plain coin.
+**Reeve Maren Ashby.** Fifties, weathered, ink-stained hands and a ring of keys. She runs the town and pays hired hands 50 in plain coin.
 
 - Knack: *Everyone owes me a favor.*
 - True: the chapel's offering plate was never recovered.
@@ -104,7 +104,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 :::
 
 :::npc
-**Pip Tallow, the Innkeeper.** Round, cheerful, never lets a mug go empty. Runs the Drowned Lantern.
+**Pip Tallow, the Innkeeper.** Round, cheerful, never lets a mug go empty. He runs the Drowned Lantern.
 
 - Knack: *Hears everything over the bar.*
 - True: bell-silver turns up in strangers' pockets.
@@ -149,7 +149,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 :::
 
 :::npc
-**Wick, the Ferry Boy.** Twelve, quick, runs messages for coin.
+**Kit Rooke, the Ferry Boy.** Twelve, quick, runs messages for coin. His mother is Elsbeth.
 
 - Knack: *Can slip through any crowd.*
 - True: he saw hooded men on the marsh road.
