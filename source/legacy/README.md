@@ -9,7 +9,7 @@ Imported Dec 13, 2026 from the build archive on the author's drive
   the XML does not.
 - `workspace/`: every script from that archive. Paths are hard-coded to `/home/claude/bnb`.
   Still the only source for:
-  - the character sheets (`pdfs/*-Character-Sheet.pdf`): `gen_sheet*.py`, `fill*.py`, `export*.py`, `wire*.py`
+  - the Western, Sci-Fi, Modern and Victorian character sheets (`pdfs/*-Character-Sheet.pdf`; the Fantasy sheet moved to `source/character-sheets/fantasy/` on Dec 18, 2026): `gen_sheet*.py`, `fill*.py`, `export*.py`, `wire*.py`
   - the character creator (`character-creator/`): `app/template.html` + `app/build_char*.py`, `build_app*.py`
   - the creator kit sample module (`pdfs/Brain-and-Brawn-Creator-Kit-Sample-Module.pdf`): `kit/`, `module/`
 
@@ -17,3 +17,5 @@ Imported Dec 13, 2026 from the build archive on the author's drive
   the repo are authoritative until each pipeline is moved into `source/` and checked.
 - Builds of the Fantasy Rules and Players Reference made after Dec 11 used scripts that were
   never saved here. Their output is preserved as the HTML in `source/books/fantasy/`.
+
+- Fantasy character sheet: the published PDF was rendered from `workspace/final-print.html` (Chromium print of the `export7.py` output); re-rendering it reproduced the PDF with identical text and pixels. That HTML, fonts inlined, is now the source in `source/character-sheets/fantasy/sheet.html`. The generator scripts (`wire7*`, `wire8`, `gen7`) are older than it and don't reproduce its text, so don't use them for Fantasy.

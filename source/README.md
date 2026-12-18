@@ -7,6 +7,7 @@ edit here, rebuild, commit the source and the rebuilt PDFs together, open a PR.
 | --- | --- | --- |
 | `books/<setting>/` | Rules (`rules.html`), Players Reference (`qr.html`), Stewards Reference (`ref.html`), cover (`cover.html`) and `art/` for each setting | `pdfs/Brain-and-Brawn-<Setting>-{Rules,Players-Reference,Stewards-Reference}.pdf` |
 | `modules/<module>/` | One markdown file per module plus its `art/` | `pdfs/Brain-and-Brawn-<Setting>-Module-*.pdf` |
+| `character-sheets/<setting>/` | The two-page character sheet + quick reference as self-contained HTML (Fantasy only so far) | `pdfs/Brain-and-Brawn-Fantasy-Character-Sheet.pdf` |
 | `creator-kit/` | The Creator Kit docs, pieces and module renderer | `pdfs/Brain-and-Brawn-Creator-Kit.zip` (zip it up by hand; not yet scripted) |
 | `art-briefs/` | Art briefs and aspect ratios | (reference only) |
 | `legacy/` | The old build workspace (rules XML exports, generators, character sheet and character creator scripts) | Not yet wired up; see `legacy/README.md` |
@@ -17,6 +18,7 @@ edit here, rebuild, commit the source and the rebuilt PDFs together, open a PR.
 pip install pypdf playwright pillow markdown
 python3 source/books/build_books.py            # all five settings, or e.g. `fantasy`
 python3 source/modules/build_modules.py         # all modules, or e.g. `fantasy-3-by-lamp-light`
+python3 source/character-sheets/build_sheets.py # Fantasy character sheet
 ```
 
 If Playwright can't find its own Chromium, set `BNB_CHROMIUM=/path/to/chromium`.
