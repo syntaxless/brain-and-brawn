@@ -1,5 +1,5 @@
 ---
-revised: Dec. 13, 2026
+revised: Dec. 18, 2026
 file: Brain-and-Brawn-Fantasy-Module-2-A-Ferrymans-Fare.pdf
 title: A Ferryman’s Fare
 setting: Fantasy
@@ -94,7 +94,7 @@ The barge man waves you aboard. Wet footprints cross his deck, going on. None co
 | Thing | Range |
 | --- | --- |
 | Snare him | DC 16 |
-| Calm him without a snare | Brain DC 14 to 16 |
+| Calm him without a snare | Brain DC 12 to 16 |
 
 **Ways through.**
 
@@ -125,9 +125,9 @@ Dark comes early on the river. The barge slides between black banks, and the wat
 
 | Thing | Range |
 | --- | --- |
-| Keep your feet on the barge | Brawn DC 14; a failure costs 1d6 and a soaked pack |
+| Keep your feet on the barge | Brawn DC 12; a failure costs 1d6 and a soaked pack |
 | Cross the ford at night | Brawn DC 12; a failure is 1d4 and swept downstream |
-| Break his grip | Brawn DC 14, or 16 in deep water; he lets go for one turn |
+| Break his grip | Brawn DC 12, or 16 in deep water; he lets go for one turn |
 
 **Ways through.**
 
@@ -160,7 +160,7 @@ Steps drop between leaning houses to a blue door. Behind the house, one window h
 
 - **Swap them.** Pay Osric's debts and have him dress up three scrap bells.
 - **Gamble** Osric for his help.
-- **Climb** to the river window and take the chest (Brawn DC 14, slick stone; a fall is 1d6 into the river, with cold).
+- **Climb** to the river window and take the chest (Brawn DC 16, slick stone; a fall is 1d6 into the river, with cold).
 - **Tell Harrow the truth** and see what he does.
 @@end
 
@@ -191,7 +191,7 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 
 | Thing | Range |
 | --- | --- |
-| Hold his attention | DC 14 to 16 |
+| Hold his attention | DC 12 to 16 |
 | Sallis | 8 to 10 Brawn, 1d6 |
 | Harrow | 4 to 6 Brawn, 1d4 |
 
@@ -221,9 +221,9 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 
 | Thing | Range |
 | --- | --- |
-| Slip past a hireling | Brawn DC 14 |
+| Slip past a hireling | Brawn DC 12 |
 | Dodge the spill | Brawn DC 16; a failure is 1d6 |
-| Hold the door shut behind you | Brawn DC 14 |
+| Hold the door shut behind you | Brawn DC 16 |
 | Hirelings (each) | 8 to 10 Brawn, 1d6 |
 | Shame Harrow before Osric | Brain DC 16 |
 
@@ -271,7 +271,7 @@ Flat water, a flat stone, three bells. The reeds go still.
 | Foundry hirelings (two) | 8 to 10 | 1d6 | Paid by the night; they quit when Harrow is shamed or gone |
 | Lucan Harrow | 4 to 6 | 1d4 | Never raises his voice; stays behind his hirelings |
 
-**Ferryman's Due.** The hero who rings the bells gains this boon: once per milestone, one Brain roll succeeds without rolling.
+**Ferryman's Due.** The hero who rings the bells gains this boon (Cost 2, used like any boon in the Rules): one Brain roll succeeds without rolling.
 
 :::steward Loose Ends
 - **Harrow** believes the bells are melted and expects a visit on Eel Stair next week. This leads into Module 3.
