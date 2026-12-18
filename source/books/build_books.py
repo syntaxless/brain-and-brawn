@@ -11,11 +11,12 @@ at the repo root, which is what the website serves.
 Needs: pip install pypdf playwright pillow, and a Chromium for Playwright.
 Set BNB_CHROMIUM to a Chromium binary if Playwright can't find its own.
 """
-import os, sys, glob, shutil, subprocess, tempfile, zlib, runpy
+import os, sys, glob, shutil, subprocess, tempfile, zlib, runpy, json
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..'))
+import revised  # automatic Revised dates (source/revised.py)
 import typeset   # no single word alone on a last line (source/typeset.py)
 NAMES = {'fantasy': 'Fantasy', 'western': 'Western', 'scifi': 'SciFi',
          'modern': 'Modern', 'victorian': 'Victorian'}
@@ -74,8 +75,27 @@ def grayscale(path):
     w.write(path + '.tmp'); os.replace(path + '.tmp', path)
 
 
+# Settings whose footers show "Revised <date>" (their pdf.py reads BNB_REVISED).
+REVISED = {'fantasy'}
+DOCS = {'Rules': ('rules.html', 'cover.html'), 'Players Reference': ('qr.html',), 'Stewards Reference': ('ref.html',)}
+
+
+def revised_dates(setting):
+    """{'Rules': 'Dec. 18, 2026', ...}: stamped from each document's source (see source/revised.py)."""
+    d = os.path.join(HERE, setting)
+    out = {}
+    for doc, pages in DOCS.items():
+        files = [os.path.join(d, 'pdf.py'), os.path.join(HERE, '..', 'typeset.py')]
+        for pg in pages:
+            files += [os.path.join(d, pg)] + revised.art_refs(os.path.join(d, pg))
+        out[doc] = revised.stamp(os.path.join(d, '.revised'), doc, files)
+    return out
+
+
 def build(setting):
     name = NAMES[setting]
+    if setting in REVISED:
+        os.environ['BNB_REVISED'] = json.dumps(revised_dates(setting))
     tmp = tempfile.mkdtemp(prefix='bnb-')
     env = dict(os.environ, BNB_OUT=tmp)
     # pdf.py runs in its own process: a sitecustomize shim installs the typesetting

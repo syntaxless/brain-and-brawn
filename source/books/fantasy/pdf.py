@@ -5,7 +5,9 @@ OUT=os.environ.get('BNB_OUT',os.path.join(HERE,'_out'))
 os.makedirs(OUT,exist_ok=True)
 from playwright.sync_api import sync_playwright
 import sys
-FOOT=lambda t:f"""<div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px 'IM Fell English SC';letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span><span>Brain &amp; Brawn &nbsp;|&nbsp; {t} &nbsp; ©2026 itschefff.ltd</span></div>"""
+import json
+REV=lambda t:(lambda d:f'Revised {d}' if d else '')(json.loads(os.environ.get('BNB_REVISED','{}')).get(t,''))
+FOOT=lambda t:f"""<div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px 'IM Fell English SC';letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span><span>Brain &amp; Brawn &nbsp;|&nbsp; {t} &nbsp;|&nbsp; {REV(t)} &nbsp; ©2026 itschefff.ltd</span></div>"""
 import base64
 f=base64.b64encode(open(os.path.join(FONTS,'fell.woff2'),'rb').read()).decode()
 def foot(t): return f"<style>@font-face{{font-family:'IM Fell English SC';src:url(data:font/woff2;base64,{f})}}</style>"+FOOT(t)
