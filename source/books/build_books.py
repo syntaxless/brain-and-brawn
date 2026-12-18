@@ -75,8 +75,6 @@ def grayscale(path):
     w.write(path + '.tmp'); os.replace(path + '.tmp', path)
 
 
-# Settings whose footers show "Revised <date>" (their pdf.py reads BNB_REVISED).
-REVISED = {'fantasy'}
 DOCS = {'Rules': ('rules.html', 'cover.html'), 'Players Reference': ('qr.html',), 'Stewards Reference': ('ref.html',)}
 
 
@@ -94,8 +92,7 @@ def revised_dates(setting):
 
 def build(setting):
     name = NAMES[setting]
-    if setting in REVISED:
-        os.environ['BNB_REVISED'] = json.dumps(revised_dates(setting))
+    os.environ['BNB_REVISED'] = json.dumps(revised_dates(setting))   # each pdf.py puts it in the footer
     tmp = tempfile.mkdtemp(prefix='bnb-')
     env = dict(os.environ, BNB_OUT=tmp)
     # pdf.py runs in its own process: a sitecustomize shim installs the typesetting

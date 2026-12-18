@@ -35,14 +35,16 @@ Fantasy and module images as gray (this replaces the old `shrink.py` step, same 
 
 ## Revised dates
 
-Every PDF shows a date, and the build sets it; nobody types it. `source/revised.py` hashes everything that
-changes a document's pages and compares it with the stamp file next to the source. Different: today's date and the new
-hash. Same: the old date stays, so a rebuild with no changes never moves it. Commit the stamp file with the PDF.
-A document with no stamp yet starts at the date of its last commit (today if uncommitted).
+Covers carry no date. Every PDF shows `Revised <date>` in the footer of every page, next to the copyright line, e.g.
+`Brain & Brawn | Rules | Revised Dec. 18, 2026 ©2026 itschefff.ltd`. The build sets it; nobody types it.
+`source/revised.py` hashes everything that changes a document's pages and compares it with the stamp file next to the
+source. Different: today's date and the new hash. Same: the old date stays, so a rebuild with no changes never moves it.
+Commit the stamp file with the PDF. A document with no stamp yet starts at the date of its last commit (today if uncommitted).
 
-- Modules: `Revised <date>` on the cover; stamp file `<module>/.revised`; inputs are the module `.md` (any old `revised:` line is ignored), its `art/`, `body.css`, `cover.css`, `typeset.py`.
-- Books (Fantasy so far): `Revised <date>` in the footer of every page, between the title and the copyright, e.g. `Brain & Brawn | Rules | Revised Dec. 18, 2026 ©2026 itschefff.ltd`. Stamp file `books/<setting>/.revised`, one entry each for Rules (`rules.html`, `cover.html`), Players Reference (`qr.html`) and Stewards Reference (`ref.html`), plus the art each page uses, `pdf.py` and `typeset.py`. To roll out to another setting, make its `pdf.py` footer read `BNB_REVISED` like Fantasy's and add the setting to `REVISED` in `build_books.py`.
-- Character sheets and the Creator Kit sample are not built from `source/` yet; they get a date when their pipeline moves in.
+- Modules (including the gazetteer and handouts): stamp file `<module>/.revised`; inputs are the module `.md` (any old `revised:` line is ignored), its `art/`, `body.css`, `cover.css`, `typeset.py`.
+- Books, all five settings: stamp file `books/<setting>/.revised`, one entry each for Rules (`rules.html`, `cover.html`), Players Reference (`qr.html`) and Stewards Reference (`ref.html`), plus the art each page uses, `pdf.py` and `typeset.py`. Each setting's `pdf.py` footer reads `BNB_REVISED`.
+- Creator Kit renderer: stamps the build day in the footer (no stamp file; kit users build their own).
+- Not built from `source/` yet, so no date: character sheets and the Creator Kit sample module PDF.
 
 ## Boon Cost
 
