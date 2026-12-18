@@ -1,5 +1,5 @@
 ---
-revised: Dec. 14, 2026
+revised: Dec. 18, 2026
 file: Brain-and-Brawn-Fantasy-Module-4-Flood-Night.pdf
 title: Flood Night
 setting: Fantasy
@@ -107,7 +107,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 ## The Weir: The Gate
 
 :::read
-Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand's width from its sill, and the whole river is trying to pass through the gap. A thin man in a leather apron stands at the winch, wringing his hands.
+Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand's width from its sill, and the whole river is trying to pass through the gap. A crewman in an oilskin cape stands at the winch with the Reeve's crew, shouting for more hands.
 :::
 
 @@two
@@ -170,7 +170,7 @@ The flaw was built in, and Osric's filing made it fail. Nobody wanted the gate t
 
 | Cause | Change |
 | --- | --- |
-| A jam | A drift timber and silt wedge the slot. No flaw. Removing it is Brawn DC 14. |
+| A jam | A drift timber and silt wedge the slot. No flaw. Removing it is Brawn DC 12. |
 | Sabotage | A man Osric owes (60 gold in dice debts) drove an iron wedge in. Two of his friends watch from the dark. |
 @@end
 
@@ -379,7 +379,7 @@ A failed roll costs a turn, not the town.
 
 | Hazard | Range |
 | --- | --- |
-| Swept by the current | 1d6, Brawn DC 14 to catch a hold |
+| Swept by the current | 1d6, Brawn DC 12 to catch a hold |
 | Cold water, a few turns in | 1d4 Brawn or disadvantage |
 | Drift timber | 1d6 to 1d8, Brawn DC 12 to dodge |
 @@|

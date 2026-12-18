@@ -1,5 +1,5 @@
 ---
-revised: Dec. 14, 2026
+revised: Dec. 18, 2026
 file: Brain-and-Brawn-Fantasy-Module-1-The-Sunken-Sanctum.pdf
 title: The Sunken Sanctum
 setting: Fantasy
@@ -62,7 +62,7 @@ Tollbrook sits where the road gives out into reeds: a dozen crooked roofs, a fer
 
 - **Default: wary but fair.** Strangers are watched, not mistreated. People will sell, trade, and talk, but they will not share secrets with someone they do not know.
 - **Warmer when:** the party pays in bell-silver, helps with the bell, shows respect to the Sexton or the ferry, or brings news from the road.
-- **Colder when:** the party picks fights, asks too many questions about the chapel in public, or flashes plain coin and ignores the old silver.
+- **Colder when:** the party picks fights, asks too many questions about the chapel in public, or flashes gold and ignores the old silver.
 - **A shift in tone.** Once the bell rings again, the town turns inward and suspicious. People close doors. Use that to show the story moving.
 @@end
 
@@ -79,7 +79,7 @@ Tollbrook sits where the road gives out into reeds: a dozen crooked roofs, a fer
 | --- | --- | --- |
 | The Drowned Lantern (inn) | Pip Tallow | Beds, meals, rumors, a safe place to Camp or pay rehab |
 | Mother Hale's Stillroom | Mother Hale, with Dara Quill | Healing supplies, poultices, antivenom, rehab for lost fingers and bad breaks |
-| The Cot House | Sister Wren Aldous | Free care for the dying (but not the greedy) |
+| The Cot House | Sister Wren Aldous | Healing for a small fee; free care for the dying (but not the greedy) |
 | Brannock's General | Brannock Tuck | Rope, torches, lanterns, rations, waterskins, backpacks, chalk, a ten-foot pole |
 | The Forge | Hild Ironhand | Daggers, short swords, crossbows, bolts, arrowheads, repairs |
 | The Hill Chapel | Father Aurel Penn | Blessings, a quiet word, a place to rest |
@@ -91,11 +91,11 @@ Prices are the Steward's call: cheap for friends, fair for strangers, steep for 
 
 ## Tollbrook: The People
 
-Each person has a **Knack**, a rumor that is **true**, one that is **false**, and a secret they will share only if **asked well**. Asked well means a good reason, a kind word, a favor, or a hero's Brain roll (DC 10 to 14).
+Each person has a **Knack**, a rumor that is **true**, one that is **false**, and a secret they will share only if **asked well**. Asked well means a good reason, a kind word, a favor, or a hero's Brain roll (DC 12 to 16).
 
 
 :::npc
-**Reeve Maren Ashby.** Fifties, weathered, ink-stained hands and a ring of keys. She runs the town and pays hired hands 50 in plain coin.
+**Reeve Maren Ashby.** Fifties, weathered, ink-stained hands and a ring of keys. She runs the town and pays hired hands 50 gold.
 
 - Knack: *Everyone owes me a favor.*
 - True: the chapel's offering plate was never recovered.
@@ -176,7 +176,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 :::
 
 :::npc
-**Sister Wren Aldous, the Chapel Nurse.** Fifties, kind, runs the free cot house by the chapel gate.
+**Sister Wren Aldous, the Chapel Nurse.** Fifties, kind, runs the cot house by the chapel gate: healing for a small fee, and free care for the dying.
 
 - Knack: *Calm in a crisis.*
 - True: she sat with Brother Cassian when he last spoke of the third bell.
@@ -287,7 +287,7 @@ The water is waist-deep and bitterly cold. Pillars rise out of it, and a rotted 
 | Eel bite | 1d6 to 1d8 | the hero is in the water and surprised |
 | Eel toughness | about 8 to 12 Brawn | the hero is alone and unprepared |
 | Leap for the bridge | DC 12 to 16 | the hero has no run-up or is hurt |
-| Climb the rope back up | DC 8 to 10 | frost, or both hands full |
+| Climb the rope back up | DC 8 to 12 | frost, or both hands full |
 
 **Ways through.**
 
@@ -364,7 +364,7 @@ A ruined chapel, stone pews and broken beams, gray dark showing through the hole
 | Each of his people | about 6 to 10 Brawn, Defense 10 to 12 | they are alert and armed |
 | Attack bonus | +1 to +3 | the hero is lit and exposed |
 | Weapons | crossbow 1d8, sword 1d6 | the hero is cornered |
-| Their loot | 10 to 60 in plain coin, 1 to 3 stamped silver each | the leader carries the most |
+| Their loot | 10 to 60 gold, 1 to 3 stamped silver each | the leader carries the most |
 
 **Ways through.**
 
@@ -455,21 +455,21 @@ The note in the camp says *one bell owed*. This module leaves it open on purpose
 | want a short ending | in the cell under the shrine pedestal (this module's default) | a climb down that closes the loop |
 | want a mystery | missing altogether, with the collector holding a forgery | a hunt for who made the set |
 
-**Bell boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one. Pick, roll a d6, or invent your own: a Steward's Boon always beats this list.
+**Bell boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one. Use it like any boon (see the Rules): roll 1d20 + Brain against DC 12, and pay the Cost from Brain whether or not it works. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
 
-| d6 | Boon |
-| --- | --- |
-| 1 | **Quiet step.** Once per milestone, pass unheard and unseen for a scene |
-| 2 | **Deep breath.** Hold your breath for minutes and shrug off cold water |
-| 3 | **Ringing ear.** Advantage on a roll to notice danger or an ambush |
-| 4 | **Bell-ward.** Once per milestone, turn aside one hit as a reaction |
-| 5 | **Marsh sense.** Never lost in a marsh; you feel the safe ground |
-| 6 | **Toll paid.** Once per milestone, reroll one failed roll |
+| d6 | Boon | Cost | Effect |
+| --- | --- | --- | --- |
+| 1 | **Quiet step** | 2 | Pass unheard and unseen for a scene |
+| 2 | **Deep breath** | 1 | Hold your breath for minutes and shrug off cold water for a scene |
+| 3 | **Ringing ear** | 1 | Advantage on one roll to notice danger or an ambush |
+| 4 | **Bell-ward** | 2 | Turn aside one hit as a reaction |
+| 5 | **Marsh sense** | 1 | Never lost in a marsh for a day; you feel the safe ground |
+| 6 | **Toll paid** | 3 | Reroll one failed roll |
 
 :::steward The Collector's Offer
 The module ends when the heroes meet the collector, at the camp, in Tollbrook, or wherever the seal leads. He is polite, patient, and plainly powerful, and he pushes one idea: *sell me the bells*. He is not a man to cross.
 
-- **The trade.** He buys the bells with loot: coin (50 to 100), a favor, or a keepsake. Haggling is a Brain roll, DC 12, and a good bargain adds a little more.
+- **The trade.** He buys the bells with loot: gold (50 to 100), a favor, or a keepsake. Haggling is a Brain roll, DC 12, and a good bargain adds a little more.
 - **More work.** Heroes who deal with him are offered further jobs, which is where the next adventure starts.
 - **Walking away.** They may refuse and keep the bells. He lets them go smiling, but they must watch their backs from then on.
 - **The three together.** He will not explain what they do. Heroes who studied the keepsakes already know.
@@ -488,7 +488,7 @@ Every number here is a range. Pick what fits the party, then say it in words at 
 | --- | --- | --- | --- |
 | Giant lamprey-eel | 8 to 12 | 1d6 to 1d8 | Water only; flees fire and noise |
 | The chained figure | 12 to 16 | 1d6 to 1d8 | Never leaves the water; stops when the bell is held |
-| Collector's agent | 6 to 10 | 1d6 (sword), 1d8 (crossbow) | Wary if the signal fails. Name two Sallis and Wick to carry on |
+| Collector's agent | 6 to 10 | 1d6 to 1d8 | Lesser than the Rules' Soldier. Wary if the signal fails. Name two Sallis and Wick to carry on |
 | The drowned (each) | 5 to 8 | 1d4 to 1d6 | Peaceful until provoked or cheated |
 @@|
 **Hazards, in case the players ask.**
@@ -507,12 +507,12 @@ These are the Steward's to bend. The core rules stay silent on falls on purpose.
 **Treasure.**
 
 - **Bell-stamped silver.** Each stamped coin is a toll and also a clue. The module needs about 28 (10 chained figure, 9 line, 9 hollows). There are 30 at the rim, plus a few on each agent and in the camp.
-- **Plain coin and gear.** 10 to 60 coins on each agent. Two healing supplies, rations, flint and steel, a rope, a crossbow and bolts, a dark lantern, a backpack (+6 slots).
-- **The leader's pack.** 80 to 120 coins, the brass seal, a signet ring (a keepsake worth 20), and a sealed note that only hints at the collector (a title, a Tollbrook street, a signature with the name torn off). It points toward him without naming him.
-- **Hob's dice.** Proof for Tamsin Roe, who pays 20 and answers one question about the collector.
+- **Plain coin and gear.** 10 to 60 gold on each agent. Two healing supplies, rations, flint and steel, a rope, a crossbow and bolts, a dark lantern, a backpack (+6 slots).
+- **The leader's pack.** 80 to 120 gold, the brass seal, a signet ring (a keepsake worth 20 gold), and a sealed note that only hints at the collector (a title, a Tollbrook street, a signature with the name torn off). It points toward him without naming him.
+- **Hob's dice.** Proof for Tamsin Roe, who pays 20 gold and answers one question about the collector.
 - **Boons.** A hero carrying any two bells together gains a small Boon (see Bell boons). Freeing the chained figure or settling the drowned line peacefully earns another.
 @@|
-**Rewards.** Each bell recovered is a milestone, which also resets Catch Your Breath. Give XP in whatever form your table uses. This module pays for cleverness: paying the tolls, reading the signs, finding the side door, and getting both bells out alive.
+**Rewards.** Each bell recovered is a milestone, which also resets Catch Your Breath. Treasure carried home pays for growth at base. This module pays for cleverness: paying the tolls, reading the signs, finding the side door, and getting both bells out alive.
 
 **Consequences that stick.** A hero dragged out at 0 Brawn can wake missing something small (two fingers, a sense of balance) with a rehab cost to be paid somewhere safe. It should hurt but not end the story.
 
@@ -548,7 +548,7 @@ The module is a map, not a track. If a player has an idea that is fun and plausi
 :::steward Loose Ends
 Before the table breaks, check where each thread landed.
 
-- **Hob Roe.** Found at the end of the drowned line. His dice go to Tamsin for 20 coins and one answer.
+- **Hob Roe.** Found at the end of the drowned line. His dice go to Tamsin for 20 gold and one answer.
 - **The chained figure and the drowned.** Freed or settled, and the Boon is earned or not.
 - **The chalk ring.** Decide who drew it as bait, and say so when a hero asks.
 - **The seal and the agents.** The leader's note points at the collector, and the seal names his people.

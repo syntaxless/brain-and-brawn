@@ -1,5 +1,5 @@
 ---
-revised: Dec. 13, 2026
+revised: Dec. 18, 2026
 file: Brain-and-Brawn-Fantasy-Module-3-By-Lamp-Light.pdf
 title: By Lamp Light
 setting: Fantasy
@@ -63,10 +63,10 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 
 | Thing | Range |
 | --- | --- |
-| Change "unopened" | DC 14 to 16 |
+| Change "unopened" | DC 12 to 16 |
 | Raise the advance | to 40 |
-| Cover a slip about Cassian | DC 14 |
-| Hold him to the wording later | Brain DC 14, or 16 against a clever trick; a failure binds that hero to one of his papers (one small job owed before the next milestone) |
+| Cover a slip about Cassian | DC 12 |
+| Hold him to the wording later | Brain DC 12, or 16 against a clever trick; a failure binds that hero to one of his papers (one small job owed before the next milestone) |
 @@end
 
 **Between places.** The Reeve, Maren Ashby, warns them to mind the letter of any deal, and she means it.
@@ -95,7 +95,7 @@ Sallis walks a pace behind and says little until the second mile.
 
 | Thing | Range |
 | --- | --- |
-| Win him over | DC 14, advantage for real help or honesty |
+| Win him over | DC 12, advantage for real help or honesty |
 
 **Ways through.**
 
@@ -137,7 +137,7 @@ A gray-hide book lies on the table. The stove door beside it stands open.
 
 | Thing | Range |
 | --- | --- |
-| Convince him | DC 12 to 14 |
+| Convince him | DC 12 |
 
 **Ways through.**
 
@@ -169,7 +169,7 @@ A woman washes cloth on the far bank. The cloth never gets clean, and she never 
 
 | Thing | Range |
 | --- | --- |
-| Work the sluice or brake | DC 12 to 14 |
+| Work the sluice or brake | DC 12 to 16 |
 | The wheel turns | 1d4 to 1d6 |
 @@end
 
@@ -194,7 +194,7 @@ The wheel is green and enormous. Under it, below the paddles, something small an
 
 | Thing | Range |
 | --- | --- |
-| Dive past the paddles | Brawn DC 14 |
+| Dive past the paddles | Brawn DC 16 |
 | Free yourself when caught | Brawn DC 16; 1d6 each turn until free |
 
 **Ways through.**
@@ -228,7 +228,7 @@ The blue door is barred. Somewhere upstairs, a young man is shouting.
 | Thing | Range |
 | --- | --- |
 | Force the barred door | Brawn DC 16 |
-| Climb to the river window, quietly | Brawn DC 14 |
+| Climb to the river window, quietly | Brawn DC 16 |
 | Each crossbowman | 6 to 10 Brawn, 1d8 |
 
 **Ways through.**
