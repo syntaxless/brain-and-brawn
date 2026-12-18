@@ -1020,3 +1020,13 @@ A great bronze gate sliding down between stone piers in gray dawn light, a long 
 ```
 A low river town at sunrise, wet roofs and muddy streets, a stone weir with a closed gate in the background, townsfolk wading out to look. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 47:20 --v 9 --no color, gray wash, text, border, frame
 ```
+
+## The Gullet (Dec 18, 2026)
+One-page dungeon, unlisted. Generated Dec 18, 2026. Add `--sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png` to the prompt. Processed file lives at `source/modules/fantasy-the-gullet/art/the-gullet.png`.
+
+### the-gullet.png | The Gullet (banner, 4:1)
+**Status:** Final: job `833c6f4e-2c89-446b-8be7-144200a95852` image 1 (top-left), 2250 wide, unsharp + 8 gray levels.
+
+```
+A huge dome of wet earth heaved up out of a marsh field at dusk, a ragged mouth in its side dripping thick slime, glistening ropes of goo hanging from the lip, a few tiny villagers with lanterns standing in the reeds. Wide establishing shot. Style: black and white pen-and-ink woodcut engraving, heavy crosshatching and stipple, pure black and white, high contrast, monochrome, wet marsh mood, no text, no lettering, no border. --ar 4:1 --v 9 --no color, gray wash, text, border, frame
+```
