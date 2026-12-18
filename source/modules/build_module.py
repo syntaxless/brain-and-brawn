@@ -5,7 +5,7 @@ Usage:  python3 build_module.py my-module.md
 Needs:  pip install markdown pypdf playwright && playwright install chromium
 Reads the front matter and body from your .md file, and looks for art in ./art/
 Writes: <Setting>-Module-<N>-<Title>.pdf next to your .md file.
-        Optional front matter: revised: (date shown on the cover, defaults to today)
+        The footer date ("Revised ...") is stamped automatically (see _revised, file .revised)
         and file: (output file name); label: (footer text instead of "Module N: Title")
         and nocover: true (a short handout with no cover page).
         Flowing two-column text goes between @@cols and @@endcols.
@@ -115,8 +115,17 @@ def withcols(src):
 body = _dg(withcols(body_md))
 open(os.path.join(WORK, '_body.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{BODY_CSS}</style>{body}')
 
-d = datetime.date.today(); mon = d.strftime('%B')
-UPD = T('revised') or ((mon if len(mon) <= 4 else d.strftime('%b') + '.') + f' {d.day}, {d.year}')
+def _revised():
+    """Footer date, stamped automatically by source/revised.py (stamp file: <module>/.revised)."""
+    import revised
+    files = [SRC] + [os.path.join(HERE, n) for n in ('body.css', 'cover.css', os.path.join('..', 'typeset.py'))]
+    for dp, _, fns in os.walk(os.path.join(WORK, 'art')):
+        files += [os.path.join(dp, f) for f in fns]
+    return revised.stamp(os.path.join(WORK, '.revised'), 'module', files, strip=r'^revised:.*\n')
+
+if T('revised'):
+    print('note: front-matter "revised:" is ignored now; the date is stamped automatically (.revised)')
+UPD = _revised()
 title = T('title', 'Untitled Module'); setting = T('setting', 'Fantasy'); num = T('module', '1')
 cover_art = T('cover', 'art/cover.png')
 cover_art_abs = os.path.join(WORK, cover_art)
@@ -129,7 +138,6 @@ cover = (f'<div class="cv"><div style="display:flex;justify-content:space-betwee
          f'<span style="flex:1;text-align:right">{T("tier", "New Players")}</span></div>'
          f'<div class="cvt"><span>{title.lower()}</span></div>{art_html}'
          f'<div class="cvu" style="margin:0;color:#fff;font-size:14pt;letter-spacing:.02em;white-space:nowrap">{T("tagline")}</div>'
-         f'<div class="cvu" style="margin-top:26pt;font-size:11.5pt;color:#ccc">Revised {UPD}</div>'
          f'<div class="cvf dg" style="margin-top:34pt">{T("credit")}</div></div>')
 FITJS = "<script>document.fonts.ready.then(function(){var t=document.querySelector('.cvt'),s=t.querySelector('span'),f=56,max=t.clientWidth-2*54*1.3333;while(s.getBoundingClientRect().width>max&&f>24){f-=1;t.style.fontSize=f+'pt'}})</script>"
 open(os.path.join(WORK, '_cover.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{COVER_CSS}.cvt{{padding-left:54pt!important;padding-right:54pt!important}}</style>{cover}' + FITJS)
@@ -137,7 +145,7 @@ open(os.path.join(WORK, '_cover.html'), 'w').write(f'<!doctype html><meta charse
 fell = re.search(r"@font-face\{[^}]*IM Fell English SC[^}]*\}", BODY_CSS).group(0)
 foot = (f'<style>{fell}</style><div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px \'IM Fell English SC\';'
         f'letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span>'
-        f'<span>Brain &amp; Brawn &nbsp;|&nbsp; {T("label") or f"Module {num}: {title}"} &nbsp; {T("credit")}</span></div>')
+        f'<span>Brain &amp; Brawn &nbsp;|&nbsp; {T("label") or f"Module {num}: {title}"} &nbsp;|&nbsp; Revised {UPD} &nbsp; {T("credit")}</span></div>')
 out_name = T('file') or f'Brain-and-Brawn-{setting}-Module-{num}-{slug(title).title().replace(" ", "")}.pdf'.replace('--', '-')
 out_path = os.path.join(WORK, out_name)
 with sync_playwright() as p:
