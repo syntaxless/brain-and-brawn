@@ -5,7 +5,7 @@ Usage:  python3 build_module.py my-module.md
 Needs:  pip install markdown pypdf playwright && playwright install chromium
 Reads the front matter and body from your .md file, and looks for art in ./art/
 Writes: <Setting>-Module-<N>-<Title>.pdf next to your .md file.
-        Optional front matter: revised: (date shown on the cover, defaults to today)
+        The cover date is stamped automatically (see _revised, file .revised)
         and file: (output file name); label: (footer text instead of "Module N: Title")
         and nocover: true (a short handout with no cover page).
         Flowing two-column text goes between @@cols and @@endcols.
@@ -115,8 +115,49 @@ def withcols(src):
 body = _dg(withcols(body_md))
 open(os.path.join(WORK, '_body.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{BODY_CSS}</style>{body}')
 
-d = datetime.date.today(); mon = d.strftime('%B')
-UPD = T('revised') or ((mon if len(mon) <= 4 else d.strftime('%b') + '.') + f' {d.day}, {d.year}')
+def _fmt(d):
+    mon = d.strftime('%B')
+    return (mon if len(mon) <= 4 else d.strftime('%b') + '.') + f' {d.day}, {d.year}'
+
+def _revised():
+    """Cover date, stamped automatically. A hash of everything that changes the PDF (this module's
+    text with the old `revised:` line removed, its art, the shared CSS and typeset.py) is kept in
+    <module>/.revised. Same hash: keep the stored date. Different hash: today. No stamp yet:
+    the date of the last commit that touched the module (today if it has uncommitted changes)."""
+    import hashlib, json, subprocess
+    h = hashlib.sha256()
+    h.update(re.sub(r'^revised:.*\n', '', raw, flags=re.M).encode())
+    files = [os.path.join(HERE, n) for n in ('body.css', 'cover.css', os.path.join('..', 'typeset.py'))]
+    for dp, _, fns in os.walk(os.path.join(WORK, 'art')):
+        files += [os.path.join(dp, f) for f in fns]
+    for f in sorted(files):
+        if os.path.exists(f):
+            h.update(os.path.relpath(f, HERE).encode()); h.update(open(f, 'rb').read())
+    digest = h.hexdigest()[:16]
+    stamp = os.path.join(WORK, '.revised')
+    try:
+        st = json.load(open(stamp))
+    except (OSError, ValueError):
+        st = {}
+    if st.get('hash') == digest and st.get('date'):
+        return st['date']
+    today = datetime.date.today()
+    date = today
+    if not st:
+        try:
+            dirty = subprocess.run(['git', 'status', '--porcelain', '-uno', '--', WORK], capture_output=True, text=True, cwd=WORK).stdout.strip()
+            out = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', WORK, ':(exclude)*.pdf'], capture_output=True, text=True, cwd=WORK).stdout.strip()
+            if out and not dirty:
+                date = datetime.date.fromisoformat(out)
+        except (OSError, ValueError):
+            pass
+    json.dump({'hash': digest, 'date': _fmt(date)}, open(stamp, 'w')); open(stamp, 'a').write('\n')
+    print(f'revised date: {_fmt(date)} (content changed)' if st else f'revised date: {_fmt(date)} (new stamp)')
+    return _fmt(date)
+
+if T('revised'):
+    print('note: front-matter "revised:" is ignored now; the date is stamped automatically (.revised)')
+UPD = _revised()
 title = T('title', 'Untitled Module'); setting = T('setting', 'Fantasy'); num = T('module', '1')
 cover_art = T('cover', 'art/cover.png')
 cover_art_abs = os.path.join(WORK, cover_art)

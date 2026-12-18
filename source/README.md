@@ -33,6 +33,14 @@ Each setting's `pdf.py` holds its footer and page-fitting; `build_books.py` runs
 renders the one-page Stewards Reference (shrinking zoom until it fits on one page), and re-encodes
 Fantasy and module images as gray (this replaces the old `shrink.py` step, same file sizes).
 
+## Revised dates
+
+A module's cover says `Revised <date>`. The build sets it, nobody types it. `build_module.py` hashes the module's `.md`
+(minus any old `revised:` line), everything in its `art/`, `body.css`, `cover.css` and `typeset.py`, and compares it with
+`<module>/.revised`. Different: it writes today's date and the new hash. Same: the old date stays, so a rebuild with
+no changes never moves it. Commit `.revised` with the PDF. A module with no `.revised` yet starts at the date of its last
+commit (today if it has uncommitted changes). Rules, Players Reference, Stewards Reference and character sheets carry no date.
+
 ## Boon Cost
 
 Each boon has a Cost of 1-3, written into the boons tables of every book.
