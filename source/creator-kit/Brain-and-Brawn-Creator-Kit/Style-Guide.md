@@ -8,7 +8,7 @@ The short version: be brief, give ranges, give choices, leave room to breathe.
 - **Describe, then let the Steward decide.** The module is a framework. The Steward has the final say and leans toward the players when something is unclear.
 - **Read-aloud text is for the players.** Present tense, sensory, three sentences or fewer, no spoilers, no numbers.
 - **Everything else is for the Steward.** Put secrets and rules in Steward boxes, never in read-aloud text.
-- **Always say Steward**, not GM or DM, and say Boons (called powers outside the Fantasy setting).
+- **Always say Steward**, not GM or DM, and say Boons in every setting.
 
 ## Numbers
 
