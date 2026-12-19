@@ -50,11 +50,13 @@ Commit the stamp file with the PDF. A document with no stamp yet starts at the d
 
 ## Boon Cost
 
-Each boon has a Cost of 1-3, written into the boons tables of every book.
+Each boon has a Cost, written into the boons tables of every book. Fantasy uses 1-5 (4-5 are Greater boons, placed by the Steward, not rolled); the other settings still use 1-3.
 The yardstick is one standard die (1d6 to one target for one turn):
 1 = one die or less, or a small utility; 2 = takes a foe out with a save, lasts an hour,
-or blunts a whole turn; 3 = ends the fight for a foe with no roll.
-A one-shot or source book takes the Cost from the stat, win or lose; a charged device spends one charge.
+or blunts a whole turn; 3 = ends the fight for a foe with no roll;
+4 = hits every foe in sight or lasts a scene; 5 = bends the story (raises the dead).
+A one-shot or source book takes the Cost from the stat, win or lose, and a failed boon costs nothing more (no backfire loss); a charged device spends one charge.
+Final act (Fantasy): if the Cost is more than the stat, you may use the boon anyway, automatically and at its best; that stat drops to 0 and you die (the Steward can overrule).
 Prices: one-shot 50 x Cost, charged device 200 x Cost, book 100 x total Cost, cursed relic 250 x Cost.
 When adding a boon or a setting, give it a Cost column entry the same way.
 
