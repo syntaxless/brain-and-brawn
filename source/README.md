@@ -55,9 +55,9 @@ The yardstick is one standard die (1d6 to one target for one turn):
 1 = one die or less, or a small utility; 2 = takes a foe out with a save, lasts an hour,
 or blunts a whole turn; 3 = ends the fight for a foe with no roll;
 4 = hits every foe in sight or lasts a scene; 5 = bends the story (raises the dead).
-A one-shot or source book takes the Cost from the stat, win or lose, and a failed boon costs nothing more (no backfire loss); a charged device spends one charge.
+Fantasy boon rule: pay the Cost in Brain points (*) or Brawn points (†) and the boon works (no attack roll, no DC); then roll 1d20 for the twist: a 1 fizzles (Cost spent), 2-18 works, 19-20 works at its best and refunds the Cost. A boon may list steps, and you choose how much to spend. Items: single-use (scroll, wand; a set number of charges, Steward's choice or 1d6, that never return) and reusable (book, bow, ring; up to three boons, charges that all return each milestone). You always pay the Cost, and an item boon also spends a charge.
 Final act (Fantasy): if the Cost is more than the stat, you may use the boon anyway, automatically and at its best; that stat drops to 0 and you die (the Steward can overrule).
-Prices: one-shot 50 x Cost, charged device 200 x Cost, book 100 x total Cost, cursed relic 250 x Cost.
+Prices: scroll or charm 50 x Cost, wand or rod 200 x Cost, book 100 x total Cost, cursed relic 250 x Cost.
 When adding a boon or a setting, give it a Cost column entry the same way.
 
 ## Verified
