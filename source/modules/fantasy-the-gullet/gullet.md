@@ -41,7 +41,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 
 **The Reeve under pressure.** Maren Ashby needs 100 gold a month to hold the town. Each month set a DC 16 choice (spend, borrow, side with a faction). Three bad turns and she loses the office. A DC 12 favor keeps her in it.
 
-**Factions.** The Watch (Maren): order and a tax on every haul. The Lantern Guild (Lucan Harrow): a cut and every delver's debts. Hill Chapel (Father Aurel Penn): seal it, rest the dead. Saltreach buyers (Mistress Teague): the Heart-stone, bells, lamps.
+**Factions.** The Watch (Maren): order and a tax on every haul. The Lantern Guild (Lucan Harrow): a cut and every delver's debts. If Harrow is dead, Teague's fur-collared man holds the Guild for her. Hill Chapel (Father Aurel Penn): seal it, rest the dead. Saltreach buyers (Mistress Teague): the Heart-stone, bells, lamps.
 
 **Ending.** Break the Heart-stone (Brawn DC 20) and the Gullet dries to clay, the rush ends, and the town keeps its debts. Leave it, and a second mouth opens in the next field.
 @@endcols
