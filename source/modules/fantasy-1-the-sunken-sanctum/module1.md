@@ -436,8 +436,8 @@ A squat windowless shrine stands on the island at the end of the causeway, besid
 :::steward The Cell Below
 Once the channel drains, an iron ladder under the pedestal drops to a dry round cell with a low stone shelf. The **third bell** sits there among a drowned priest's offerings. Lifting it rings all three together and sinks the shelf, opening a **drain** to the marsh bank.
 
-- **Keepsakes.** Prayer beads, a bog-oak saint, a censer, vestments, candles. Little worth, but an hour spent poring over them (Brain, DC 12) reveals what the bells do. They may open a door in Tollbrook.
-- **Better than average.** *The sexton's bell-charm*, a silver bell on a cord (a +1/0 charm). *A bell-lantern* that never gutters, even wet; the drowned will not cross its glow.
+- **Keepsakes.** Prayer beads, a bog-oak saint, a censer, vestments, candles. Little worth, but an hour poring over them (Brain, DC 12) reveals what the bells do and may open a door in Tollbrook.
+- **Better than average.** *The sexton's bell-charm*, a silver bell on a cord (a +1/0 charm). *A bell-lantern* that never gutters, even wet; the drowned will not cross its glow. *Hunter's Luck†*, a reusable bog-oak bow (500 gold, 3 charges): Cost 1 hits a named spot, 3 also doubles damage, 5 drops a foe to 0 Brawn.
 - **Silver bells.** About forty tiny silver bells, Tollbrook's old currency, taken at face value in town.
 - **The three bells.** Rung together they do something unseen: the water ring shivers, a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
 :::
@@ -455,7 +455,7 @@ The note in the camp says *one bell owed*. This module leaves it open on purpose
 | want a short ending | in the cell under the shrine pedestal (this module's default) | a climb down that closes the loop |
 | want a mystery | missing altogether, with the collector holding a forgery | a hunt for who made the set |
 
-**Bell boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one. Use it like any boon (see the Rules): roll 1d20 + Brain against DC 12, and pay the Cost from Brain whether or not it works. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
+**Bell boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one, unless the hero carries all three: then it adds *Safe crossing* (Cost 4, a Greater boon): ring them, and for one scene the drowned and the water let the party pass unharmed. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). The hero has it only while carrying those two bells. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
 
 | d6 | Boon | Cost | Effect |
 | --- | --- | --- | --- |
@@ -469,7 +469,7 @@ The note in the camp says *one bell owed*. This module leaves it open on purpose
 :::steward The Collector's Offer
 The module ends when the heroes meet the collector, at the camp, in Tollbrook, or wherever the seal leads. He is polite, patient, and plainly powerful, and he pushes one idea: *sell me the bells*. He is not a man to cross.
 
-- **The trade.** He buys the bells with loot: gold (50 to 100), a favor, or a keepsake. Haggling is a Brain roll, DC 12, and a good bargain adds a little more.
+- **The trade.** He buys the bells with loot: gold (50 to 100), a favor, a keepsake, or a lesson (he teaches one hero a Knack of your choosing). Haggling is a Brain roll, DC 12, and a good bargain adds a little more.
 - **More work.** Heroes who deal with him are offered further jobs, which is where the next adventure starts.
 - **Walking away.** They may refuse and keep the bells. He lets them go smiling, but they must watch their backs from then on.
 - **The three together.** He will not explain what they do. Heroes who studied the keepsakes already know.
