@@ -23,7 +23,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 | 2 | The Tongue | A clay ramp; Brawn DC 16 or slide into room 4 |
 | 3 | Weeping Hall | Drops fall up; Brain DC 12 to see they pull toward the throat |
 | 4 | The Sump | Knee-deep slime, 3 slimes; a swallowed pouch (60 gold) |
-| 5 | Root Gallery | A mud-wight with a purse (90 gold) and a one-shot boon; root-snare (Brawn DC 16 or 1d6) |
+| 5 | Root Gallery | A mud-wight with a purse (90 gold) and a single-use boon; root-snare (Brawn DC 16 or 1d6) |
 | 6 | The Nursery | Jelly sacs, each with a hand inside; Brain DC 16 not to wake them; three gems (100 gold each) |
 | 7 | The Throat | A shaft with a root rope; Brawn DC 12 to climb, DC 16 with loot |
 | 8 | The Heart | **The Mother** and the Heart-stone (250 gold); it shudders when taken |
