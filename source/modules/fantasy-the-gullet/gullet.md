@@ -35,6 +35,8 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 
 **The Rush.** Delvers hear in three days. Week 1: crews camp in the field, Pip Tallow doubles his prices, Edda Wray opens a second room at the Lockhouse. Week 3: Hild Ironhand sells ladders, Mother Hale sells slime-salve (5 gold), Nan Kettle of Cressford sends a cart. Week 6: a charter, streets, a market, a toll on the delve. Tollbrook is a city.
 
+<div style="break-before:column"></div>
+
 **New faces.** Corva Lund, a Saltreach surveyor, and Dunstan Pike, a rope-seller who buys "anything that dripped."
 
 **The Reeve under pressure.** Maren Ashby needs 100 gold a month to hold the town. Each month set a DC 16 choice (spend, borrow, side with a faction). Three bad turns and she loses the office. A DC 12 favor keeps her in it.
