@@ -271,7 +271,7 @@ Flat water, a flat stone, three bells. The reeds go still.
 | Foundry hirelings (two) | 8 to 10 | 1d6 | Paid by the night; they quit when Harrow is shamed or gone |
 | Lucan Harrow | 4 to 6 | 1d4 | Never raises his voice; stays behind his hirelings |
 
-**Ferryman's Due.** The hero who rings the bells gains this boon (Cost 2, used like any boon in the Rules): one Brain roll succeeds without rolling.
+**Ferryman's Due.** The hero who rings the bells gains this Knack: advantage on Brain rolls to bargain with the dead, the river or what is owed.
 
 :::steward Loose Ends
 - **Harrow** believes the bells are melted and expects a visit on Eel Stair next week. This leads into Module 3.

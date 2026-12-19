@@ -328,7 +328,7 @@ The water goes flat. Annet stands in it to the waist, and she does not look at a
 :::steward
 - **He gives the lamp and means it.** The debt ends.
 - **He gives it without meaning it, or flees.** She takes him at midwinter.
-- **He dies** (on the boat, say). The debt still stands. A hero may offer their own life. A strong plea wins a lesser price: that hero hangs the lamp at her old landing and gives up a boon for good.
+- **He dies** (on the boat, say). The debt still stands. A hero may offer their own life. A strong plea wins a lesser price: that hero hangs the lamp at her old landing and gives up a Knack for good.
 :::
 @@|
 **Ranges.**
@@ -336,7 +336,7 @@ The water goes flat. Annet stands in it to the waist, and she does not look at a
 | Thing | Range |
 | --- | --- |
 | Win a lesser price | Brain DC 16 |
-| A heroic offer (a name, the whole truth, said aloud and meant) | Brain DC 20; the debt ends and the hero keeps their boon |
+| A heroic offer (a name, the whole truth, said aloud and meant) | Brain DC 20; the debt ends and the hero keeps their Knack |
 @@end
 
 <div style="break-before:page"></div>

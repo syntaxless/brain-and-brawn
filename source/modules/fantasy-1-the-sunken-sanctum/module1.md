@@ -455,16 +455,16 @@ The note in the camp says *one bell owed*. This module leaves it open on purpose
 | want a short ending | in the cell under the shrine pedestal (this module's default) | a climb down that closes the loop |
 | want a mystery | missing altogether, with the collector holding a forgery | a hunt for who made the set |
 
-**Bell boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
+**Bell Knacks.** One bell alone grants nothing. A hero who carries any two bells together gains one small Knack (advantage on rolls it fits), and the third bell adds no second one. The hero has it only while carrying those two bells, and it counts toward the three-Knack limit. Pick, roll a d6, or invent your own: a Steward's Knack always beats this list.
 
-| d6 | Boon | Cost | Effect |
-| --- | --- | --- | --- |
-| 1 | **Quiet step** | 2 | Pass unheard and unseen for a scene |
-| 2 | **Deep breath** | 1 | Hold your breath for minutes and shrug off cold water for a scene |
-| 3 | **Ringing ear** | 1 | Advantage on one roll to notice danger or an ambush |
-| 4 | **Bell-ward** | 2 | Turn aside one hit as a reaction |
-| 5 | **Marsh sense** | 1 | Never lost in a marsh for a day; you feel the safe ground |
-| 6 | **Toll paid** | 3 | Reroll one failed roll |
+| d6 | Knack | Advantage on |
+| --- | --- | --- |
+| 1 | **Quiet step** | Sneaking and hiding |
+| 2 | **Deep breath** | Holding your breath and shrugging off cold water |
+| 3 | **Ringing ear** | Noticing danger or an ambush |
+| 4 | **Bell-ward** | Your reaction to turn aside a hit |
+| 5 | **Marsh sense** | Finding safe ground and never getting lost in a marsh |
+| 6 | **Toll paid** | Bargaining, pleading and offering a trade |
 
 :::steward The Collector's Offer
 The module ends when the heroes meet the collector, at the camp, in Tollbrook, or wherever the seal leads. He is polite, patient, and plainly powerful, and he pushes one idea: *sell me the bells*. He is not a man to cross.
@@ -510,7 +510,7 @@ These are the Steward's to bend. The core rules stay silent on falls on purpose.
 - **Plain coin and gear.** 10 to 60 gold on each agent. Two healing supplies, rations, flint and steel, a rope, a crossbow and bolts, a dark lantern, a backpack (+6 slots).
 - **The leader's pack.** 80 to 120 gold, the brass seal, a signet ring (a keepsake worth 20 gold), and a sealed note that only hints at the collector (a title, a Tollbrook street, a signature with the name torn off). It points toward him without naming him.
 - **Hob's dice.** Proof for Tamsin Roe, who pays 20 gold and answers one question about the collector.
-- **Boons.** A hero carrying any two bells together gains a small Boon (see Bell boons). Freeing the chained figure or settling the drowned line peacefully earns another.
+- **Knacks.** A hero carrying any two bells together gains a small Knack (see Bell Knacks). Freeing the chained figure or settling the drowned line peacefully earns another.
 @@|
 **Rewards.** Each bell recovered is a milestone, which also resets Catch Your Breath. Treasure carried home pays for growth at base. This module pays for cleverness: paying the tolls, reading the signs, finding the side door, and getting both bells out alive.
 
@@ -549,7 +549,7 @@ The module is a map, not a track. If a player has an idea that is fun and plausi
 Before the table breaks, check where each thread landed.
 
 - **Hob Roe.** Found at the end of the drowned line. His dice go to Tamsin for 20 gold and one answer.
-- **The chained figure and the drowned.** Freed or settled, and the Boon is earned or not.
+- **The chained figure and the drowned.** Freed or settled, and the Knack is earned or not.
 - **The chalk ring.** Decide who drew it as bait, and say so when a hero asks.
 - **The seal and the agents.** The leader's note points at the collector, and the seal names his people.
 - **The three bells.** Sold, kept, or studied. The collector is the last scene.
