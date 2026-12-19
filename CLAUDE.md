@@ -16,11 +16,11 @@ the old archive on the author's drive.
 
 Rules content that must survive every rebuild (it lives in the HTML, not in a post-build step):
 - Boons have a Cost of 1-3 (see "Boon Cost" in `source/README.md`). A new boon needs a Cost.
-- Fantasy boons can use Brawn (marked *). The other four settings don't have that yet.
+- Boons use Brain (*) or Brawn (†) in all five settings (rolled out Dec 19, 2026). Pay the Cost and the boon works; the 1d20 is only for the twist.
 
 ## Decisions (from the author)
 
-- **Fantasy only for now.** Polish changes in Fantasy. Don't touch Western, Sci-Fi, Modern or Victorian until the author asks for a roll-out.
+- **Fantasy leads.** Polish changes in Fantasy first. The author rolled the Dec 19, 2026 rules rewrite out to Western, Sci-Fi, Modern and Victorian (Rules, Players Reference, Stewards Reference). Their character sheets still aren't in `source/`, so they lag behind. Roll out further changes only when the author asks.
 - **Difficulty:** DC 12 is fair, 16 is hard or dangerous, 20 is heroic.
 - **Revision dates:** covers carry no date. Every PDF shows `Revised <date>` in the footer of every page, next to the copyright line (author's decision, Dec 18, 2026), and the build sets it. `source/revised.py` hashes what changes a document's pages; if the hash differs from the stamp file (`<module>/.revised`, `books/<setting>/.revised`) it stamps today's date, otherwise it keeps the old one. Commit the stamp file with the PDF. Never type a date or a `revised:` line (ignored). Character sheets and the Creator Kit sample module aren't built from `source/` yet; they need the same footer date when they move in.
 - **Art:** Midjourney, one engraved style. Add `--sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png` to every prompt (default model V9, `--v 7` when using `--oref`). Process art before it goes in `art/` (grayscale, sharpen, resize to the slot, cut to 8 gray levels); the exact recipe, slot sizes and every prompt are in `source/art-briefs/midjourney-prompts.md`. Generate banners at 4:1 (see `source/art-briefs/Art-Ratios.md`). The page shows them cropped in a 5:1 slot (combat) or 5.5:1 slot (ruins), because full 4:1 pushed the Rules to 10 pages and the Players Reference to 5.
