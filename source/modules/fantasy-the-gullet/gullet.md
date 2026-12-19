@@ -31,7 +31,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 @@cols
 **Foes.** Slime: 4 to 6 Brawn, hits for 1d4, splits when cut. Mud-wight (a dead delver): 6 to 8 Brawn, 1d6. Root-snare: 8 Brawn, 1d6, Brawn DC 16 to tear free. The Mother: 14 to 18 Brawn, 1d8, pulls heroes down.
 
-**Boons.** *Ooze Step\** (Cost 1): slide 30 ft over wet floor. *Mud Grip\** (Cost 2): hold a foe, Brawn DC 12 to break free. *Slimeskin\** (Cost 2): halve one hit. *Spit* (Cost 1): 1d6 and sticky. *Mother's Hush* (Cost 3): a foe with 8 Brawn or less stops for an hour.
+**Boons.** *Ooze Step†* (Cost 1): slide 30 ft over wet floor. *Mud Grip\** (Cost 2): hold a foe, Brawn DC 12 to break free. *Slimeskin†* (Cost 2): halve one hit. *Spit\** (Cost 1): 1d6 and sticky. *Mother's Hush\** (Cost 3): a foe with 8 Brawn or less stops for an hour.
 
 **The Rush.** Delvers hear in three days. Week 1: crews camp in the field, Pip Tallow doubles his prices, Edda Wray opens a second room at the Lockhouse. Week 3: Hild Ironhand sells ladders, Mother Hale sells slime-salve (5 gold), Nan Kettle of Cressford sends a cart. Week 6: a charter, streets, a market, a toll on the delve. Tollbrook is a city.
 
