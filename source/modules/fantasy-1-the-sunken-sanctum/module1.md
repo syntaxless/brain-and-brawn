@@ -436,8 +436,8 @@ A squat windowless shrine stands on the island at the end of the causeway, besid
 :::steward The Cell Below
 Once the channel drains, an iron ladder under the pedestal drops to a dry round cell with a low stone shelf. The **third bell** sits there among a drowned priest's offerings. Lifting it rings all three together and sinks the shelf, opening a **drain** to the marsh bank.
 
-- **Keepsakes.** Prayer beads, a bog-oak saint, a censer, vestments, candles. Little worth, but an hour spent poring over them (Brain, DC 12) reveals what the bells do. They may open a door in Tollbrook.
-- **Better than average.** *The sexton's bell-charm*, a silver bell on a cord (a +1/0 charm). *A bell-lantern* that never gutters, even wet; the drowned will not cross its glow.
+- **Keepsakes.** Prayer beads, a bog-oak saint, a censer, vestments, candles. Little worth, but an hour poring over them (Brain, DC 12) reveals what the bells do and may open a door in Tollbrook.
+- **Better than average.** *The sexton's bell-charm*, a silver bell on a cord (a +1/0 charm). *A bell-lantern* that never gutters, even wet; the drowned will not cross its glow. *Hunter's Luck*, a bog-oak bow (600 gold) with *Called Shot†* (Cost 1, hit a named spot) and *Fatal Strike†* (Cost 5, drop a foe to 0 Brawn).
 - **Silver bells.** About forty tiny silver bells, Tollbrook's old currency, taken at face value in town.
 - **The three bells.** Rung together they do something unseen: the water ring shivers, a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
 :::
