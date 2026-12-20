@@ -23,7 +23,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 | 2 | The Tongue | A clay ramp, walk on to 3; Brawn DC 16 or skid off into room 4 |
 | 3 | Weeping Hall | Drops fall up; Brain DC 12 to see they pull toward the throat |
 | 4 | The Sump | Knee-deep slime, 3 slimes; a swallowed pouch (60 gold) |
-| 5 | Root Gallery | A mud-wight with a purse (90 gold) and a one-shot boon; root-snare (Brawn DC 16 or 1d6) |
+| 5 | Root Gallery | A mud-wight with a purse (90 gold) and a single-use boon; root-snare (Brawn DC 16 or 1d6) |
 | 6 | The Nursery | Jelly sacs, each with a hand inside; Brain DC 16 not to wake them; three gems (100 gold each) |
 | 7 | The Throat | A shaft with a root rope; Brawn DC 12 to climb, DC 16 with loot |
 | 8 | The Heart | **The Mother** and the Heart-stone (250 gold); it shudders when taken |
@@ -35,7 +35,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 
 **Mother's legendary actions.** After a hero's turn she takes one, up to three a round. *Grasp:* a hero in room 8 rolls Brawn DC 16 or is held (1d6 each turn). *Spit:* a hero takes 1d4 and sticks unless Brain DC 12. *Call the mud:* a new slime (4 Brawn) rises from the floor. They stop when the Heart cracks.
 
-**Boons.** *Ooze Step\** (Cost 1): slide 30 ft over wet floor. *Mud Grip\** (Cost 2): hold a foe, Brawn DC 12 to break free. *Slimeskin\** (Cost 2): halve one hit. *Spit* (Cost 1): 1d6 and sticky. *Mother's Hush* (Cost 3): a foe with 8 Brawn or less stops for an hour.
+**Boons.** *Ooze Step†* (Cost 1): slide 30 ft over wet floor. *Mud Grip\** (Cost 2): hold a foe, Brawn DC 12 to break free. *Slimeskin†* (Cost 2): halve one hit. *Spit\** (Cost 1): 1d6 and sticky. *Mother's Hush\** (Cost 3): a foe with 8 Brawn or less stops for an hour.
 
 **The Rush.** Delvers hear in three days. Week 1: crews camp in the field, Pip Tallow doubles his prices, Edda Wray opens a second room. Week 3: Hild Ironhand sells ladders, Mother Hale slime-salve (5 gold), Nan Kettle a cart from Cressford. Week 6: a charter, a market, a toll on the delve. Tollbrook is a city.
 

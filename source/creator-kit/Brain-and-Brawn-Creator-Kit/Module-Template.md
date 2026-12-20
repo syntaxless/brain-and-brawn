@@ -202,16 +202,16 @@ A short paragraph on how the module ends and who the heroes meet when it does.
 | want a short ending | an option | a climb that closes the loop |
 | want a mystery | an option | a hunt for who made the set |
 
-**Reward boons.** If your module grants small boons, give a short table of six and remind the Steward they can always invent their own.
+**Reward boons.** A boon always lives in an item: the hero pays its Cost in Brain (*) or Brawn (†) points, and a single-use item also spends a charge. Knacks can be granted too. Give a short table of six and remind the Steward they can always invent their own.
 
-| d6 | Boon |
+| d6 | Reward |
 | --- | --- |
-| 1 | **Quiet step.** Once per milestone, pass unheard and unseen for a scene |
-| 2 | **Deep breath.** Hold your breath for minutes and shrug off cold water |
-| 3 | **Ringing ear.** Advantage on a roll to notice danger or an ambush |
-| 4 | **Ward.** Once per milestone, turn aside one hit as a reaction |
-| 5 | **Sure footing.** Never lost in the wild; you feel the safe ground |
-| 6 | **Lucky break.** Once per milestone, reroll one failed roll |
+| 1 | **Quiet step\*** (Cost 1). A boon held by a cloak: pass unheard and unseen for a scene |
+| 2 | **Deep breath\*** (Cost 1). A boon held by a charm: hold your breath for minutes and shrug off cold water |
+| 3 | **Ringing ear\*** (Cost 1). A boon held by a bell: advantage on a roll to notice danger or an ambush |
+| 4 | **Ward\*** (Cost 2). A boon held by a shield: turn aside one hit as a reaction |
+| 5 | **Sure footing\*** (Cost 1). A boon held by a compass: never lost in the wild |
+| 6 | **A Knack.** Someone teaches one hero a Knack: advantage on rolls where it applies |
 
 :::steward The Final Offer
 Say who the heroes meet at the end and what that person wants. Give the Steward the tone: polite, patient, dangerous, or desperate.
