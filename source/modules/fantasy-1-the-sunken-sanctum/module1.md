@@ -419,27 +419,28 @@ A pale mist hangs over the marsh. A stone road runs straight into it, awash to t
 
 ## The Shrine
 
-[[ART|The Shrine|Black-and-white ink illustration, a round green-lit shrine, a stone post holding a small bell, a ring of black water with nine coin-sized hollows around it. Fine hatching, wide landscape.]]
+[[ART|The Shrine|Black-and-white ink illustration, a round green-lit shrine, a stone post holding a small bell, a ring of black water with nine coin-sized hollows around it. Fine hatching, wide landscape.|sm]]
 A squat windowless shrine stands on the island at the end of the causeway, beside a rotted wooden frame that once held bells.
 
 :::steward The Shrine
 - **The pedestal.** A round, low-roofed chamber lit green. A waist-high stone post holds the second bell on an iron hook, ringed by a channel of black water with **nine coin-sized hollows** on the rim.
-- **The nine coins.** One stamped silver in each hollow drains the channel and frees the bell. The number matches the line outside. Heroes who paid the drowned may be short and have to improvise.
-- **Taking the bell.** Both bells ring once together, a soft chord that carries across the marsh. Anyone on the shore will know where the heroes are.
+- **The nine coins.** One stamped silver in each hollow drains the channel and frees the bell. The number matches the line outside. Heroes who paid the drowned may be short.
+- **Taking the bell.** Both bells ring once together in a soft chord that carries across the marsh, so anyone on the shore knows where the heroes are.
 :::
 
 **Ways through.**
 
 - **Swap the coins.** If short, the hollows accept any stamped coin. The camp or the track may supply more.
-- **Sneak, do not ring.** Without ringing, the line never rises, but the shrine door stays shut. Another way in is a lock or a ritual, not a bell.
+- **Sneak, do not ring.** Without ringing, the line never rises, but the shrine door stays shut. Another way in is a lock or ritual.
 
 :::steward The Cell Below
 Once the channel drains, an iron ladder under the pedestal drops to a dry round cell with a low stone shelf. The **third bell** sits there among a drowned priest's offerings. Lifting it rings all three together and sinks the shelf, opening a **drain** to the marsh bank.
 
-- **Keepsakes.** Prayer beads, a bog-oak saint, a censer, vestments, candles. Little worth, but an hour poring over them (Brain, DC 12) reveals what the bells do and may open a door in Tollbrook.
-- **Better than average.** *The sexton's bell-charm*, a silver bell on a cord (a +1/0 charm). *A bell-lantern* that never gutters, even wet; the drowned will not cross its glow. *Hunter's Luck†*, a reusable bog-oak bow (500 gold, 3 charges): Cost 1 hits a named spot, 3 also doubles damage, 5 drops a foe to 0 Brawn.
-- **Silver bells.** About forty tiny silver bells, Tollbrook's old currency, taken at face value in town.
-- **The three bells.** Rung together they do something unseen: the water ring shivers, a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
+- **Keepsakes.** Prayer beads, a bog-oak saint, a censer, vestments. Little worth, but an hour with them (Brain, DC 12) reveals what the bells do and may open a door in Tollbrook.
+- **Better than average.** *The sexton's bell-charm*, a silver bell on a cord (a +1/0 charm). *A bell-lantern* that never gutters, even wet; the drowned will not cross its glow.
+- **The bow.** In oilcloth on the shelf: *Hunter's Luck†*, a reusable bog-oak bow (500 gold, 3 charges). Cost 1 hits a named spot, 3 doubles damage too, 5 drops a foe to 0 Brawn.
+- **Silver bells.** About forty tiny silver bells, Tollbrook's old currency, good at face value in town.
+- **The three bells.** Rung together: the water ring shivers and a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
 :::
 
 <div style="break-before:page"></div>
