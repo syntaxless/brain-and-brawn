@@ -14,7 +14,7 @@ credit: ©2026 itschefff.ltd
 @@cols
 For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first thaw, the Sallow Field below the chapel hill **swells, splits and erupts**: a barn-sized mound of wet earth, with a mouth. The marsh calls it the **Gullet**. Walls sweat, floors suck at boots, and the tunnels shift each dawn, so no map stays true.
 
-**Slime.** Touch a wall bare-handed and roll Brawn DC 12 or stick for a turn. A fire boon dries one room. A hero dropped to 0 Brawn is *swallowed*, spat out at dawn with one item gone. Describe foes in words only (*oozing*, *sagging*).
+**Slime.** Touch a wall bare-handed and roll Brawn DC 12 or stick for a turn. A fire boon dries one room. A hero dropped to 0 Brawn is *swallowed* instead of dying: spat out at dawn with 1 Brawn, a scar and one item gone. Describe foes in words only (*oozing*, *sagging*).
 @@endcols
 
 | # | Room | What happens |
