@@ -158,7 +158,7 @@ Two or three sentences to read aloud on entry.
 | Thing | Range | Use the high end when |
 | --- | --- | --- |
 | A foe | 4 to 6 Brawn, a strike of 1d4 to 1d6 | the hero is in the open |
-| A hazard | no roll; Brawn DC 8 if dark or rushed | a hero is hurt or carrying a load |
+| A hazard | no roll; Brawn DC 12 if dark or rushed | a hero is hurt or carrying a load |
 | Cost or toll | 9 for the passage | always |
 
 **Ways through.**
@@ -202,7 +202,7 @@ A short paragraph on how the module ends and who the heroes meet when it does.
 | want a short ending | an option | a climb that closes the loop |
 | want a mystery | an option | a hunt for who made the set |
 
-**Reward boons.** A boon always lives in an item: the hero pays its Cost in Brain (*) or Brawn (†) points, and a single-use item also spends a charge. Knacks can be granted too. Give a short table of six and remind the Steward they can always invent their own.
+**Reward boons.** A boon always lives in an item. The hero pays its Cost in Brain (*) or Brawn (†) points and the boon works, with no roll to hit; a single-use item also spends a charge. Knacks can be granted too. Give a short table of six and remind the Steward they can always invent their own.
 
 | d6 | Reward |
 | --- | --- |
