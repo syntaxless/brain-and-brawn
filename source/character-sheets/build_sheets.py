@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..'))
 import typeset, revised
-NAMES = {'fantasy': 'Fantasy', 'western': 'Western', 'scifi': 'SciFi', 'modern': 'Modern', 'victorian': 'Victorian'}
+NAMES = {'fantasy': 'Fantasy', 'western': 'Western', 'scifi': 'SciFi', 'modern': 'Modern', 'victorian': 'Victorian', 'ww2': 'WW2'}
 
 
 def build(setting):
