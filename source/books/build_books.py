@@ -2,7 +2,7 @@
 """Build the Rules, Players Reference and Stewards Reference PDFs from source.
 
 Usage:  python3 source/books/build_books.py [setting ...]
-        (settings: fantasy western scifi modern victorian; default: all)
+        (settings: fantasy western scifi modern victorian pirate; default: all)
 
 Each setting folder holds the book pages as self-contained HTML (fonts are
 inlined) plus its art/. Edit the HTML, then run this. The PDFs land in pdfs/
@@ -19,9 +19,9 @@ sys.path.insert(0, os.path.join(HERE, '..'))
 import revised  # automatic Revised dates (source/revised.py)
 import typeset   # no single word alone on a last line (source/typeset.py)
 NAMES = {'fantasy': 'Fantasy', 'western': 'Western', 'scifi': 'SciFi',
-         'modern': 'Modern', 'victorian': 'Victorian'}
+         'modern': 'Modern', 'victorian': 'Victorian', 'pirate': 'Pirate'}
 # Settings whose art is printed in grayscale (keeps the PDFs small).
-GRAY = {'fantasy'}
+GRAY = {'fantasy', 'pirate'}
 
 
 def launch(p):
