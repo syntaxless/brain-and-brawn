@@ -323,7 +323,7 @@ A broad figure stands waist-deep in the water, wrapped in rusted chain from shou
 
 | Thing | Range | Use the high end when |
 | --- | --- | --- |
-| The figure's strike | 1d6 to 1d8, ignores most armor | the hero is in open water |
+| The figure's strike | 1d6 to 1d8, ignores most&nbsp;armor | the hero is in open water |
 | Its toughness | about 12 to 16 Brawn, no pain | arrows barely slow it |
 | Chain swing hits the chest or wall | grit, 1d4 | a hero is bent over the chest |
 | Stealth past it | DC 12 to 16 | the water is loud |

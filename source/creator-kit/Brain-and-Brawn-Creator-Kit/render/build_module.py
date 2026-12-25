@@ -115,8 +115,8 @@ cover = (f'<div class="cv"><div style="display:flex;justify-content:space-betwee
 FITJS = "<script>document.fonts.ready.then(function(){var t=document.querySelector('.cvt'),s=t.querySelector('span'),f=56,max=t.clientWidth-2*54*1.3333;while(s.getBoundingClientRect().width>max&&f>24){f-=1;t.style.fontSize=f+'pt'}})</script>"
 open(os.path.join(WORK, '_cover.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{COVER_CSS}.cvt{{padding-left:54pt!important;padding-right:54pt!important}}</style>{cover}' + FITJS)
 
-fell = re.search(r"@font-face\{[^}]*IM Fell English SC[^}]*\}", BODY_CSS).group(0)
-foot = (f'<style>{fell}</style><div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px \'IM Fell English SC\';'
+face = re.search(r"@font-face\{[^}]*Special Elite[^}]*\}", BODY_CSS).group(0)
+foot = (f'<style>{face}</style><div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px \'Special Elite\';'
         f'letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span>'
         f'<span>Brain &amp; Brawn &nbsp;|&nbsp; Module {num}: {title} &nbsp;|&nbsp; Revised {UPD} &nbsp; {T("credit")}</span></div>')
 out_name = f'Brain-and-Brawn-{setting}-Module-{num}-{slug(title).title().replace(" ", "")}.pdf'.replace('--', '-')
