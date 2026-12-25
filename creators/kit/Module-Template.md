@@ -3,7 +3,7 @@ title: Your Module Title
 setting: Fantasy
 module: 1
 tier: New Players
-tagline: A starter adventure for 3-5 players, played over one or two sessions
+tagline: Your one-line description or story hook goes here
 cover: art/cover.png
 credit: (c) 2026 Your Name
 ---

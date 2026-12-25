@@ -10,7 +10,7 @@ title: Your Module Title
 setting: Your Setting
 module: #
 tier: Player Tier
-tagline: One line: what it is, how many players, and how long it runs
+tagline: Your one-line description or story hook goes here
 cover: art/cover.png
 credit: (c) 2026 Your Name
 ---
@@ -20,6 +20,6 @@ Notes:
 
 - Setting is Fantasy, Western, Sci-Fi, Modern, Victorian or your own. Module is its number in your series.
 - Tier is how well the players know the game, not character level: New, Experienced, Advanced, Veteran.
-- Keep the tagline to one line (about 70 characters).
+- The tagline is a one-line description or story hook (about 70 characters).
 - The title banner shrinks long titles to fit, but short is better.
 - The Revised date is generated on each build and shown in the page footer, not on the cover. Do not type it.
