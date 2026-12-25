@@ -171,8 +171,8 @@ function h(tag,attrs){
     else if(k==="class")e.className=v;
     else if(k==="value"||k==="checked")e[k]=v;
     else if(v!==false&&v!=null)e.setAttribute(k,v);}
-  for(var i=2;i<arguments.length;i++){var c=arguments[i];if(c==null||c===false)continue;
-    (Array.isArray(c)?c:[c]).forEach(function(x){e.append(x);});}
+  /* children can be lists inside lists; skip the empty ones */
+  Array.prototype.slice.call(arguments,2).flat(Infinity).forEach(function(c){if(c!=null&&c!==false)e.append(c);});
   return e;
 }
 /* keep the last two words of a line of text together */
