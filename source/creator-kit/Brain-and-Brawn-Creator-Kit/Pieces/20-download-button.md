@@ -25,9 +25,9 @@ Paste this into your page, then change the link, the title, the line and the tag
     <!-- Tier: New, Experienced, Advanced or Veteran -->
     <span class="bnb-chip" title="New Players">New</span>
     <!-- Players -->
-    <span class="bnb-chip" title="3 to 5 players"><svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="4.2" r="2.6"/><path d="M2.2 12.6c.4-2.8 2.3-4.2 4.8-4.2s4.4 1.4 4.8 4.2"/></svg>3-5</span>
+    <span class="bnb-chip" title="2 or more players"><svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="4.2" r="2.6"/><path d="M2.2 12.6c.4-2.8 2.3-4.2 4.8-4.2s4.4 1.4 4.8 4.2"/></svg>2+</span>
     <!-- Sessions -->
-    <span class="bnb-chip" title="About two sessions"><svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.7"/><path d="M7 3.8V7l2.3 1.5"/></svg>2</span>
+    <span class="bnb-chip" title="Two or more sessions"><svg viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.7"/><path d="M7 3.8V7l2.3 1.5"/></svg>2+</span>
   </span>
 </a>
 ```
