@@ -65,6 +65,7 @@ def npc(t):
         if not l.startswith('- ') or ': ' not in l: continue
         k, v = l[2:].split(': ', 1)
         v = v[:1].upper() + v[1:]; v = re.sub(r'\*(.+?)\*', r'<i>\1</i>', v)
+        k = ' '.join(w[:1].upper() + w[1:] for w in k.split())
         rows += f'<div class="r"><b>{k}</b> {v}</div>'
     return (f'<div class="npc"><div class="nh"><span class="nn">{name}</span><span class="nt">{title}</span></div>'
             f'<div class="nd">{md(desc)[3:-4]}</div>{rows}</div>')

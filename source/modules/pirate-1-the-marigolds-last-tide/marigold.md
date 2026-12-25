@@ -13,21 +13,21 @@ credit: ©2026 itschefff.ltd
 
 Three nights ago the *Marigold*, the Governor's pay ship, sank on Gannet Reef with 4,000 pieces of eight in her hold. The Crown calls it a storm. It was not. Her helmsman, **Dov Harrow**, was bribed to steer her onto the rock, and her captain was killed to keep it quiet. The heroes are a hired crew with a small, fast sloop, the *Wren*, and the one night of low tide that will let anyone reach the wreck. This is a one-session adventure for a crew of any size and stands alone.
 
-**The secret.** The coin is not in the hold. Dov, before he ran, moved the chests to a hidden locker under the quarterdeck, to come back for after the fuss. The wreck is also where the evidence lies: the helm lashing was cut, not torn. Dov now hides in port as a deckhand under a false name, afraid of the man who paid him, **Captain Ione Vask** of the *Pale Heron*, who plans to be at the reef first.
+**The Secret.** The coin is not in the hold. Dov, before he ran, moved the chests to a hidden locker under the quarterdeck, to come back for after the fuss. The wreck is also where the evidence lies: the helm lashing was cut, not torn. Dov now hides in port as a deckhand under a false name, afraid of the man who paid him, **Captain Ione Vask** of the *Pale Heron*, who plans to be at the reef first.
 
-**How to use this module.**
+**How to Use This Module.**
 
 - Boxes marked **Read aloud** are for the players. Everything else is for you.
 - Numbers are **ranges** you can bend: low for a careful hero, high for a bad position. Every scene lists several **ways through**, and you should take any the players find.
 - You have final say. Lean toward the players when it is unclear and reward cleverness (the rule of cool).
 - Each scene stands alone. Run them in order or skip any, and let the heroes split up.
-- **No one swoops in.** If a hero is overboard or pinned, the answer is another hero or their own roll. Sailors save themselves and their own, never the party.
+- **No One Swoops In.** If a hero is overboard or pinned, the answer is another hero or their own roll. Sailors save themselves and their own, never the party.
 - Describe a foe's state in words (*unfazed*, *hurting*, *barely standing*) and keep the numbers behind the screen.
 
-**The tide.** The low tide that uncovers the wreck lasts until dawn. Count the night in four watches: **Dusk, Midnight, Small Hours, First Light.** A scene takes about one watch. At the end of each watch, Vask's crew gets one step closer to the coin (see the last page). You choose how: the story is better when she gains on the heroes just after they stop to argue.
+**The Tide.** The low tide that uncovers the wreck lasts until dawn. Count the night in four watches: **Dusk, Midnight, Small Hours, First Light.** A scene takes about one watch. At the end of each watch, Vask's crew gets one step closer to the coin (see the last page). You choose how: the story is better when she gains on the heroes just after they stop to argue.
 
 @@two
-**The shape of the night.**
+**The Shape of the Night.**
 
 | Place | What's there | The turn |
 | --- | --- | --- |
@@ -83,7 +83,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 :::
 
 :::npc
-**Lieutenant Corin Aske, of the Crown cutter.** Twenties, stiff-backed, new to command and eager to be seen to do right.
+**Lieutenant Corin Aske, of the Crown Cutter.** Twenties, stiff-backed, new to command and eager to be seen to do right.
 
 - Knack: *Cannot lie to a straight face.*
 - True: he has orders to hold every vessel leaving after dark.
@@ -110,8 +110,8 @@ Rain on the shutters, smoke on the beams. A fiddler saws away in the corner and 
 
 @@two
 :::steward
-- **The job.** Tamsin hires the *Wren*: reach the wreck on the night tide, bring back the log and whatever coin you can carry, and leave the rest to her. She pays 200 pieces of eight, plus a tenth of the coin.
-- **The tavern.** Smoky, loud and full of ears. Vask has two crew here, watching. Dov sits in the corner. A heroes' Brain DC 12 spots a man who flinches whenever someone says "helm."
+- **The Job.** Tamsin hires the *Wren*: reach the wreck on the night tide, bring back the log and whatever coin you can carry, and leave the rest to her. She pays 200 pieces of eight, plus a tenth of the coin.
+- **The Tavern.** Smoky, loud and full of ears. Vask has two crew here, watching. Dov sits in the corner. A heroes' Brain DC 12 spots a man who flinches whenever someone says "helm."
 - **Time.** This scene takes the first watch (Dusk). Everything after is a choice.
 - **Dov** bolts if he is pressed too openly or shouted at. Let a kind approach or a quiet word at his table keep him in the room.
 :::
@@ -127,7 +127,7 @@ Rain on the shutters, smoke on the beams. A fiddler saws away in the corner and 
 | Slip out past Vask's watchers | Brawn DC 12 |
 | Win the room with a story or a song | Brain DC 16 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Talk to Dov** and learn where the chests went.
 - **Hire Old Mab** and sail her way.
@@ -144,10 +144,10 @@ The *Wren* rides low in the water. The cutter's lantern sweeps the harbor mouth,
 
 @@two
 :::steward
-- **The cutter.** The *Crown's Due* sits across the main channel. Lieutenant Aske hails every vessel and will fire a warning gun at anything that does not answer.
-- **The blind channel.** Old Mab's way, between the west rock and the sandbar, is half a ship's width and unmarked. It is shallower than the chart says.
-- **The cost.** Each wrong turn costs a watch. The cutter will not follow into the blind channel at night.
-- **No rescue.** If the *Wren* grounds, the crew gets her off, or they lose the night.
+- **The Cutter.** The *Crown's Due* sits across the main channel. Lieutenant Aske hails every vessel and will fire a warning gun at anything that does not answer.
+- **The Blind Channel.** Old Mab's way, between the west rock and the sandbar, is half a ship's width and unmarked. It is shallower than the chart says.
+- **The Cost.** Each wrong turn costs a watch. The cutter will not follow into the blind channel at night.
+- **No Rescue.** If the *Wren* grounds, the crew gets her off, or they lose the night.
 :::
 @@|
 [[ART|The channel|A small sloop slipping through a narrow rocky channel at night, a cutter with lit lanterns beyond, spray on black water, wide banner.]]
@@ -161,7 +161,7 @@ The *Wren* rides low in the water. The cutter's lantern sweeps the harbor mouth,
 | Row the *Wren* off a sandbar | Brawn DC 12 |
 | Dodge a warning shot | Brawn DC 16 or 1d6 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Bluff Aske** with the Governor's name, or with Tamsin's seal.
 - **Run the blind channel** with Mab at the tiller.
@@ -185,10 +185,10 @@ The reef is a ring of black teeth in the gray of the tide. Inside it the *Marigo
 
 @@two
 :::steward
-- **The wreck.** Tilted, wedged, half under water, with the quarterdeck and cabin above the tide. The hold is flooded and empty.
-- **The locker.** Under the quarterdeck, behind a false panel. A hero who searches finds it at Brain DC 16, or at once if Dov is with them.
-- **The log.** In the captain's cabin, a sealed letter and the log, both wet but readable.
-- **The helm.** The lashing was cut with a clean blade. Brain DC 12 to see it, and to see that no storm tore it.
+- **The Wreck.** Tilted, wedged, half under water, with the quarterdeck and cabin above the tide. The hold is flooded and empty.
+- **The Locker.** Under the quarterdeck, behind a false panel. A hero who searches finds it at Brain DC 16, or at once if Dov is with them.
+- **The Log.** In the captain's cabin, a sealed letter and the log, both wet but readable.
+- **The Helm.** The lashing was cut with a clean blade. Brain DC 12 to see it, and to see that no storm tore it.
 - **Time.** The wreck takes the second watch (Midnight), and a split party can cover two places in it.
 :::
 @@|
@@ -204,7 +204,7 @@ The reef is a ring of black teeth in the gray of the tide. Inside it the *Marigo
 | Carry a chest of coin to the boat | Brawn DC 16 (a chest weighs as much as a hero) |
 | Read the cut helm lashing | Brain DC 12 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Search the cabin** for the log and the letter.
 - **Work the locker** and haul what you can.
@@ -232,9 +232,9 @@ A lantern swings across the water, then a second. The great ship has slipped her
 @@two
 :::steward
 - **Vask arrives** during the third watch (Small Hours), whether or not the heroes have the coin. Her crew comes by longboat, eight at a time.
-- **What she wants.** The coin, and for Dov to be silent forever. She does not want a fight in the open, and she will bargain.
-- **Her crew.** Hard, practical, and loyal to pay, not to her. A heroes' Brain DC 16 can turn a sailor.
-- **Her bluff.** She holds a letter of marque and claims the wreck as a Crown salvage. It is real, but it does not cover murder.
+- **What She Wants.** The coin, and for Dov to be silent forever. She does not want a fight in the open, and she will bargain.
+- **Her Crew.** Hard, practical, and loyal to pay, not to her. A heroes' Brain DC 16 can turn a sailor.
+- **Her Bluff.** She holds a letter of marque and claims the wreck as a Crown salvage. It is real, but it does not cover murder.
 - **If Dov is alive and brought forward,** he can name her to the Governor, and her crew will melt away.
 :::
 @@|
@@ -249,7 +249,7 @@ A lantern swings across the water, then a second. The great ship has slipped her
 | Fight off a boarding party | Brawn DC 16 |
 | Outrun the *Pale Heron* | Brain DC 20 (she is bigger, but the *Wren* is quicker) |
 
-**Ways through.**
+**Ways Through.**
 
 - **Hand over the coin** and keep the proof.
 - **Name her** before her own crew.
@@ -273,7 +273,7 @@ The sun lifts over the reef, pink and gray. The tide is already turning, and the
 :::
 
 @@two
-**What the heroes carry.**
+**What the Heroes Carry.**
 
 | If they have... | Then |
 | --- | --- |
@@ -281,7 +281,7 @@ The sun lifts over the reef, pink and gray. The tide is already turning, and the
 | Dov, alive | He swears it before the Governor |
 | The coin | 4,000 pieces of eight, half what the Crown needs |
 
-**What the Governor does.**
+**What the Governor Does.**
 
 | If the heroes... | Then |
 | --- | --- |
@@ -291,7 +291,7 @@ The sun lifts over the reef, pink and gray. The tide is already turning, and the
 @@|
 [[ART|The turn home|A small sloop under sail at sunrise with a patrol of three tall ships beyond it, the reef falling behind in pink light, wide banner.]]
 
-**What the tide takes.**
+**What the Tide Takes.**
 
 | Place | If Vask gets there first |
 | --- | --- |
@@ -303,7 +303,7 @@ The sun lifts over the reef, pink and gray. The tide is already turning, and the
 
 **Rewards.** 200 pieces of eight from Tamsin and a tenth of whatever coin comes home. The Governor's thanks and a letter of marque for the *Wren*, if the heroes bring the proof. Each beat the heroes finish is a milestone, which also resets Catch Your Breath.
 
-**Single-use boon.** In the locker lies the captain's *storm-glass*, a brass globe with a little gray weather in it. It carries one boon, with one charge. *Calm Water\** (Cost 2): flatten the sea around the ship for an hour. Once it is spent, the glass is plain brass.
+**Single-Use Boon.** In the locker lies the captain's *storm-glass*, a brass globe with a little gray weather in it. It carries one boon, with one charge. *Calm Water\** (Cost 2): flatten the sea around the ship for an hour. Once it is spent, the glass is plain brass.
 
 :::steward Loose Ends
 - **Dov.** He is a victim as well as a criminal. The Governor may hang him, or a kind word may save him.

@@ -8,10 +8,10 @@ Copy this into your module and replace the sample text:
 :::steward The Final Offer
 Who the heroes meet and what that person wants. Give the tone.
 
-- **The trade.** What is offered and a fair price.
-- **More work.** What happens if the heroes say yes.
-- **Walking away.** What happens if they refuse.
-- **The mystery.** What they learn if they keep the prize.
+- **The Trade.** What is offered and a fair price.
+- **More Work.** What happens if the heroes say yes.
+- **Walking Away.** What happens if they refuse.
+- **The Mystery.** What they learn if they keep the prize.
 :::
 ```
 

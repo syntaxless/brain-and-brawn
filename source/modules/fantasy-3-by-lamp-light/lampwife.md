@@ -14,9 +14,9 @@ credit: ©2026 itschefff.ltd
 
 Harrow hires the heroes to fetch an old book, and the book shows what his family owes: a stolen lamp, or the eldest of the house, at midwinter. The heroes decide whether he is saved and who pays. This follows Module 2, *A Ferryman’s Fare*.
 
-**The secret.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Wife of the lower river. The debt falls due this midwinter, the sixtieth. Lucan Harrow, of the blood, must hand her the lamp and mean it. He also holds 23 service and debt papers that bind families to him.
+**The Secret.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Wife of the lower river. The debt falls due this midwinter, the sixtieth. Lucan Harrow, of the blood, must hand her the lamp and mean it. He also holds 23 service and debt papers that bind families to him.
 
-**How to use this module.**
+**How to Use This Module.**
 
 - Boxes marked **Read aloud** are for the players. Everything else is for you.
 - Numbers are **ranges** you can bend. Use the low end for a careful hero and the high end for a bad position.
@@ -26,7 +26,7 @@ Harrow hires the heroes to fetch an old book, and the book shows what his family
 
 Harrow keeps his word to the letter. Let players win on wording. If Harrow knows the party took the bells, he hires them anyway, through the Reeve and not in person.
 
-**The shape of the adventure.**
+**The Shape of the Adventure.**
 
 | Area | What's there | The turn |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 @@two
 :::steward
 - **Pay.** 100 gold, 30 up front.
-- **The company.** Sallis, the lean swordsman from Module 1's agents, goes along.
+- **The Company.** Sallis, the lean swordsman from Module 1's agents, goes along.
 - **Nine nights** will remain when the party reaches the mill.
 :::
 @@|
@@ -69,7 +69,7 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 | Hold him to the wording later | Brain DC 12, or 16 against a clever trick; a failure binds that hero to one of his papers (one small job owed before the next milestone) |
 @@end
 
-**Between places.** The Reeve, Maren Ashby, warns them to mind the letter of any deal, and she means it.
+**Between Places.** The Reeve, Maren Ashby, warns them to mind the letter of any deal, and she means it.
 
 <div style="break-before:page"></div>
 
@@ -86,9 +86,9 @@ Sallis walks a pace behind and says little until the second mile.
 
 @@two
 :::steward
-- **His orders.** Silence Cassian if he has read the book.
-- **His bind.** Their late father's paper binds "one grown son" to "honest service". If Sallis fails, his brother Wick, the young crossbowman among Module 1's agents, takes it.
-- **The loophole.** An order to silence a man is not honest service.
+- **His Orders.** Silence Cassian if he has read the book.
+- **His Bind.** Their late father's paper binds "one grown son" to "honest service". If Sallis fails, his brother Wick, the young crossbowman among Module 1's agents, takes it.
+- **The Loophole.** An order to silence a man is not honest service.
 :::
 @@|
 **Ranges.**
@@ -97,7 +97,7 @@ Sallis walks a pace behind and says little until the second mile.
 | --- | --- |
 | Win him over | DC 12, advantage for real help or honesty |
 
-**Ways through.**
+**Ways Through.**
 
 - **Win him** with the loophole.
 - **Keep him talking** and learn what Harrow fears.
@@ -139,14 +139,14 @@ A gray-hide book lies on the table. The stove door beside it stands open.
 | --- | --- |
 | Convince him | DC 12 |
 
-**Ways through.**
+**Ways Through.**
 
-- **Tell the truth.**
+- **Tell the Truth.**
 - **Lie well**, and risk the book going in the stove.
 - **Snatch it** before it burns.
 @@end
 
-**Between places.** Heal at the Cot House and ask the town about the old brothers.
+**Between Places.** Heal at the Cot House and ask the town about the old brothers.
 
 <div style="break-before:page"></div>
 
@@ -160,7 +160,7 @@ A woman washes cloth on the far bank. The cloth never gets clean, and she never 
 
 @@two
 :::steward
-- **She will talk.** She gives her name, Annet, to anyone who asks. She is owed the lamp, cold iron keeps her from it, and one of Harrow's blood must give it.
+- **She Will Talk.** She gives her name, Annet, to anyone who asks. She is owed the lamp, cold iron keeps her from it, and one of Harrow's blood must give it.
 - **The lamp's light** shows a true face.
 - Recovering it is a milestone.
 :::
@@ -197,14 +197,14 @@ The wheel is green and enormous. Under it, below the paddles, something small an
 | Dive past the paddles | Brawn DC 16 |
 | Free yourself when caught | Brawn DC 16; 1d6 each turn until free |
 
-**Ways through.**
+**Ways Through.**
 
 - **Stop the water**, hold the wheel, then dive.
 - **Break the wheel**, loudly.
 - **Time the dive** between paddles.
 @@end
 
-**Between places.** An evening at the Eel and Kettle. Nan, an old woman, keeps the house, Osric plays dice with his usual luck, a bargeman talks of new bells at the crossing, and a quiet boy, Dab, has tar on his sleeve.
+**Between Places.** An evening at the Eel and Kettle. Nan, an old woman, keeps the house, Osric plays dice with his usual luck, a bargeman talks of new bells at the crossing, and a quiet boy, Dab, has tar on his sleeve.
 
 <div style="break-before:page"></div>
 
@@ -219,7 +219,7 @@ The blue door is barred. Somewhere upstairs, a young man is shouting.
 @@two
 :::steward
 - **Dab** reveals that Wick is locked inside.
-- **The watch.** Two hired crossbowmen, one at the upper window and one behind the door. Harrow keeps well back from both.
+- **The Watch.** Two hired crossbowmen, one at the upper window and one behind the door. Harrow keeps well back from both.
 - **The prize** is Wick and every paper signed.
 :::
 @@|
@@ -231,9 +231,9 @@ The blue door is barred. Somewhere upstairs, a young man is shouting.
 | Climb to the river window, quietly | Brawn DC 16 |
 | Each crossbowman | 6 to 10 Brawn, 1d8 |
 
-**Ways through.**
+**Ways Through.**
 
-- **Storm the house.**
+- **Storm the House.**
 - **Trade** the lamp for the papers.
 - **Slip in** by the river window.
 @@end
@@ -263,7 +263,7 @@ Upstairs, a young man stops shouting. Through the study door, a lamp burns on a 
 | Open Wick's door | Brawn DC 12 |
 | Talk Harrow into signing | Brain DC 16, advantage by the lamp |
 
-**Ways through.**
+**Ways Through.**
 
 - **Show him** his true face by its light.
 - **Bargain** each paper for a fair price.
@@ -279,7 +279,7 @@ Upstairs, a young man stops shouting. Through the study door, a lamp burns on a 
 - Asked well: he knows which window overlooks the river.
 :::
 
-**Between places.** Heal in Tollbrook, deliver releases, sit with Pip (one paper was his father's). The Reeve will carry 20 of them. Cassian names the Lamp Wife and hands over a sheet of things the order still owes.
+**Between Places.** Heal in Tollbrook, deliver releases, sit with Pip (one paper was his father's). The Reeve will carry 20 of them. Cassian names the Lamp Wife and hands over a sheet of things the order still owes.
 
 <div style="break-before:page"></div>
 
@@ -293,9 +293,9 @@ Two nights before midwinter, a boat slides out with no light. A boy is poling. H
 
 @@two
 :::steward
-- **The boat.** Harrow sits behind Kit and a hired crossbowman. He runs if cornered, and the dark helps him.
-- **The lamp.** Harrow must be the one to carry it. If the heroes kept it, they hand it to him or bring him to the landing.
-- **The boy.** Kit Rooke, the ferry boy from Module 1, poles the boat, held for his mother's debt. A bad roll sends the shot wide into the water, never into Kit.
+- **The Boat.** Harrow sits behind Kit and a hired crossbowman. He runs if cornered, and the dark helps him.
+- **The Lamp.** Harrow must be the one to carry it. If the heroes kept it, they hand it to him or bring him to the landing.
+- **The Boy.** Kit Rooke, the ferry boy from Module 1, poles the boat, held for his mother's debt. A bad roll sends the shot wide into the water, never into Kit.
 :::
 @@|
 **Ranges.**
@@ -306,9 +306,9 @@ Two nights before midwinter, a boat slides out with no light. A boy is poling. H
 | Catch Harrow if he runs the causeway | Brawn DC 16, in the dark |
 | Crossbowman | 6 to 10 Brawn, 1d8 |
 
-**Ways through.**
+**Ways Through.**
 
-- **Stop the boat.**
+- **Stop the Boat.**
 - **Persuade Harrow** to mean it.
 - **Call her by name**, Annet (from the mill woman, Cassian, his book or Harrow's letter).
 @@end
@@ -326,8 +326,8 @@ The water goes flat. Annet stands in it to the waist, and she does not look at a
 
 @@two
 :::steward
-- **He gives the lamp and means it.** The debt ends.
-- **He gives it without meaning it, or flees.** She takes him at midwinter.
+- **He Gives the Lamp and Means It.** The debt ends.
+- **He Gives It Without Meaning It, or Flees.** She takes him at midwinter.
 - **He dies** (on the boat, say). The debt still stands. A hero may offer their own life. A strong plea wins a lesser price: that hero hangs the lamp at her old landing and gives up a boon item for good (the Steward picks which; a Knack if the hero has none).
 :::
 @@|
@@ -362,7 +362,7 @@ Annet is not a foe. She bargains.
 
 :::steward Loose Ends
 - **Cassian's sheet** lists a key, a wedding ring, a child's wooden horse and more. Use them as side jobs.
-- **The releases.** Every family that gets one is a friend.
+- **The Releases.** Every family that gets one is a friend.
 - **Kit** goes home to his mother, Elsbeth.
-- **The body.** If Harrow died on the boat, someone must hide it or answer for it. The mill's wheel pit would keep it. Left in the open, someone will find him.
+- **The Body.** If Harrow died on the boat, someone must hide it or answer for it. The mill's wheel pit would keep it. Left in the open, someone will find him.
 :::

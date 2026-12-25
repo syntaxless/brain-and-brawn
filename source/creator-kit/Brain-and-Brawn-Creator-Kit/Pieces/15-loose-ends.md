@@ -8,11 +8,11 @@ Copy this into your module and replace the sample text:
 :::steward Loose Ends
 Before the table breaks, check where each thread landed.
 
-- **The missing person.** Where they ended up and who gets the news.
-- **The freed or rescued.** What they owe the heroes.
-- **The false trail.** Who set it and why.
-- **The prize.** Who has it now.
-- **The villain or patron.** The last thing for the Steward to decide.
+- **The Missing Person.** Where they ended up and who gets the news.
+- **The Freed or Rescued.** What they owe the heroes.
+- **The False Trail.** Who set it and why.
+- **The Prize.** Who has it now.
+- **The Villain or Patron.** The last thing for the Steward to decide.
 :::
 ```
 
