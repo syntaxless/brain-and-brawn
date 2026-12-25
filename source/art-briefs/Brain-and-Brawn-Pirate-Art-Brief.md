@@ -20,7 +20,7 @@ Every image below is already placed in the PDFs at exactly this pixel size, so a
 | rest.png | 1983 × 793 | 2.50:1 | Players Reference, 'Damage and Rest' (wide) |
 
 
-Status: no Pirate art exists yet. The books print each slot as a dashed box showing its Midjourney prompt until `art/<file>.png` is in place; the placeholders hold the Rules at 9 pages, Players Reference at 4 and Stewards Reference at 1. Follow `midjourney-prompts.md` (one engraved style, `--sref` on every prompt, banners generated at 4:1, process before it goes in `art/`), then swap the placeholder boxes in `rules.html`, `qr.html` and `cover.html` for `<img src="art/<file>.png">`, as in the other settings. Batch the swaps into one rebuild.
+Status: no Pirate art exists yet. The books print each slot as a dashed box showing its Midjourney prompt until `art/<file>.png` is in place; the placeholders hold the Rules at 9 pages, Players Reference at 4 and Stewards Reference at 1. Follow `midjourney-prompts.md` (one engraved style, `--sref` on every prompt, banners generated at 4:1, process before it goes in `art/`), then swap the placeholder boxes in `rules.html`, `qr.html`, `ref.html` and `cover.html` for `<img src="art/<file>.png">`, as in the other settings. Batch the swaps into one rebuild.
 
 ## Prompts
 
@@ -59,3 +59,6 @@ One oversized black twenty-sided die mid-roll landing on 1, numbers in white, on
 
 ### rest.png (Aftermath)
 A quiet aftermath on an empty beach: a wrecked rowboat, scattered hats and pistols, a skeleton in a ripped coat beside a half-buried chest, a ruined fort in the distance and a lone gull. Stark black-and-white engraved illustration, heavy crosshatching, stippling and bold solid blacks. White background, no text, no border. --ar 3:1 --sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png --no color, gray wash, text, border, frame
+
+### refbanner.png (Stewards Reference banner, 4.5:1)
+A still life on a ship's table: a tricorn hat, a skull, a lantern, a rolled sea chart, scattered dice and a mug, a wide low banner. stark black-and-white engraved illustration, heavy crosshatching, stippling and bold solid blacks, pure white background, no text, no border. --ar 4:1 --sref https://cdn.midjourney.com/46e31c12-84ed-42b5-bee8-4159dc0f86bb/0_1.png --no color, gray wash, text, border, frame
