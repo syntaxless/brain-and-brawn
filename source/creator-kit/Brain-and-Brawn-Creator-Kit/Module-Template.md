@@ -1,9 +1,9 @@
 ---
 title: Your Module Title
-setting: Fantasy
-module: 1
-tier: New Players
-tagline: A starter adventure for 3-5 players, played over one or two sessions
+setting: Your Setting
+module: #
+tier: Player Tier
+tagline: One line: what it is, how many players, and how long it runs
 cover: art/cover.png
 credit: (c) 2026 Your Name
 ---
@@ -12,6 +12,8 @@ credit: (c) 2026 Your Name
 HOW THIS FILE WORKS
 Anything inside an HTML comment like this one is a note to you and never prints.
 Replace the sample text and delete any piece you do not need.
+In the header above, fill in your own setting (Fantasy, Western, Sci-Fi ...), module number,
+tier (New, Experienced, Advanced or Veteran Players) and one-line tagline.
 Start each area on a new page with the page-break line shown below.
 See README.md for the list of pieces and Style-Guide.md for the rules.
 -->
