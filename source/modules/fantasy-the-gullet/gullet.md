@@ -33,7 +33,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 @@cols
 **Foes.** Slime: 4 to 6 Brawn, hits for 1d4, splits when cut. Mud-wight (a dead delver): 6 to 8 Brawn, 1d6. Root-snare: 8 Brawn, 1d6, Brawn DC 16 to tear free. Jelly sac (room 6): 4 Brawn, 1d4, bursts and sticks. The Mother: 14 to 18 Brawn, 1d8, pulls heroes down (see below).
 
-**Mother's legendary actions.** After a hero's turn she takes one, up to three a round. *Grasp:* a hero in room 8 rolls Brawn DC 16 or is held (1d6 each turn). *Spit:* a hero takes 1d4 and sticks unless Brain DC 12. *Call the mud:* a new slime (4 Brawn) rises from the floor. They stop when the Heart cracks.
+**Mother's Legendary Actions.** After a hero's turn she takes one, up to three a round. *Grasp:* a hero in room 8 rolls Brawn DC 16 or is held (1d6 each turn). *Spit:* a hero takes 1d4 and sticks unless Brain DC 12. *Call the mud:* a new slime (4 Brawn) rises from the floor. They stop when the Heart cracks.
 
 **Boons.** *Ooze Step†* (Cost 1): slide 30 ft over wet floor. *Mud Grip\** (Cost 2): hold a foe, Brawn DC 12 to break free. *Slimeskin†* (Cost 2): halve one hit. *Spit\** (Cost 1): 1d6 and sticky. *Mother's Hush\** (Cost 3): a foe with 8 Brawn or less stops for an hour.
 
@@ -85,7 +85,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 :::
 
 @@two
-**The Rush each week.** Roll 1d6 at the start of each week, or choose.
+**The Rush Each Week.** Roll 1d6 at the start of each week, or choose.
 
 | 1d6 | What happens |
 | --- | --- |
@@ -96,7 +96,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 | 5 | A fight breaks out at the Lockhouse; Brain DC 12 for Edda Wray to calm the room |
 | 6 | The mound shifts; one room moves and a delver is lost |
 @@|
-**The Reeve's month.** Maren Ashby needs 100 gold. Brain DC 16 each month; three failures lose her the office, and a DC 12 favor keeps her in it.
+**The Reeve's Month.** Maren Ashby needs 100 gold. Brain DC 16 each month; three failures lose her the office, and a DC 12 favor keeps her in it.
 
 | Choice | Pass | Fail |
 | --- | --- | --- |

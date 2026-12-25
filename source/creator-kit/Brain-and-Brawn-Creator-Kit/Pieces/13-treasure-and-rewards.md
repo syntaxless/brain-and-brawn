@@ -9,13 +9,13 @@ Copy this into your module and replace the sample text:
 **Treasure.**
 
 - **Coin.** How much in total, and how much the module needs the heroes to find.
-- **Plain gear.** What the foes carry.
-- **The leader's pack.** Coin, the key item, a keepsake, and a note that hints without naming.
+- **Plain Gear.** What the foes carry.
+- **The Leader's Pack.** Coin, the key item, a keepsake, and a note that hints without naming.
 - **Boons.** When one is earned.
 @@|
 **Rewards.** Each major goal is a milestone, which also resets Catch Your Breath. Give XP in whatever form your table uses. Say what the module pays for.
 
-**Consequences that stick.** A hero dragged out at 0 Brawn can lose something small, with a rehab cost to pay somewhere safe. It should hurt, not end the story.
+**Consequences That Stick.** A hero dragged out at 0 Brawn can lose something small, with a rehab cost to pay somewhere safe. It should hurt, not end the story.
 @@end
 ```
 

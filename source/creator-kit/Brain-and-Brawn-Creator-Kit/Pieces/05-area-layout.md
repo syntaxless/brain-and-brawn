@@ -19,7 +19,7 @@ Read-aloud text.
 
 @@two
 :::steward
-- **The threat.** ...
+- **The Threat.** ...
 :::
 @@|
 **Ranges.**
@@ -28,10 +28,10 @@ Read-aloud text.
 | --- | --- | --- |
 | A foe | 4 to 6 Brawn, a strike of 1d4 to 1d6 | the hero is in the open |
 
-**Ways through.**
+**Ways Through.**
 
-- **Fight it.** ...
-- **Go around it.** ...
+- **Fight It.** ...
+- **Go Around It.** ...
 @@end
 ```
 

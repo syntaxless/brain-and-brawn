@@ -5,7 +5,7 @@ A one-glance summary on the Steward page: every area, what is there, and the twi
 Copy this into your module and replace the sample text:
 
 ```markdown
-**The shape of the delve.**
+**The Shape of the Delve.**
 
 | Area | What's there | The turn |
 | --- | --- | --- |

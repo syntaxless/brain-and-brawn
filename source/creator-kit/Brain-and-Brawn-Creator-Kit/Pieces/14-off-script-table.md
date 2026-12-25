@@ -5,7 +5,7 @@ What to do when the players do something unexpected. Four to eight rows.
 Copy this into your module and replace the sample text:
 
 ```markdown
-**If the players...**
+**If the Players...**
 
 | ...do this | Try this |
 | --- | --- |

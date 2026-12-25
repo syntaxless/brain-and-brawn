@@ -14,21 +14,21 @@ credit: ©2026 itschefff.ltd
 
 Osric Pennock cast a great bronze sluice gate for Tollbrook's weir, and it was hung this afternoon. Tonight the river rises, and the gate will not close. If it stays open, the low town floods by dawn. This is a one-session adventure that stands alone, with no need for the *Tollbrook Trilogy*.
 
-**The secret.** The gate is not jammed by anything on the outside. Its bronze guide lug has a flaw inside it (a *cold shut*, a seam where two pours did not join). When the slot came out a hair narrow, Osric filed the lug down at night to make it fit, which left it thinner over the flaw. Tonight's water split the lug, one corner bit into the slot, and the gate is wedged a hand's width from shut. Osric knows he filed it, not about the flaw.
+**The Secret.** The gate is not jammed by anything on the outside. Its bronze guide lug has a flaw inside it (a *cold shut*, a seam where two pours did not join). When the slot came out a hair narrow, Osric filed the lug down at night to make it fit, which left it thinner over the flaw. Tonight's water split the lug, one corner bit into the slot, and the gate is wedged a hand's width from shut. Osric knows he filed it, not about the flaw.
 
-**How to use this module.**
+**How to Use This Module.**
 
 - Boxes marked **Read aloud** are for the players. Everything else is for you.
 - Numbers are **ranges** you can bend: low for a careful hero, high for a bad position. Every scene lists several **ways through**, and you should take any the players find.
 - You have final say. Lean toward the players when it is unclear and reward cleverness (the rule of cool).
 - Each scene stands alone. Run them in any order, skip any, and let the heroes split up.
-- **No one swoops in.** If a hero is swept off or pinned, the answer is another hero or their own roll. Townsfolk save themselves and their own, never the party.
+- **No One Swoops In.** If a hero is swept off or pinned, the answer is another hero or their own roll. Townsfolk save themselves and their own, never the party.
 - Describe a foe's state in words (*unfazed*, *hurting*, *barely standing*) and keep the numbers behind the screen.
 
-**The night.** The river crests at dawn. Count the night in five turns: **Dusk, Nightfall, Midnight, Small Hours, Gray Hour.** A scene takes about one turn, and a split party can cover two in the same turn. At the end of each turn the water takes one place nobody is working on. You choose which: the story is better when the water takes the place the heroes just argued about. A place the water takes is lost (see the table on the last page), and the gate gets harder, but the town survives it.
+**The Night.** The river crests at dawn. Count the night in five turns: **Dusk, Nightfall, Midnight, Small Hours, Gray Hour.** A scene takes about one turn, and a split party can cover two in the same turn. At the end of each turn the water takes one place nobody is working on. You choose which: the story is better when the water takes the place the heroes just argued about. A place the water takes is lost (see the table on the last page), and the gate gets harder, but the town survives it.
 
 @@two
-**The shape of the night.**
+**The Shape of the Night.**
 
 | Place | What's there | The turn |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand
 
 @@two
 :::steward
-- **The gate.** Eight feet of bronze, cast to drop through a slot in the piers. The left guide lug has split, and one corner is wedged in the slot.
+- **The Gate.** Eight feet of bronze, cast to drop through a slot in the piers. The left guide lug has split, and one corner is wedged in the slot.
 - **Start** at the Lockhouse, a small ale house by the weir, with the heroes sheltering from the rain. Wick bursts in: the gate will not close. Osric is at the Drowned Lantern, throwing dice, and is fetched. He is not at the gate when it fails, and the town reads that as guilt.
 - **Osric** is the first to speak. He says the casting was perfect. He is sure of it, and sure it is his fault.
 - **The town** distrusts him. He is an outsider who delivered the gate, and talk of sabotage already points his way.
@@ -131,11 +131,11 @@ Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand
 | Haul the gate down with the full river on it | Brawn DC 20, and a failure costs 1d6 |
 | Haul it down with the load eased and the lug freed | Brawn DC 12 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Investigate** the lug (next page).
 - **Work the winch** and see how far it is from shut.
-- **Send for help.** Every other scene gives the gate something it lacks.
+- **Send for Help.** Every other scene gives the gate something it lacks.
 @@end
 
 <div style="break-before:page"></div>
@@ -145,20 +145,20 @@ Rain hammers the weir. Between two stone piers, a great bronze gate hangs a hand
 Clues sit in more than one place. Any two are enough. The first three look like sabotage, and that is the point.
 
 @@two
-**What the heroes can find.**
+**What the Heroes Can Find.**
 
-- **At the lug (Brain DC 12).** Bright, fresh file marks on the lug's edge. Inside the split, a dark gray seam with a dull crystal look, plainly old.
-- **At the winch.** A file with the initials *OP* burned in the handle, left in a coil of rope.
-- **On the weir top.** A pry bar and fresh scars on the slot. These are the Reeve's crew's from an earlier try at forcing the gate, and they are another red herring.
+- **At the Lug (Brain DC 12).** Bright, fresh file marks on the lug's edge. Inside the split, a dark gray seam with a dull crystal look, plainly old.
+- **At the Winch.** A file with the initials *OP* burned in the handle, left in a coil of rope.
+- **On the Weir Top.** A pry bar and fresh scars on the slot. These are the Reeve's crew's from an earlier try at forcing the gate, and they are another red herring.
 - **From Osric (Brain DC 12 to 16).** The slot was a hair narrow. He took a hair off the lug at night. He thinks that was the whole problem.
 - **From Hild.** Shown the lug, she names the cold shut and says the file only made it thinner.
 - **From Sallis or Edda.** Someone with a file, after dark, near the gate.
 @@|
-**The truth.**
+**The Truth.**
 
 The flaw was built in, and Osric's filing made it fail. Nobody wanted the gate to fail.
 
-**What it changes.**
+**What It Changes.**
 
 | If the heroes learn... | Then |
 | --- | --- |
@@ -204,9 +204,9 @@ A flat ferry swings out on the current, its cable parted. A boy clings to the ra
 
 @@two
 :::steward
-- **The danger.** The ferry will hit the weir and wedge itself against the gate's slot, and Kit will be on it.
+- **The Danger.** The ferry will hit the weir and wedge itself against the gate's slot, and Kit will be on it.
 - **Kit** is frightened and quick. He does not need a rescuer. He needs a heavy cable thrown to him, and then he knows exactly what to do.
-- **What the heroes get.** A long cable, a work platform below the gate, and a second way to haul from the far side.
+- **What the Heroes Get.** A long cable, a work platform below the gate, and a second way to haul from the far side.
 - **If the water takes it** (the ferry is smashed on the weir): the slot is fouled, and add 2 to every DC at the gate.
 :::
 @@|
@@ -219,7 +219,7 @@ A flat ferry swings out on the current, its cable parted. A boy clings to the ra
 | Board the ferry and steer it | Brawn DC 12 |
 | Keep it off the weir | Brawn DC 16 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Wick** puts a line across, and Kit ties it.
 - **A hero boards** the ferry and poles it to the bank.
@@ -239,7 +239,7 @@ The low road is a brown stream. At its end, the forge door stands open and the f
 @@two
 :::steward
 - **Hild** will not leave her tools. Show her a reason (the town, the gate, or a hero's offer to carry her anvil) and she will come.
-- **What the heroes get.** A screw jack and chain, which free the lug, and Hild's own strength.
+- **What the Heroes Get.** A screw jack and chain, which free the lug, and Hild's own strength.
 - **If the water takes it** (the forge floods): Hild saves herself, loses her stock, and arrives at the weir with only a hammer and bad temper. Add 2 to the DC to free the lug.
 :::
 @@|
@@ -251,7 +251,7 @@ The low road is a brown stream. At its end, the forge door stands open and the f
 | Talk Hild out | Brain DC 12 |
 | Carry the jack and chain through the current | Brawn DC 12, two heroes |
 
-**Ways through.**
+**Ways Through.**
 
 - **Hurry her** with the gate's danger.
 - **Offer to carry** the anvil too, then bring it up the bank.
@@ -272,7 +272,7 @@ The Drowned Lantern's cellar door is already awash. Pip is on the stair with two
 :::steward
 - **The cellar** backs onto an old culvert. The valve at the back wall is rusted shut. Opening it lets a share of the river drain into the marsh, easing the weight on the gate.
 - **Pip** gives the key if asked, and warns that the valve was shut for a reason. Open, the culvert also feeds the cellar until the river drops. The cellar is the price of the plan.
-- **What the heroes get.** The river's weight eased. That makes every roll at the gate easier.
+- **What the Heroes Get.** The river's weight eased. That makes every roll at the gate easier.
 - **If the water takes it** (the cellar is lost): the valve is underwater. Opening it now is Brawn DC 20.
 :::
 @@|
@@ -285,11 +285,11 @@ The Drowned Lantern's cellar door is already awash. Pip is on the stair with two
 | Cold, a few turns in | 1d4 Brawn, or disadvantage |
 | Pull a trapped hero clear | Brawn DC 12 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Take the key** and go straight to the wheel.
 - **Take the kegs** first and win Pip's help.
-- **Two on the wheel.** Advantage on the roll.
+- **Two on the Wheel.** Advantage on the roll.
 
 Two river-folk have come for the barrels (optional foe): they back off if shamed or paid, or fight to hold what they have.
 @@end
@@ -306,10 +306,10 @@ The common room is full to the walls: wet, frightened, and loud. In the middle o
 
 @@two
 :::steward
-- **The place.** A small ale house by the weir, the nearest roof with a fire, so the low town comes here first.
+- **The Place.** A small ale house by the weir, the nearest roof with a fire, so the low town comes here first.
 - **Edda** keeps order, but she has no one free to do anything else.
 - **The refugees** include a dozen bargemen and fishers, any of whom can haul on a rope.
-- **What the heroes get.** Strong backs on the gate's rope.
+- **What the Heroes Get.** Strong backs on the gate's rope.
 - **If the water takes it** (the ale house floods): the crowd scatters upslope and cannot be collected. Add 2 to the DC to haul the gate.
 :::
 @@|
@@ -322,7 +322,7 @@ The common room is full to the walls: wet, frightened, and loud. In the middle o
 | Win over a frightened, angry crowd | Brain DC 16 |
 | Lead them to the weir | Brawn DC 12 (the road is dark) |
 
-**Ways through.**
+**Ways Through.**
 
 - **Sit with the frightened** and earn Edda's whole room.
 - **Offer** gold from the Reeve for every hand that hauls.
@@ -343,9 +343,9 @@ The sky goes gray at the edge. The river is a hand's width from the walkway. Eve
 :::steward
 Closing the gate takes three jobs. Give every hero one.
 
-- **Ease the load.** The cellar valve is open (Pip), or the Reeve's crew drops the stop-boards from the weir shed by hand.
-- **Free the lug.** Hild's jack and chain, and Osric's hands, which know where to strike.
-- **Haul the gate down.** Edda's crowd on the rope, and Kit's cable from the far bank.
+- **Ease the Load.** The cellar valve is open (Pip), or the Reeve's crew drops the stop-boards from the weir shed by hand.
+- **Free the Lug.** Hild's jack and chain, and Osric's hands, which know where to strike.
+- **Haul the Gate Down.** Edda's crowd on the rope, and Kit's cable from the far bank.
 :::
 @@|
 **Ranges.**
@@ -361,9 +361,9 @@ Each help a hero brings gives advantage on one roll. If Osric stands with the he
 A failed roll costs a turn, not the town.
 @@end
 
-**If they close it.** The weir holds, the river spills across the marsh, and the low town sleeps wet but dry. If they brought Osric, the lug is mended by noon, and he asks to recast the gate for free.
+**If They Close It.** The weir holds, the river spills across the marsh, and the low town sleeps wet but dry. If they brought Osric, the lug is mended by noon, and he asks to recast the gate for free.
 
-**If they do not.** The gate is out of time. Maren opens the dyke and the marsh farms flood. Tollbrook survives, and she will remember who stood on the weir.
+**If They Do Not.** The gate is out of time. Maren opens the dyke and the marsh farms flood. Tollbrook survives, and she will remember who stood on the weir.
 
 <div style="break-before:page"></div>
 
@@ -375,7 +375,7 @@ A failed roll costs a turn, not the town.
 | Opportunists (two at the cellar) | 4 to 6 | 1d4 | Back off if shamed or paid |
 | The creditor's friends (sabotage option) | 6 to 10 | 1d6 | Run when it looks lost |
 
-**Hazards, in case the players ask.**
+**Hazards, in Case the Players Ask.**
 
 | Hazard | Range |
 | --- | --- |
@@ -385,7 +385,7 @@ A failed roll costs a turn, not the town.
 @@|
 [[ART|Dawn over Tollbrook|A low river town at sunrise, wet roofs and mud streets, a stone weir with a closed gate in the background, townsfolk wading out to see, wide banner.]]
 
-**What the water takes.**
+**What the Water Takes.**
 
 | Place | If the water takes it |
 | --- | --- |
@@ -399,7 +399,7 @@ A failed roll costs a turn, not the town.
 
 :::steward Loose Ends
 - **Osric.** He confesses to the Reeve or not. A forgiving town may lend him the money to recast.
-- **The lug.** Someone has to say what really happened, and Hild's word carries.
-- **Kit's cable.** Replaced, if the heroes were kind to him. Otherwise he works for a month to buy it.
-- **The dyke.** If it was opened, the marsh farms owe the heroes nothing. They owe the Reeve a lot.
+- **The Lug.** Someone has to say what really happened, and Hild's word carries.
+- **Kit's Cable.** Replaced, if the heroes were kind to him. Otherwise he works for a month to buy it.
+- **The Dyke.** If it was opened, the marsh farms owe the heroes nothing. They owe the Reeve a lot.
 :::

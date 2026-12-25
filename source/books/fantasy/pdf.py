@@ -7,10 +7,10 @@ from playwright.sync_api import sync_playwright
 import sys
 import json
 REV=lambda t:(lambda d:f'Revised {d}' if d else '')(json.loads(os.environ.get('BNB_REVISED','{}')).get(t,''))
-FOOT=lambda t:f"""<div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px 'IM Fell English SC';letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span><span>Brain &amp; Brawn &nbsp;|&nbsp; {t} &nbsp;|&nbsp; {REV(t)} &nbsp; ©2026 itschefff.ltd</span></div>"""
+FOOT=lambda t:f"""<div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px 'Special Elite';letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span><span>Brain &amp; Brawn &nbsp;|&nbsp; {t} &nbsp;|&nbsp; {REV(t)} &nbsp; ©2026 itschefff.ltd</span></div>"""
 import base64
-f=base64.b64encode(open(os.path.join(FONTS,'fell.woff2'),'rb').read()).decode()
-def foot(t): return f"<style>@font-face{{font-family:'IM Fell English SC';src:url(data:font/woff2;base64,{f})}}</style>"+FOOT(t)
+f=base64.b64encode(open(os.path.join(FONTS,'elite.woff2'),'rb').read()).decode()
+def foot(t): return f"<style>@font-face{{font-family:'Special Elite';src:url(data:font/woff2;base64,{f})}}</style>"+FOOT(t)
 FIX="""()=>{
 function lastPct(e){const r=document.createRange();r.selectNodeContents(e);const rs=[...r.getClientRects()].filter(x=>x.width>1);const L={};rs.forEach(x=>{const k=Math.round(x.top/4);L[k]=L[k]||{l:1e9,r:0};L[k].l=Math.min(L[k].l,x.left);L[k].r=Math.max(L[k].r,x.right)});const ks=Object.keys(L).map(Number).sort((a,b)=>a-b);if(ks.length<2)return 1;const full=Math.max(...ks.map(k=>L[k].r-L[k].l));return (L[ks[ks.length-1]].r-L[ks[ks.length-1]].l)/full}
 let n=0;for(const e of document.querySelectorAll('p,li')){if(e.closest('table'))continue;if(lastPct(e)>=0.25)continue;
