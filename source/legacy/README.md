@@ -10,7 +10,6 @@ Imported Dec 13, 2026 from the build archive on the author's drive
 - `workspace/`: every script from that archive. Paths are hard-coded to `/home/claude/bnb`.
   Still the only source for:
   - the character creator (`character-creator/`): `app/template.html` + `app/build_char*.py`, `build_app*.py`
-  - the creator kit sample module (`pdfs/Brain-and-Brawn-Creator-Kit-Sample-Module.pdf`): `kit/`, `module/`
 
   These have not been re-verified against the published files. The published files in
   the repo are authoritative until each pipeline is moved into `source/` and checked.
