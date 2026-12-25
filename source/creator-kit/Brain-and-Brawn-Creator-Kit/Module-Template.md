@@ -1,9 +1,9 @@
 ---
 title: Your Module Title
-setting: Fantasy
-module: 1
-tier: New Players
-tagline: A starter adventure for 3-5 players, played over one or two sessions
+setting: Your Setting
+module: #
+tier: Player Tier
+tagline: Your one-line description or story hook goes here
 cover: art/cover.png
 credit: (c) 2026 Your Name
 ---
@@ -12,6 +12,8 @@ credit: (c) 2026 Your Name
 HOW THIS FILE WORKS
 Anything inside an HTML comment like this one is a note to you and never prints.
 Replace the sample text and delete any piece you do not need.
+In the header above, fill in your own setting (Fantasy, Western, Sci-Fi ...), module number,
+tier (New, Experienced, Advanced or Veteran Players) and tagline (a one-line description or hook).
 Start each area on a new page with the page-break line shown below.
 See README.md for the list of pieces and Style-Guide.md for the rules.
 -->
@@ -158,7 +160,7 @@ Two or three sentences to read aloud on entry.
 | Thing | Range | Use the high end when |
 | --- | --- | --- |
 | A foe | 4 to 6 Brawn, a strike of 1d4 to 1d6 | the hero is in the open |
-| A hazard | no roll; Brawn DC 8 if dark or rushed | a hero is hurt or carrying a load |
+| A hazard | no roll; Brawn DC 12 if dark or rushed | a hero is hurt or carrying a load |
 | Cost or toll | 9 for the passage | always |
 
 **Ways through.**
@@ -202,7 +204,7 @@ A short paragraph on how the module ends and who the heroes meet when it does.
 | want a short ending | an option | a climb that closes the loop |
 | want a mystery | an option | a hunt for who made the set |
 
-**Reward boons.** A boon always lives in an item: the hero pays its Cost in Brain (*) or Brawn (†) points, and a single-use item also spends a charge. Knacks can be granted too. Give a short table of six and remind the Steward they can always invent their own.
+**Reward boons.** A boon always lives in an item. The hero pays its Cost in Brain (*) or Brawn (†) points and the boon works, with no roll to hit; a single-use item also spends a charge. Knacks can be granted too. Give a short table of six and remind the Steward they can always invent their own.
 
 | d6 | Reward |
 | --- | --- |

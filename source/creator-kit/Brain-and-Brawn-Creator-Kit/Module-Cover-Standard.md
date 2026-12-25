@@ -10,7 +10,7 @@ Brain & Brawn        [Setting] · Module [N]        [Player tier]
 
                         (cover art)
 
-      A starter adventure for 3-5 players, played over one or two sessions
+      Your one-line description or story hook goes here
 
                                         (c) 2026 Your Name
 ```
@@ -24,7 +24,7 @@ Brain & Brawn        [Setting] · Module [N]        [Player tier]
 | Top right | **Player tier**: how well the players know the game, not character level. |
 | Title banner | The module title, in Trade Winds. Long titles shrink to fit between the diamonds. |
 | Art | Square, black-and-white ink, white background. |
-| Tagline | One line: what it is, how many players, how many sessions. About 70 characters. |
+| Tagline | One line: a description or story hook. About 70 characters. |
 | Revised | Not on the cover. **Revised [Mon. D, YYYY]** is in the footer of every inside page, set automatically on every build. |
 | Credit | The copyright line, bottom right. |
 

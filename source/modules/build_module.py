@@ -8,6 +8,7 @@ Writes: <Setting>-Module-<N>-<Title>.pdf next to your .md file.
         The footer date ("Revised ...") is stamped automatically (see _revised, file .revised)
         and file: (output file name); label: (footer text instead of "Module N: Title")
         and nocover: true (a short handout with no cover page).
+        placeholders: kit (art placeholders worded like the Creator Kit renderer's).
         Flowing two-column text goes between @@cols and @@endcols.
 """
 import re, sys, os, datetime, markdown, pypdf
@@ -50,7 +51,7 @@ def art(label, prompt, size=''):
     if os.path.exists(p):
         return f'<div class="artimg {size}"><img src="file://{p}"></div>'
     return (f'<div class="ph artslot"><span class="lb">Art: {label}</span>'
-            f'<span class="pr"><b>GPT prompt:</b> {prompt} {STYLE}</span></div>')
+            f'<span class="pr"><b>{"Art brief" if T("placeholders") == "kit" else "GPT prompt"}:</b> {prompt} {STYLE}</span></div>')
 
 def npc(t):
     lines = t.strip().split('\n'); head = lines[0]
@@ -136,6 +137,7 @@ if os.path.exists(THEME):   # a setting's own fonts (theme-<setting>.css), appen
 cover_art = T('cover', 'art/cover.png')
 cover_art_abs = os.path.join(WORK, cover_art)
 art_html = (f'<div class="ph art cva"><img src="file://{cover_art_abs}"></div>' if os.path.exists(cover_art_abs)
+            else '<div class="ph art cva">Cover art goes here</div>' if T('placeholders') == 'kit'   # the Creator Kit sample shows the kit renderer's look
             else f'<div class="cva" style="padding:20pt;display:flex"><span>Art: Cover (2250 x 2250 px, art/cover.png)</span><span style="text-transform:none;letter-spacing:0;font:400 8pt/1.4 \'Special Elite\';margin-top:8pt;max-width:75%">GPT prompt: {T("coverprompt")} {STYLE} Exact size 2250 x 2250 px, square.</span></div>')
 cover = (f'<div class="cv"><div style="display:flex;justify-content:space-between;align-items:baseline;margin:0 0 8pt;'
          f"font:400 14pt 'Special Elite',monospace;letter-spacing:.02em;white-space:nowrap;color:#fff\">"
