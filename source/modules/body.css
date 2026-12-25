@@ -103,4 +103,4 @@ p:has(>strong:only-child),p:has(+table),p:has(+ul),p:has(+.npcs),h3{break-after:
 
 .artslot{height:2.5in!important}
 .vig{break-inside:avoid;width:100%;margin:4pt 0 2pt;padding:1pt 0 1pt 8pt;border-left:1.6pt solid #000}.vig p{margin:0;font:italic 400 8.8pt/1.35 'Special Elite',monospace}
-.vp{margin:0 0 8pt;font:400 7.4pt 'Special Elite',monospace;letter-spacing:.06em;text-transform:uppercase}
+.vp{margin:3pt 0 8pt;font:400 8.6pt/1.3 'Special Elite',monospace}
