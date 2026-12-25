@@ -7,7 +7,7 @@ edit here, rebuild, commit the source and the rebuilt PDFs together, open a PR.
 | --- | --- | --- |
 | `books/<setting>/` | Rules (`rules.html`), Players Reference (`qr.html`), Stewards Reference (`ref.html`), cover (`cover.html`) and `art/` for each setting | `pdfs/Brain-and-Brawn-<Setting>-{Rules,Players-Reference,Stewards-Reference}.pdf` |
 | `modules/<module>/` | One markdown file per module plus its `art/` | `pdfs/Brain-and-Brawn-<Setting>-Module-*.pdf` |
-| `character-sheets/<setting>/` | The two-page character sheet + quick reference as self-contained HTML (Fantasy only so far) | `pdfs/Brain-and-Brawn-Fantasy-Character-Sheet.pdf` |
+| `character-sheets/<setting>/` | The two-page character sheet + quick reference as self-contained HTML (all five settings) | `pdfs/Brain-and-Brawn-Fantasy-Character-Sheet.pdf` |
 | `creator-kit/` | The Creator Kit docs, pieces and module renderer | `pdfs/Brain-and-Brawn-Creator-Kit.zip` (zip it up by hand; not yet scripted). The sample module PDF `pdfs/Brain-and-Brawn-Creator-Kit-Sample-Module.pdf` builds from `modules/creator-kit-sample/` |
 | `art-briefs/` | Art briefs and aspect ratios | (reference only) |
 | `legacy/` | The old build workspace (rules XML exports, generators, character sheet and character creator scripts) | Not yet wired up; see `legacy/README.md` |
@@ -18,7 +18,7 @@ edit here, rebuild, commit the source and the rebuilt PDFs together, open a PR.
 pip install pypdf playwright pillow markdown
 python3 source/books/build_books.py            # all five settings, or e.g. `fantasy`
 python3 source/modules/build_modules.py         # all modules, or e.g. `fantasy-3-by-lamp-light`
-python3 source/character-sheets/build_sheets.py # Fantasy character sheet
+python3 source/character-sheets/build_sheets.py [setting] # character sheets (all five by default)
 ```
 
 If Playwright can't find its own Chromium, set `BNB_CHROMIUM=/path/to/chromium`.
@@ -45,6 +45,7 @@ Commit the stamp file with the PDF. A document with no stamp yet starts at the d
 
 - Modules (including the gazetteer and handouts): stamp file `<module>/.revised`; inputs are the module `.md` (any old `revised:` line is ignored), its `art/`, `body.css`, `cover.css`, `typeset.py`.
 - Books, all five settings: stamp file `books/<setting>/.revised`, one entry each for Rules (`rules.html`, `cover.html`), Players Reference (`qr.html`) and Stewards Reference (`ref.html`), plus the art each page uses, `pdf.py` and `typeset.py`. Each setting's `pdf.py` footer reads `BNB_REVISED`.
+- Character sheets, all five settings: stamp file `character-sheets/<setting>/.revised`; input is `sheet.html`. `build_sheets.py` adds `Revised <date>` to both footer lines.
 - Creator Kit renderer: stamps the build day in the footer (no stamp file; kit users build their own).
 - Not built from `source/` yet, so no date: the character creator. (The Creator Kit sample module PDF is `modules/creator-kit-sample/`; its `sample.md` body must match the kit's `Module-Template.md`, and the build stops if it doesn't.)
 
