@@ -1,0 +1,12 @@
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#fff;color-scheme:dark;font:400 18px/1.5 'Special Elite',monospace}
+main{max-width:520px;margin:0 auto;padding:32px 18px}
+h1{font:400 34px/1.15 'Trade Winds',serif;text-transform:lowercase;text-align:center;text-wrap:balance;border-bottom:2px solid #fff;padding-bottom:14px}
+p{text-wrap:pretty}
+.count{font:400 13px 'IM Fell English SC',serif;text-transform:uppercase;letter-spacing:.1em;color:#aaa;text-align:center}
+input,textarea{width:100%;background:#000;color:#fff;border:2px solid #fff;border-radius:0;font:inherit;padding:12px;margin-bottom:12px}
+textarea{font:400 15px/1.4 'Special Elite',monospace;text-transform:none;letter-spacing:0;word-break:break-all;resize:none}
+label{display:block;font:400 14px 'IM Fell English SC',serif;text-transform:uppercase;letter-spacing:.08em}
+button,.button{display:block;width:100%;text-align:center;text-decoration:none;background:#fff;color:#000;border:2px solid #fff;border-radius:0;font:400 19px 'IM Fell English SC',serif;text-transform:uppercase;letter-spacing:.06em;padding:13px;margin-bottom:10px;cursor:pointer}
+.alt{background:#000;color:#fff}
+.error{border:3px dashed #fff;padding:10px}

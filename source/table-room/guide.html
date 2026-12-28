@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Table Room Setup Guide</title>
+<meta name="claude:search" content="A step by step guide for putting the Brain & Brawn online game table on DreamHost shared hosting, one small step per screen.">
+<style>
+/*FONTS*/
+/*STYLE*/
+.nav{display:grid;grid-template-columns:1fr 2fr;gap:10px;margin-top:22px}
+.say{border:2px solid #fff;padding:10px 12px;margin:12px 0;overflow-wrap:anywhere}
+a{color:#fff}
+</style>
+</head>
+<body>
+<main id="m"></main>
+<script>
+"use strict";
+var KEY="bnb-guide-v1",at=0,addr="table.yourdomain.com",ownDns="";
+try{var s=JSON.parse(localStorage.getItem(KEY))||{};at=s.at||0;addr=s.addr||addr;ownDns=s.ownDns||"";}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({at:at,addr:addr,ownDns:ownDns}));}catch(e){}}
+function parts(){var a=addr.split(".");return a.length>2?{sub:a[0],domain:a.slice(1).join(".")}:{sub:"@",domain:addr};}
+function h(tag,attrs){var e=document.createElement(tag);for(var k in attrs||{}){if(k==="on")for(var v in attrs[k])e.addEventListener(v,attrs[k][v]);else if(k==="value")e.value=attrs[k];else e.setAttribute(k,attrs[k]);}
+  for(var i=2;i<arguments.length;i++)if(arguments[i]!=null)e.append(arguments[i]);return e;}
+function tie(t){return String(t).replace(/(\S) +(\S{1,14})$/,"$1\u00a0$2");}
+function p(t){return h("p",{},tie(t));}
+function say(t){return h("div",{class:"say"},t);}
+function help(url){return h("p",{},h("a",{href:url,target:"_blank",rel:"noopener"},"DreamHost’s own\u00a0help"));}
+var D="https://help.dreamhost.com/hc/en-us/articles/";
+function steps(){
+  var x=parts(),db="mysql."+x.domain;
+  var list=[
+    ["before you start",function(){return[p("You need a computer, a DreamHost account with shared hosting, a domain name, and the file table-room-upload.zip."),p("The steps take about 20 minutes. New addresses can then take a few hours to start working.")];}],
+    ["pick your address",function(){var i=h("input",{value:addr,autocapitalize:"none",spellcheck:"false","aria-label":"Your address",on:{input:function(){addr=this.value.trim().toLowerCase().replace(/^https?:\/\//,"").replace(/\/.*$/,"").replace(/[^a-z0-9.\-]/g,"")||"table.yourdomain.com";save();}}});
+      return[p("Where should the table live? A word in front of your domain works well, such as table.yourdomain.com."),i,p("The next steps will use what you type.")];}],
+    ["sign in",function(){return[p("Sign in to the DreamHost panel."),h("p",{},h("a",{href:"https://panel.dreamhost.com",target:"_blank",rel:"noopener"},"panel.dreamhost.com"))];}],
+    ["add the website",function(){return[p("Open Websites, then Manage Websites. Add a new website with this address:"),say(addr),p("If it asks for a PHP version, choose 8.1 or newer."),help(D+"215457827-Adding-a-subdomain")];}],
+    ["open mysql",function(){return[p("In the panel, open the MySQL Databases page and scroll to the bottom."),help(D+"221691727-Creating-a-MySQL-database")];}],
+    ["name the database",function(){return[p("In Database Name, type a name using only letters, numbers and underscores. It must be one nobody else at DreamHost has used."),p("Write it down.")];}],
+    ["database address",function(){return[p("Under hostname, pick one you already have, or make a new one like this:"),say(db),p("Write it down.")];}],
+    ["name the user",function(){return[p("In New Username, type a user name."),p("Write it down.")];}],
+    ["make a password",function(){return[p("Type a new password in both password boxes. Use one you do not use anywhere else."),p("Write it down and keep it. It is also how you recover lost invite links.")];}],
+    ["create it",function(){return[p("Click Add new database now!")];}],
+    ["where is your dns?",function(){
+      function pick(v,label){return h("button",{class:ownDns===v?"":"alt",type:"button",on:{click:function(){ownDns=v;at++;save();draw();}}},label);}
+      return[p("Is the domain’s DNS at DreamHost? If you bought the domain at DreamHost and changed nothing, it is."),pick("dreamhost","Yes, at DreamHost"),pick("other","No, somewhere else"),p("Not sure? Ask where you bought the domain.")];},"choice"]
+  ];
+  if(ownDns==="other")list.push(
+    ["point the website",function(){return[p("In the DreamHost panel, find the IP address of your new website. It is four numbers with dots."),p("Where your DNS lives, add an A record:"),say("Name: "+x.sub),say("Value: that IP address"),p("Change nothing else there."),help(D+"360035516812-Adding-custom-DNS-records")];}],
+    ["point the database",function(){return[p("In the DreamHost panel, find the IP address of "+db+"."),p("Add a second A record:"),say("Name: mysql"),say("Value: that IP address"),help(D+"215730267-Access-a-database-before-pointing-DNS-to-DreamHost")];}]);
+  list.push(
+    ["make it secure",function(){return[p("In the panel, add the free Let’s Encrypt certificate to this address:"),say(addr),help(D+"216539548")];}],
+    ["open the files",function(){return[p("Open Manage Websites and click Manage on your new website. Click the Content tab, then File Manager."),help(D+"360003490852-Using-the-website-file-manager-in-the-panel")];}],
+    ["upload",function(){return[p("Open the folder with your website’s name. Click the Upload icon at the bottom left and choose Upload Zip."),p("Pick table-room-upload.zip, then click Upload and Unzip.")];}],
+    ["finish on your site",function(){return[p("Open this address. The site asks four questions about your database, then gives you your invite links."),h("p",{},h("a",{href:"https://"+addr+"/setup.php",target:"_blank",rel:"noopener"},addr+"/setup.php")),p("If the page does not load, wait an hour and try again.")];}]);
+  return list;
+}
+function draw(){
+  var list=steps();at=Math.max(0,Math.min(at,list.length-1));
+  var s=list[at],m=document.getElementById("m");
+  var back=h("button",{class:"alt",type:"button",on:{click:function(){at--;save();draw();}}},"Back");
+  if(!at)back.style.visibility="hidden";
+  var last=at===list.length-1;
+  var next=h("button",{type:"button",on:{click:function(){at=last?0:at+1;save();draw();}}},last?"Start over":"Done, next");
+  if(s[2])next.style.visibility="hidden";
+  m.replaceChildren.apply(m,[h("div",{class:"count"},"Step "+(at+1)+" of "+list.length),h("h1",{},s[0])].concat(s[1](),h("div",{class:"nav"},back,next)));
+  window.scrollTo(0,0);
+}
+draw();
+</script>
+</body>
+</html>
