@@ -1,12 +1,10 @@
-# Table room (prototype)
+# Table room
 
-A clickable mock of a web table for remote play. No server: sample data, kept in one browser.
+A web table for remote play: chat as your character, shared dice, live sheets and a Steward view.
 It is not part of the public website (`pages.yml` leaves out `source/`).
 
-Build: `python3 source/table-room/build.py out.html`
+- `table.html` is the page. `live.js` connects it to the server. `server/` is the PHP and MySQL server.
+- Demo (sample data, one browser): `python3 source/table-room/build.py out.html`
+- Real table: `python3 source/table-room/build.py --live folder`, then follow [SETUP.md](SETUP.md).
 
-In: chat as your character, Player and Steward views, d20 / advantage / disadvantage,
-damage per equipped weapon, free dice, public and private Steward rolls, editable sheets,
-Character Creator import, one-tap Steward grants and milestone refill.
-
-Out of v1: maps, inventory rule checks, automatic boon costs, real multiplayer (Supabase later).
+Out of v1: maps, inventory rule checks, automatic boon costs.

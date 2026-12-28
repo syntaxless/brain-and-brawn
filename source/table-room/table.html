@@ -191,6 +191,19 @@ var toastT;
 function toast(t){var e=document.getElementById("toast");e.textContent=tie(t);e.hidden=false;clearTimeout(toastT);toastT=setTimeout(function(){e.hidden=true;},2600);}
 var main=document.getElementById("main"),comp=document.getElementById("composer");
 
+/* hooks that server mode (live.js) replaces */
+function force(){}
+function heroTools(){return null;}
+function footer(){
+  var armed=false;
+  var reset=btn("Reset sample table",function(){
+    if(!armed){armed=true;reset.textContent="Tap again to erase";return;}
+    try{localStorage.removeItem(KEY);}catch(e){}
+    S=sample();open={};draw();
+  });
+  return h("div",{class:"line"},reset);
+}
+
 /* ---------- chat and dice ---------- */
 function post(m){m.at=now();S.log.push(m);save();if(S.tab==="table"){drawLog(true);}}
 function note(t,priv){post({k:"sys",t:t,priv:!!priv});}
@@ -373,7 +386,7 @@ function sheet(p){
       return h("div",{class:"item"},h("div",{class:"row"},h("div",{class:"w90"},k),h("div",{class:"grow"},field(e,"t",null,{aria:"Quirk or scar",after:drawStats}))),
         h("div",{class:"row",style:"justify-content:space-between;margin:0"},h("label",{class:"check"},c,"Treated"),btn("×",function(){p.sq.splice(i,1);save();drawSheet();},"x")));
     }),
-    btn("Add quirk or scar",function(){p.sq.push({k:"scar",t:"",x:false});save();drawSheet();}));
+    btn("Add quirk or scar",function(){p.sq.push({id:uid(),k:"scar",t:"",x:false});save();drawSheet();}));
 
   var notes=h("textarea",{rows:"3","aria-label":"Notes",maxlength:"2000",value:p.notes});
   notes.addEventListener("input",function(){p.notes=notes.value;save();});
@@ -401,7 +414,7 @@ function fromCreator(p,o){
   var pk=Array.isArray(o.pack)?o.pack:[],size=Math.min(26,6+Math.max(0,num(o.extraPack)));
   p.pack=[];for(var i=0;i<size;i++)p.pack.push(s(pk[i]));
   p.knacks=[0,1,2].map(function(i){return s((o.knacks||[])[i]);});
-  p.sq=(Array.isArray(o.sq)?o.sq:[]).filter(function(e){return e&&e.t;}).map(function(e){return{k:e.k==="quirk"?"quirk":"scar",t:s(e.t),x:!!e.x};});
+  p.sq=(Array.isArray(o.sq)?o.sq:[]).filter(function(e){return e&&e.t;}).map(function(e){return{id:uid(),k:e.k==="quirk"?"quirk":"scar",t:s(e.t),x:!!e.x};});
   p.weapons=[];
   [["rhand","r"],["lhand","l"]].forEach(function(x){
     var n=s(((o.slots||{})[x[0]]||{}).n),die=s((((o.atk||{})[x[1]])||{}).dmg).replace(/\s/g,"").toLowerCase();
@@ -461,7 +474,7 @@ function party(){
   S.heroes.forEach(function(p){
     var amt=h("input",{type:"text",inputmode:"numeric",value:"10","aria-label":"Wealth amount"});
     function wealth(sign){var n=Math.abs(num(amt.value));if(!n)return;p.wealth+=sign*n;note("Steward "+(sign>0?"gave ":"took ")+n+" Wealth "+(sign>0?"to ":"from ")+p.name+".");save();drawSheet();toast(p.name+" now has "+p.wealth+".");}
-    function restore(list){list.forEach(function(s){p.cur[s]=null;});note("Steward restored "+p.name+"’s "+(list.length>1?"Brain and Brawn":list[0]==="brain"?"Brain":"Brawn")+".");save();drawSheet();toast("Restored.");}
+    function restore(list){list.forEach(function(s){p.cur[s]=null;force(p,["cur",s]);});note("Steward restored "+p.name+"’s "+(list.length>1?"Brain and Brawn":list[0]==="brain"?"Brain":"Brawn")+".");save();drawSheet();toast("Restored.");}
     function granted(what){note("Steward gave "+p.name+": "+what+".");toast("Given to "+p.name+".");drawSheet();}
     var sect=card(p.name||"Unnamed",
       h("div",{class:"g3"},
@@ -472,20 +485,15 @@ function party(){
       h("div",{class:"row"},h("div",{class:"grow"},amt),btn("Give",function(){wealth(1);}),btn("Take",function(){wealth(-1);})),
       addWeaponForm(p,granted),
       addBoonForm(p,granted),
-      h("div",{class:"line",style:"margin:6px 0 0"},btn(open[p.id]?"Close sheet":"Open full sheet",function(){open[p.id]=!open[p.id];drawSheet();},open[p.id]?"on":"")));
+      h("div",{class:"line",style:"margin:6px 0 0"},btn(open[p.id]?"Close sheet":"Open full sheet",function(){open[p.id]=!open[p.id];drawSheet();},open[p.id]?"on":"")),
+      heroTools(p));
     out.push(sect);
     if(open[p.id]){
       out.push.apply(out,sheet(p));
       out.push(h("div",{class:"line"},btn("Close "+(p.name||"this")+"’s sheet",function(){open[p.id]=false;drawSheet();})));
     }
   });
-  var armed=false;
-  var reset=btn("Reset sample table",function(){
-    if(!armed){armed=true;reset.textContent="Tap again to erase";return;}
-    try{localStorage.removeItem(KEY);}catch(e){}
-    S=sample();open={};draw();
-  });
-  out.push(h("div",{class:"line"},reset));
+  out.push(footer());
   return out;
 }
 function drawSheet(){
@@ -515,7 +523,7 @@ document.getElementById("tabSheet").addEventListener("click",function(){S.tab="s
 /* follow the visible area when the iPhone keyboard opens */
 if(window.visualViewport){var fit=function(){var a=document.getElementById("app"),v=window.visualViewport;a.style.height=v.height+"px";a.style.top=v.offsetTop+"px";};window.visualViewport.addEventListener("resize",fit);window.visualViewport.addEventListener("scroll",fit);}
 window.claude&&window.claude.hot&&window.claude.hot.snapshot&&window.claude.hot.snapshot(function(){return S;});
-if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(boot);else boot(window.claude&&window.claude.hot&&window.claude.hot.data);
+if(window.claude&&window.claude.hot&&window.claude.hot.ready&&!window.LIVE)window.claude.hot.ready(boot);else if(!window.LIVE)boot(window.claude&&window.claude.hot&&window.claude.hot.data);
 </script>
 </body>
 </html>
