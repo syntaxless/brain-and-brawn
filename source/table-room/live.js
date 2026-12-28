@@ -17,6 +17,7 @@ function call(body){
 }
 function failed(e){
   if(e.status===401){stop();gate(e.message);return;}
+  if(e.status===503){stop();location.href="setup.php";return;}
   toast(e.status?e.message:"No connection. Trying again.");
 }
 function send(body){
@@ -180,11 +181,11 @@ function copyRow(label,url){
 }
 function gate(why){
   role="";
-  var pass=h("input",{type:"password",autocomplete:"current-password","aria-label":"Setup password"});
+  var pass=h("input",{type:"password",autocomplete:"off","aria-label":"Database password"});
   screen(card("join the table",h("p",{},tie(why||"Open the invite link your Steward sent you."))),
-    card("steward setup",h("p",{class:"muted"},tie("Makes new invite links. Old links stop working, and characters and chat stay.")),
-      h("div",{class:"row"},h("div",{class:"grow"},lab("Setup password",pass)),btn("Make links",function(){
-        call({do:"setup",password:pass.value}).then(function(j){
+    card("lost your links?",h("p",{class:"muted"},tie("Type the database password to make new links. Old links stop working, and characters and chat stay.")),
+      h("div",{class:"row"},h("div",{class:"grow"},lab("Database password",pass)),btn("Make new links",function(){
+        call({do:"links",password:pass.value}).then(function(j){
           screen(card("your links",h("p",{},tie("Save both now. The Steward link is not shown again.")),
             copyRow("Players",link(j.player)),copyRow("Steward (only you)",link(j.steward)),
             h("div",{class:"line"},btn("Open as Steward",function(){location.hash="join="+j.steward;},"solid"))));
@@ -212,7 +213,9 @@ function begin(){
   else{try{localStorage.setItem(PREF+"-key",key);}catch(e){}}
   S={heroes:[],view:pref.view||"",tab:pref.tab||"table",mod:pref.mod||"brain",crit:false,priv:!!pref.priv,smod:0,draft:pref.draft||"",log:[]};
   role="";rev=0;lastMsg=0;shadow={};incoming={};ids=null;
-  if(key){start();}else{stop();gate();}
+  if(key){start();}else{stop();gate();
+    /* a fresh upload has nothing to join yet */
+    call({do:"sync"}).catch(function(e){if(e.status===503)location.href="setup.php";});}
 }
 window.addEventListener("hashchange",begin);
 document.addEventListener("visibilitychange",function(){if(document.hidden)flush();else sync();});

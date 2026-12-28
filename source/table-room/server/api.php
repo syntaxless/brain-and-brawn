@@ -87,25 +87,6 @@ function change(array &$node, array $path, string $op, mixed $v): void {
     elseif ($op === 'add' && is_array($node[$key])) $node[$key][] = $v;
 }
 
-function db(array $c): PDO {
-    $pdo = new PDO("mysql:host={$c['db_host']};dbname={$c['db_name']};charset=utf8mb4", $c['db_user'], $c['db_pass'], [
-        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-        PDO::ATTR_EMULATE_PREPARES => false,
-    ]);
-    return $pdo;
-}
-function run(PDO $db, string $sql, array $args = []): PDOStatement {
-    $st = $db->prepare($sql);
-    $st->execute($args);
-    return $st;
-}
-function install(PDO $db): void {
-    $end = 'ENGINE=InnoDB DEFAULT CHARSET=utf8mb4';
-    $db->exec("CREATE TABLE IF NOT EXISTS bnb_table (id TINYINT PRIMARY KEY, rev BIGINT NOT NULL, player_key CHAR(32) NOT NULL, steward_hash CHAR(64) NOT NULL) $end");
-    $db->exec("CREATE TABLE IF NOT EXISTS bnb_hero (id VARCHAR(24) PRIMARY KEY, rev BIGINT NOT NULL, data MEDIUMTEXT NOT NULL) $end");
-    $db->exec("CREATE TABLE IF NOT EXISTS bnb_msg (id BIGINT AUTO_INCREMENT PRIMARY KEY, private TINYINT NOT NULL, data TEXT NOT NULL) $end");
-}
 // Taking the next revision locks the table row, so writes happen one at a time.
 function bump(PDO $db): int {
     run($db, 'UPDATE bnb_table SET rev = rev + 1 WHERE id = 1');
@@ -168,18 +149,11 @@ function roll(PDO $db, array $in, bool $steward, string $by): array {
 
 function handle(PDO $db, array $config, array $in): array {
     $do = $in['do'] ?? '';
-    if ($do === 'setup') {
-        $want = (string)($config['setup_password'] ?? '');
-        if (strlen($want) < 12) refuse('Set a setup_password of 12 or more characters in config.php.', 403);
-        if (!hash_equals($want, str($in['password'] ?? ''))) { sleep(1); refuse('Wrong setup password.', 403); }
+    // Lost links: the database password, from the hosting panel, proves who is asking.
+    if ($do === 'links') {
+        if (!hash_equals((string)$config['db_pass'], str($in['password'] ?? ''))) { sleep(2); refuse('That is not the database password.', 403); }
         install($db);
-        $player = bin2hex(random_bytes(16));
-        $steward = bin2hex(random_bytes(16));
-        // New links replace old ones. Characters and chat stay.
-        run($db, 'INSERT INTO bnb_table (id, rev, player_key, steward_hash) VALUES (1, 1, ?, ?)
-                  ON DUPLICATE KEY UPDATE rev = rev + 1, player_key = VALUES(player_key), steward_hash = VALUES(steward_hash)',
-            [$player, hash('sha256', $steward)]);
-        return ['player' => $player, 'steward' => $steward];
+        return new_links($db);
     }
 
     $db->beginTransaction();
@@ -270,7 +244,8 @@ try {
     $raw = file_get_contents('php://input', false, null, 0, 600000);
     $in = json_decode((string)$raw, true, 12);
     if (!is_array($in)) refuse('Bad request.');
-    if (!is_file(__DIR__ . '/config.php')) refuse('The server has no config.php yet.', 500);
+    if (!is_file(__DIR__ . '/config.php')) refuse('setup', 503);
+    require __DIR__ . '/lib.php';
     $config = require __DIR__ . '/config.php';
     $db = db($config);
     $out = handle($db, $config, $in);
