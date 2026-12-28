@@ -1,6 +1,6 @@
 /* Server mode. The demo build leaves this file out; --live adds it after the page script. */
 (function(){
-var API="api.php",PREF="bnb-table-live-v1";
+var API="api.php",PREF="bnb-table-live-v1",prefs=PREF;
 var key="",role="",playerKey="",rev=0,lastMsg=0,shadow={},incoming={},ids=null,pending=0,chain=Promise.resolve(),offline=false,timer=null,sig="";
 var LISTS={weapons:1,items:1,sq:1},COUNTERS={wealth:1,now:1};
 function copy(x){return JSON.parse(JSON.stringify(x));}
@@ -8,8 +8,10 @@ function same(a,b){return JSON.stringify(a)===JSON.stringify(b);}
 
 /* one request at a time, so changes reach the server in the order they were made */
 function call(body){
+  /* fixed now, so a queued change can never land on a table opened later */
+  var data=JSON.stringify(Object.assign({key:key},body));
   var run=chain.then(function(){
-    return fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({key:key},body))})
+    return fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:data})
       .then(function(r){return r.json().then(function(j){if(!r.ok){var e=new Error(j.error||"The server refused.");e.status=r.status;throw e;}return j;});});
   });
   chain=run.catch(function(){});
@@ -91,10 +93,12 @@ var syncing=false;
 function sync(){
   if(syncing||!key)return Promise.resolve();
   syncing=true;
-  var asked=rev;
+  var asked=rev,at=key;
   return call({do:"sync",rev:rev,msg:lastMsg}).then(function(j){
     syncing=false;offline=false;
+    if(at!==key){sync();return;}
     var first=!role;role=j.role;if(j.playerKey)playerKey=j.playerKey;
+    document.querySelector("header h1").textContent=j.name;document.title=j.name;
     if(rev!==asked)return;
     rev=j.rev;
     if(j.heroes){ids=j.ids;j.heroes.forEach(function(h){incoming[h.id]=h;});}
@@ -103,7 +107,7 @@ function sync(){
     if(first){if(role==="steward")S.view="steward";else if(S.view==="steward")S.view="";apply();draw();return;}
     apply();
     if(fresh.length&&S.tab==="table")drawLog(false);
-  },function(e){syncing=false;if(e.status===401||!offline)failed(e);offline=true;});
+  },function(e){syncing=false;if(at!==key)return;if(e.status===401||!offline)failed(e);offline=true;});
 }
 var poll=null;
 function start(){stop();sync();poll=setInterval(function(){if(!document.hidden){if(timer)return;apply();sync();}},2000);}
@@ -112,7 +116,7 @@ function stop(){clearInterval(poll);}
 /* ---------- the page's actions, pointed at the server ---------- */
 save=function(){
   if(S.log.length>300)S.log=S.log.slice(-300);
-  try{localStorage.setItem(PREF,JSON.stringify({view:S.view,tab:S.tab,mod:S.mod,priv:S.priv,draft:S.draft}));}catch(e){}
+  try{localStorage.setItem(prefs,JSON.stringify({view:S.view,tab:S.tab,mod:S.mod,priv:S.priv,draft:S.draft}));}catch(e){}
   clearTimeout(timer);timer=setTimeout(flush,400);
 };
 force=function(p,path){
@@ -181,19 +185,49 @@ function copyRow(label,url){
 }
 function gate(why){
   role="";
-  var pass=h("input",{type:"password",autocomplete:"off","aria-label":"Database password"});
-  screen(card("join the table",h("p",{},tie(why||"Open the invite link your Steward sent you."))),
-    card("lost your links?",h("p",{class:"muted"},tie("Type the database password to make new links. Old links stop working, and characters and chat stay.")),
-      h("div",{class:"row"},h("div",{class:"grow"},lab("Database password",pass)),btn("Make new links",function(){
-        call({do:"links",password:pass.value}).then(function(j){
-          screen(card("your links",h("p",{},tie("Save both now. The Steward link is not shown again.")),
-            copyRow("Players",link(j.player)),copyRow("Steward (only you)",link(j.steward)),
-            h("div",{class:"line"},btn("Open as Steward",function(){location.hash="join="+j.steward;},"solid"))));
-        },function(e){toast(e.message||"No connection.");});
-      }))));
+  document.querySelector("header h1").textContent="table room";
+  screen(card("join a table",h("p",{},tie(why||"Open the invite link your Steward sent you."))),
+    card("run the tables",h("p",{class:"muted"},tie("Make tables and invite links.")),h("div",{class:"line"},btn("Manage tables",function(){location.hash="tables";}))));
+}
+function showLinks(k){
+  screen(card("invite links",h("p",{},tie("Save both now. The Steward link is not shown again.")),
+    copyRow("Players",link(k.player)),copyRow("Steward",link(k.steward)),
+    h("div",{class:"line"},btn("Open as Steward",function(){location.hash="join="+k.steward;},"solid")),
+    h("div",{class:"line"},btn("Back to tables",function(){manage(password);}))));
+}
+var password="";
+function refused(e){toast(e.message||"No connection.");}
+/* the list of tables, behind the database password */
+function manage(pass){
+  role="";
+  document.querySelector("header h1").textContent="table room";
+  if(!pass){
+    var box=h("input",{type:"password",autocomplete:"off","aria-label":"Database password"});
+    var open=function(){var v=box.value;call({do:"tables",password:v}).then(function(){manage(v);},refused);};
+    box.addEventListener("keydown",function(e){if(e.key==="Enter")open();});
+    screen(card("your tables",h("p",{class:"muted"},tie("Type the database password you made in your hosting panel.")),
+      h("div",{class:"row"},h("div",{class:"grow"},lab("Database password",box)),btn("Open",open,"solid"))));
+    return;
+  }
+  password=pass;
+  call({do:"tables",password:pass}).then(function(j){
+    var name=h("input",{type:"text",maxlength:"60","aria-label":"New table name"});
+    screen(card("new table",h("div",{class:"row"},h("div",{class:"grow"},lab("Table name",name)),btn("Make",function(){
+        call({do:"create",password:pass,name:name.value}).then(showLinks,refused);
+      },"solid"))),
+      card("your tables",h("p",{class:"muted"},tie("New links replace a table\u2019s old ones. Characters and chat stay.")),
+        j.tables.map(function(t){
+          var armed=false,b=btn("New links",function(){
+            if(!armed){armed=true;b.textContent="Tap again";return;}
+            call({do:"links",password:pass,table:t.id}).then(showLinks,refused);
+          },"fix");
+          return h("div",{class:"line",style:"align-items:center"},h("div",{class:"grow",style:"flex:1;min-width:0;overflow-wrap:anywhere"},t.name),b);
+        })));
+  },refused);
 }
 footer=function(){
-  return h("div",{},card("invite players",copyRow("Players’ link",link(playerKey))));
+  return h("div",{},card("invite players",copyRow("Players’ link",link(playerKey))),
+    h("div",{class:"line"},btn("Manage tables",function(){location.hash="tables";})));
 };
 heroTools=function(p){
   var armed=false,b=btn("Remove character",function(){
@@ -205,17 +239,23 @@ heroTools=function(p){
 };
 
 function begin(){
+  stop();
+  if(timer)flush();
+  if(location.hash==="#tables"){key="";manage(password);return;}
   var m=/^#join=([a-f0-9]{32})$/.exec(location.hash),pref={};
-  try{pref=JSON.parse(localStorage.getItem(PREF))||{};}catch(e){}
   /* the key stays in the address, so a Home Screen icon keeps it */
   key=m?m[1]:"";
   if(!key){try{key=localStorage.getItem(PREF+"-key")||"";}catch(e){}if(key)history.replaceState(null,"","#join="+key);}
   else{try{localStorage.setItem(PREF+"-key",key);}catch(e){}}
+  /* each table remembers its own character and tab on this device */
+  prefs=PREF+"-"+key.slice(0,8);
+  try{pref=JSON.parse(localStorage.getItem(prefs))||{};}catch(e){}
   S={heroes:[],view:pref.view||"",tab:pref.tab||"table",mod:pref.mod||"brain",crit:false,priv:!!pref.priv,smod:0,draft:pref.draft||"",log:[]};
-  role="";rev=0;lastMsg=0;shadow={};incoming={};ids=null;
-  if(key){start();}else{stop();gate();
-    /* a fresh upload has nothing to join yet */
-    call({do:"sync"}).catch(function(e){if(e.status===503)location.href="setup.php";});}
+  role="";rev=0;lastMsg=0;shadow={};incoming={};ids=null;playerKey="";open={};
+  if(key){start();return;}
+  gate();
+  /* a fresh upload has nothing to join yet */
+  call({do:"sync"}).catch(function(e){if(e.status===503)location.href="setup.php";});
 }
 window.addEventListener("hashchange",begin);
 document.addEventListener("visibilitychange",function(){if(document.hidden)flush();else sync();});

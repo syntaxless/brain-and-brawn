@@ -20,7 +20,7 @@ function page($title, $body) {
 $config = __DIR__ . '/config.php';
 if (is_file($config)) {
     page('all set', p('This table is already set up.') . '<p><a class="button" href="./">Go to the table</a></p>'
-        . p('Lost your links? Open the table without them and choose Make new links.'));
+        . '<p><a class="button alt" href="./#tables">Manage tables</a></p>');
 }
 
 // The things the server needs, checked before asking anything.
@@ -35,6 +35,7 @@ if ($problems) page('not quite yet', implode('', array_map('p', $problems)) . '<
 
 // name, title, help, input type, pattern
 $steps = [
+    ['table_name', 'name your table', 'Give your first game table a name. You can make more later.', 'text', '/^[^\x00-\x1f]{1,60}$/u'],
     ['db_host', 'the database address', 'Type the MySQL hostname you made. It often looks like mysql.yourdomain.com.', 'text', '/^[A-Za-z0-9.\-]{1,200}$/'],
     ['db_name', 'the database name', 'Type the name of the database you made.', 'text', '/^[A-Za-z0-9_\-]{1,64}$/'],
     ['db_user', 'the user name', 'Type the database user name. This is not your DreamHost sign-in.', 'text', '/^[^\x00-\x1f]{1,80}$/'],
@@ -66,7 +67,7 @@ function form($steps, $i, $values, $error) {
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     if (!isset($_GET['start'])) {
-        page('table room setup', p('Four short questions about your database, then you get your invite links.')
+        page('table room setup', p('Name your game table, answer four short questions about your database, and you get your invite links.')
             . '<p><a class="button" href="setup.php?start=1">Start</a></p>');
     }
     form($steps, 0, $values, '');
@@ -83,7 +84,7 @@ foreach ($steps as $i => $s) {
 
 require __DIR__ . '/lib.php';
 try {
-    $db = db($values);
+    $db = db(array_diff_key($values, ['table_name' => 1]));
     install($db);
 } catch (Throwable $err) {
     error_log('table room setup: ' . $err->getMessage());
@@ -103,7 +104,7 @@ try {
 // Save the answers. 'x' refuses to overwrite, so only one setup can ever win.
 $file = @fopen($config, 'x');
 if (!$file) page('not saved', p('The settings could not be saved. Reload this page.'));
-fwrite($file, "<?php\nreturn " . var_export($values, true) . ";\n");
+fwrite($file, "<?php\nreturn " . var_export(array_diff_key($values, ['table_name' => 1]), true) . ";\n");
 fclose($file);
 @chmod($config, 0600);
 
@@ -113,7 +114,7 @@ if (!is_file(__DIR__ . '/.htaccess')) {
         . "  Header set X-Robots-Tag \"noindex, nofollow\"\n  Header set Referrer-Policy \"no-referrer\"\n  Header set X-Content-Type-Options \"nosniff\"\n</IfModule>\n");
 }
 
-$links = new_links($db);
+$links = add_table($db, $values['table_name']);
 $base = ($secure && !$local ? 'https://' : 'http://') . preg_replace('/[^A-Za-z0-9.\-:]/', '', $_SERVER['HTTP_HOST'] ?? '')
     . rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'])), '/') . '/';
 $box = function ($label, $url) {

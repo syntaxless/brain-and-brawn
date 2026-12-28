@@ -53,7 +53,7 @@ function steps(){
     ["make it secure",function(){return[p("In the panel, add the free Let’s Encrypt certificate to this address:"),say(addr),help(D+"216539548")];}],
     ["open the files",function(){return[p("Open Manage Websites and click Manage on your new website. Click the Content tab, then File Manager."),help(D+"360003490852-Using-the-website-file-manager-in-the-panel")];}],
     ["upload",function(){return[p("Open the folder with your website’s name. Click the Upload icon at the bottom left and choose Upload Zip."),p("Pick table-room-upload.zip, then click Upload and Unzip.")];}],
-    ["finish on your site",function(){return[p("Open this address. The site asks four questions about your database, then gives you your invite links."),h("p",{},h("a",{href:"https://"+addr+"/setup.php",target:"_blank",rel:"noopener"},addr+"/setup.php")),p("If the page does not load, wait an hour and try again.")];}]);
+    ["finish on your site",function(){return[p("Open this address. The site asks a few questions about your database and your table, then gives you your invite links."),h("p",{},h("a",{href:"https://"+addr+"/setup.php",target:"_blank",rel:"noopener"},addr+"/setup.php")),p("If the page does not load, wait an hour and try again.")];}]);
   return list;
 }
 function draw(){

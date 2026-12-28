@@ -87,24 +87,26 @@ function change(array &$node, array $path, string $op, mixed $v): void {
     elseif ($op === 'add' && is_array($node[$key])) $node[$key][] = $v;
 }
 
-// Taking the next revision locks the table row, so writes happen one at a time.
-function bump(PDO $db): int {
-    run($db, 'UPDATE bnb_table SET rev = rev + 1 WHERE id = 1');
-    return (int)run($db, 'SELECT rev FROM bnb_table WHERE id = 1')->fetchColumn();
+// Taking the next revision locks this table's row, so its writes happen one at a time.
+function bump(PDO $db, int $table): int {
+    run($db, 'UPDATE bnb_table SET rev = rev + 1 WHERE id = ?', [$table]);
+    return (int)run($db, 'SELECT rev FROM bnb_table WHERE id = ?', [$table])->fetchColumn();
 }
-function message(PDO $db, array $m, bool $private = false): void {
+function message(PDO $db, int $table, array $m, bool $private = false): void {
     $m['at'] = time();
-    run($db, 'INSERT INTO bnb_msg (private, data) VALUES (?, ?)', [(int)$private, json_encode($m, JSON_UNESCAPED_UNICODE)]);
-    run($db, 'DELETE FROM bnb_msg WHERE id <= ?', [(int)$db->lastInsertId() - 1000]);
+    run($db, 'INSERT INTO bnb_msg (table_id, private, data) VALUES (?, ?, ?)', [$table, (int)$private, json_encode($m, JSON_UNESCAPED_UNICODE)]);
+    // Keep the newest 1000 messages of each table.
+    $old = run($db, 'SELECT id FROM bnb_msg WHERE table_id = ? ORDER BY id DESC LIMIT 1 OFFSET 1000', [$table])->fetchColumn();
+    if ($old !== false) run($db, 'DELETE FROM bnb_msg WHERE table_id = ? AND id <= ?', [$table, $old]);
 }
-function load(PDO $db, string $id): array {
-    $json = run($db, 'SELECT data FROM bnb_hero WHERE id = ? FOR UPDATE', [$id])->fetchColumn();
+function load(PDO $db, int $table, string $id): array {
+    $json = run($db, 'SELECT data FROM bnb_hero WHERE table_id = ? AND id = ? FOR UPDATE', [$table, $id])->fetchColumn();
     if ($json === false) refuse('That character is gone.', 404);
     return json_decode($json, true);
 }
-function store(PDO $db, array $h, int $rev): void {
+function store(PDO $db, int $table, array $h, int $rev): void {
     $json = json_encode($h, JSON_UNESCAPED_UNICODE);
-    run($db, 'REPLACE INTO bnb_hero (id, rev, data) VALUES (?, ?, ?)', [$h['id'], $rev, $json]);
+    run($db, 'REPLACE INTO bnb_hero (table_id, id, rev, data) VALUES (?, ?, ?, ?)', [$table, $h['id'], $rev, $json]);
 }
 
 function dice(string $die): array {
@@ -115,7 +117,7 @@ function dice(string $die): array {
     return $out;
 }
 // The server rolls, so a result cannot be made up on someone's phone.
-function roll(PDO $db, array $in, bool $steward, string $by): array {
+function roll(PDO $db, int $table, array $in, bool $steward, string $by): array {
     $kind = $in['kind'] ?? '';
     if ($kind === 'd20') {
         $adv = in_array($in['adv'] ?? '', ['Advantage', 'Disadvantage'], true) ? $in['adv'] : '';
@@ -126,7 +128,7 @@ function roll(PDO $db, array $in, bool $steward, string $by): array {
         $stat = $in['mod'] ?? '';
         if ($steward) $mod = int($in['smod'] ?? 0);
         elseif ($stat === 'brain' || $stat === 'brawn') {
-            $h = load($db, $by);
+            $h = load($db, $table, $by);
             $mod = $h['base'][$stat] + array_sum(array_column($h['slots'], $stat));
             $label = ucfirst($stat);
         }
@@ -149,30 +151,38 @@ function roll(PDO $db, array $in, bool $steward, string $by): array {
 
 function handle(PDO $db, array $config, array $in): array {
     $do = $in['do'] ?? '';
-    // Lost links: the database password, from the hosting panel, proves who is asking.
-    if ($do === 'links') {
+    // Managing tables: the database password, from the hosting panel, proves who is asking.
+    if ($do === 'tables' || $do === 'create' || $do === 'links') {
         if (!hash_equals((string)$config['db_pass'], str($in['password'] ?? ''))) { sleep(2); refuse('That is not the database password.', 403); }
         install($db);
-        return new_links($db);
+        if ($do === 'create') {
+            $name = trim(str($in['name'] ?? '', 60));
+            if ($name === '') refuse('Give the table a name.');
+            return add_table($db, $name);
+        }
+        if ($do === 'links') return new_links($db, int($in['table'] ?? 0)) ?? refuse('That table is gone.', 404);
+        return ['tables' => run($db, 'SELECT id, name FROM bnb_table ORDER BY name, id')->fetchAll()];
     }
 
     $db->beginTransaction();
-    $table = run($db, 'SELECT rev, player_key, steward_hash FROM bnb_table WHERE id = 1')->fetch();
     $key = str($in['key'] ?? '', 64);
-    $steward = $table && hash_equals($table['steward_hash'], hash('sha256', $key));
-    if (!$table || (!$steward && !hash_equals($table['player_key'], $key))) refuse('That invite link no longer works.', 401);
+    $table = run($db, 'SELECT id, name, rev, player_key, steward_hash FROM bnb_table WHERE player_key = ? OR steward_hash = ?',
+        [$key, hash('sha256', $key)])->fetch();
+    if (!$table) refuse('That invite link no longer works.', 401);
+    $tid = (int)$table['id'];
+    $steward = hash_equals($table['steward_hash'], hash('sha256', $key));
 
     if ($do === 'sync') {
         $rev = (int)($in['rev'] ?? 0);
-        $out = ['role' => $steward ? 'steward' : 'player', 'rev' => (int)$table['rev']];
+        $out = ['role' => $steward ? 'steward' : 'player', 'name' => $table['name'], 'rev' => (int)$table['rev']];
         if ($steward) $out['playerKey'] = $table['player_key'];
         if ($rev === (int)$table['rev']) return $out;
-        $out['ids'] = run($db, 'SELECT id FROM bnb_hero ORDER BY id')->fetchAll(PDO::FETCH_COLUMN);
+        $out['ids'] = run($db, 'SELECT id FROM bnb_hero WHERE table_id = ? ORDER BY id', [$tid])->fetchAll(PDO::FETCH_COLUMN);
         $out['heroes'] = array_map(fn($r) => json_decode($r['data'], true),
-            run($db, 'SELECT data FROM bnb_hero WHERE rev > ?', [$rev])->fetchAll());
+            run($db, 'SELECT data FROM bnb_hero WHERE table_id = ? AND rev > ?', [$tid, $rev])->fetchAll());
         $seen = (int)($in['msg'] ?? 0);
-        $new = run($db, 'SELECT id, private, data FROM bnb_msg WHERE id > ?' . ($steward ? '' : ' AND private = 0')
-            . ' ORDER BY id DESC LIMIT 200', [$seen])->fetchAll();
+        $new = run($db, 'SELECT id, private, data FROM bnb_msg WHERE table_id = ? AND id > ?' . ($steward ? '' : ' AND private = 0')
+            . ' ORDER BY id DESC LIMIT 200', [$tid, $seen])->fetchAll();
         $out['messages'] = array_map(
             fn($r) => ['id' => (int)$r['id'], 'priv' => (bool)$r['private']] + json_decode($r['data'], true),
             array_reverse($new));
@@ -182,32 +192,32 @@ function handle(PDO $db, array $config, array $in): array {
     $by = $steward && ($in['by'] ?? '') === 'steward' ? 'steward' : ident($in['by'] ?? null);
     $private = $steward && !empty($in['private']);
     $out = ['ok' => true];
-    $rev = bump($db);
+    $rev = bump($db, $tid);
     switch ($do) {
         case 'say':
             $text = trim(str($in['text'] ?? '', 600));
             if ($text === '') break;
-            if ($by !== 'steward') load($db, $by);
-            message($db, ['k' => 'say', 'by' => $by, 't' => $text]);
+            if ($by !== 'steward') load($db, $tid, $by);
+            message($db, $tid, ['k' => 'say', 'by' => $by, 't' => $text]);
             break;
         case 'roll':
-            if ($by !== 'steward') load($db, $by);
-            $r = roll($db, $in, $by === 'steward', $by);
-            message($db, ['k' => 'roll', 'by' => $by, 'r' => $r], $private);
+            if ($by !== 'steward') load($db, $tid, $by);
+            $r = roll($db, $tid, $in, $by === 'steward', $by);
+            message($db, $tid, ['k' => 'roll', 'by' => $by, 'r' => $r], $private);
             $out['roll'] = $r;
             break;
         case 'note':
             if (!$steward) refuse('Steward only.', 403);
-            message($db, ['k' => 'sys', 't' => str($in['text'] ?? '', 300)], $private);
+            message($db, $tid, ['k' => 'sys', 't' => str($in['text'] ?? '', 300)], $private);
             break;
         case 'add':
-            if ((int)run($db, 'SELECT COUNT(*) FROM bnb_hero')->fetchColumn() >= MAX_HEROES) refuse('The table is full.');
+            if ((int)run($db, 'SELECT COUNT(*) FROM bnb_hero WHERE table_id = ?', [$tid])->fetchColumn() >= MAX_HEROES) refuse('The table is full.');
             $h = hero($in['hero'] ?? []);
-            if (run($db, 'SELECT 1 FROM bnb_hero WHERE id = ?', [$h['id']])->fetchColumn()) break;
-            store($db, $h, $rev);
+            if (run($db, 'SELECT 1 FROM bnb_hero WHERE table_id = ? AND id = ?', [$tid, $h['id']])->fetchColumn()) break;
+            store($db, $tid, $h, $rev);
             break;
         case 'edit':
-            $h = load($db, ident($in['hero'] ?? null));
+            $h = load($db, $tid, ident($in['hero'] ?? null));
             $id = $h['id'];
             foreach (rows($in['ops'] ?? [], 200) as $op) {
                 $path = rows(at($op, 'path'), 5);
@@ -215,22 +225,22 @@ function handle(PDO $db, array $config, array $in): array {
                 change($h, $path, str(at($op, 'op'), 3), at($op, 'v'));
                 $h = hero(['id' => $id] + $h);
             }
-            store($db, $h, $rev);
+            store($db, $tid, $h, $rev);
             break;
         case 'remove':
             if (!$steward) refuse('Steward only.', 403);
-            run($db, 'DELETE FROM bnb_hero WHERE id = ?', [ident($in['hero'] ?? null)]);
+            run($db, 'DELETE FROM bnb_hero WHERE table_id = ? AND id = ?', [$tid, ident($in['hero'] ?? null)]);
             break;
         case 'milestone':
             if (!$steward) refuse('Steward only.', 403);
-            foreach (run($db, 'SELECT data FROM bnb_hero FOR UPDATE')->fetchAll() as $row) {
+            foreach (run($db, 'SELECT data FROM bnb_hero WHERE table_id = ? FOR UPDATE', [$tid])->fetchAll() as $row) {
                 $h = json_decode($row['data'], true);
                 $h['breath'] = false;
                 foreach ($h['items'] as &$item) if ($item['type'] === 'reusable') $item['now'] = $item['max'];
                 unset($item);
-                store($db, $h, $rev);
+                store($db, $tid, $h, $rev);
             }
-            message($db, ['k' => 'sys', 't' => 'Milestone. Reusable items have their charges back.']);
+            message($db, $tid, ['k' => 'sys', 't' => 'Milestone. Reusable items have their charges back.']);
             break;
         default:
             refuse('Unknown request.');

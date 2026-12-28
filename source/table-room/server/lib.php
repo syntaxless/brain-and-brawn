@@ -17,16 +17,24 @@ function run(PDO $db, string $sql, array $args = []): PDOStatement {
 }
 function install(PDO $db): void {
     $end = 'ENGINE=InnoDB DEFAULT CHARSET=utf8mb4';
-    $db->exec("CREATE TABLE IF NOT EXISTS bnb_table (id TINYINT PRIMARY KEY, rev BIGINT NOT NULL, player_key CHAR(32) NOT NULL, steward_hash CHAR(64) NOT NULL) $end");
-    $db->exec("CREATE TABLE IF NOT EXISTS bnb_hero (id VARCHAR(24) PRIMARY KEY, rev BIGINT NOT NULL, data MEDIUMTEXT NOT NULL) $end");
-    $db->exec("CREATE TABLE IF NOT EXISTS bnb_msg (id BIGINT AUTO_INCREMENT PRIMARY KEY, private TINYINT NOT NULL, data TEXT NOT NULL) $end");
+    $db->exec("CREATE TABLE IF NOT EXISTS bnb_table (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(60) NOT NULL, rev BIGINT NOT NULL, player_key CHAR(32) NOT NULL UNIQUE, steward_hash CHAR(64) NOT NULL UNIQUE) $end");
+    $db->exec("CREATE TABLE IF NOT EXISTS bnb_hero (table_id INT NOT NULL, id VARCHAR(24) NOT NULL, rev BIGINT NOT NULL, data MEDIUMTEXT NOT NULL, PRIMARY KEY (table_id, id)) $end");
+    $db->exec("CREATE TABLE IF NOT EXISTS bnb_msg (id BIGINT AUTO_INCREMENT PRIMARY KEY, table_id INT NOT NULL, private TINYINT NOT NULL, data TEXT NOT NULL, KEY by_table (table_id, id)) $end");
+}
+function keys(): array {
+    return ['player' => bin2hex(random_bytes(16)), 'steward' => bin2hex(random_bytes(16))];
+}
+// Every game table has its own characters, chat and pair of invite links.
+function add_table(PDO $db, string $name): array {
+    $k = keys();
+    run($db, 'INSERT INTO bnb_table (name, rev, player_key, steward_hash) VALUES (?, 1, ?, ?)',
+        [$name, $k['player'], hash('sha256', $k['steward'])]);
+    return $k;
 }
 // New invite links replace old ones. Characters and chat stay.
-function new_links(PDO $db): array {
-    $player = bin2hex(random_bytes(16));
-    $steward = bin2hex(random_bytes(16));
-    run($db, 'INSERT INTO bnb_table (id, rev, player_key, steward_hash) VALUES (1, 1, ?, ?)
-              ON DUPLICATE KEY UPDATE rev = rev + 1, player_key = VALUES(player_key), steward_hash = VALUES(steward_hash)',
-        [$player, hash('sha256', $steward)]);
-    return ['player' => $player, 'steward' => $steward];
+function new_links(PDO $db, int $table): ?array {
+    $k = keys();
+    $st = run($db, 'UPDATE bnb_table SET rev = rev + 1, player_key = ?, steward_hash = ? WHERE id = ?',
+        [$k['player'], hash('sha256', $k['steward']), $table]);
+    return $st->rowCount() ? $k : null;
 }
