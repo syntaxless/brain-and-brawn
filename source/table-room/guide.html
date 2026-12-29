@@ -40,7 +40,7 @@ function steps(){
     ["name the database",function(){return[p("In Database Name, type a name using only letters, numbers and underscores. It must be one nobody else at DreamHost has used."),p("Write it down.")];}],
     ["database address",function(){return[p("Under hostname, pick one you already have, or make a new one like this:"),say(db),p("Write it down.")];}],
     ["name the user",function(){return[p("In New Username, type a user name."),p("Write it down.")];}],
-    ["make a password",function(){return[p("Type a new password in both password boxes. Use one you do not use anywhere else."),p("Write it down and keep it. It is also how you recover lost invite links.")];}],
+    ["make a password",function(){return[p("Type a new password in both password boxes. Use one you do not use anywhere else."),p("Write it down and keep it to yourself. Setup asks for a second password to share with other Stewards.")];}],
     ["create it",function(){return[p("Click Add new database now!")];}],
     ["where is your dns?",function(){
       function pick(v,label){return h("button",{class:ownDns===v?"":"alt",type:"button",on:{click:function(){ownDns=v;at++;save();draw();}}},label);}

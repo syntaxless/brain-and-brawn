@@ -151,17 +151,27 @@ function roll(PDO $db, int $table, array $in, bool $steward, string $by): array 
 
 function handle(PDO $db, array $config, array $in): array {
     $do = $in['do'] ?? '';
-    // Managing tables: the database password, from the hosting panel, proves who is asking.
-    if ($do === 'tables' || $do === 'create' || $do === 'links') {
-        if (!hash_equals((string)$config['db_pass'], str($in['password'] ?? ''))) { sleep(2); refuse('That is not the database password.', 403); }
+    // Managing tables takes the Steward password. The owner can also use the database password.
+    if ($do === 'tables' || $do === 'create' || $do === 'links' || $do === 'password') {
         install($db);
+        $try = str($in['password'] ?? '');
+        $owner = hash_equals((string)$config['db_pass'], $try);
+        if (!$owner && !steward_password_matches($db, $try)) { sleep(2); refuse('That is not the Steward password.', 403); }
+        if ($do === 'password') {
+            if (!$owner) refuse('Only the database password can change this.', 403);
+            $new = str($in['new'] ?? '');
+            if (mb_strlen($new) < MIN_PASSWORD) refuse('Use at least ' . MIN_PASSWORD . ' characters.');
+            if (hash_equals((string)$config['db_pass'], $new)) refuse('Pick something other than the database password.');
+            run($db, "REPLACE INTO bnb_setting (name, value) VALUES ('steward_password', ?)", [password_hash($new, PASSWORD_DEFAULT)]);
+            return ['ok' => true];
+        }
         if ($do === 'create') {
             $name = trim(str($in['name'] ?? '', 60));
             if ($name === '') refuse('Give the table a name.');
             return add_table($db, $name);
         }
         if ($do === 'links') return new_links($db, int($in['table'] ?? 0)) ?? refuse('That table is gone.', 404);
-        return ['tables' => run($db, 'SELECT id, name FROM bnb_table ORDER BY name, id')->fetchAll()];
+        return ['owner' => $owner, 'tables' => run($db, 'SELECT id, name FROM bnb_table ORDER BY name, id')->fetchAll()];
     }
 
     $db->beginTransaction();

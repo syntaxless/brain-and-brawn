@@ -196,17 +196,25 @@ function showLinks(k){
     h("div",{class:"line"},btn("Back to tables",function(){manage(password);}))));
 }
 var password="";
+/* shown only to whoever signed in with the database password */
+function changePassword(pass){
+  var box=h("input",{type:"password",autocomplete:"off","aria-label":"New Steward password"});
+  return card("steward password",h("p",{class:"muted"},tie("Set a new one if someone should no longer make tables. Use 8 or more characters.")),
+    h("div",{class:"row"},h("div",{class:"grow"},lab("New Steward password",box)),btn("Save",function(){
+      call({do:"password",password:pass,new:box.value}).then(function(){box.value="";toast("Steward password saved.");},refused);
+    })));
+}
 function refused(e){toast(e.message||"No connection.");}
 /* the list of tables, behind the database password */
 function manage(pass){
   role="";
   document.querySelector("header h1").textContent="table room";
   if(!pass){
-    var box=h("input",{type:"password",autocomplete:"off","aria-label":"Database password"});
+    var box=h("input",{type:"password",autocomplete:"off","aria-label":"Steward password"});
     var open=function(){var v=box.value;call({do:"tables",password:v}).then(function(){manage(v);},refused);};
     box.addEventListener("keydown",function(e){if(e.key==="Enter")open();});
-    screen(card("your tables",h("p",{class:"muted"},tie("Type the database password you made in your hosting panel.")),
-      h("div",{class:"row"},h("div",{class:"grow"},lab("Database password",box)),btn("Open",open,"solid"))));
+    screen(card("your tables",h("p",{class:"muted"},tie("Type the Steward password chosen during setup.")),
+      h("div",{class:"row"},h("div",{class:"grow"},lab("Steward password",box)),btn("Open",open,"solid"))));
     return;
   }
   password=pass;
@@ -222,7 +230,8 @@ function manage(pass){
             call({do:"links",password:pass,table:t.id}).then(showLinks,refused);
           },"fix");
           return h("div",{class:"line",style:"align-items:center"},h("div",{class:"grow",style:"flex:1;min-width:0;overflow-wrap:anywhere"},t.name),b);
-        })));
+        })),
+      j.owner?changePassword(pass):[]);
   },refused);
 }
 footer=function(){

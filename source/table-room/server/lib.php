@@ -20,6 +20,13 @@ function install(PDO $db): void {
     $db->exec("CREATE TABLE IF NOT EXISTS bnb_table (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(60) NOT NULL, rev BIGINT NOT NULL, player_key CHAR(32) NOT NULL UNIQUE, steward_hash CHAR(64) NOT NULL UNIQUE) $end");
     $db->exec("CREATE TABLE IF NOT EXISTS bnb_hero (table_id INT NOT NULL, id VARCHAR(24) NOT NULL, rev BIGINT NOT NULL, data MEDIUMTEXT NOT NULL, PRIMARY KEY (table_id, id)) $end");
     $db->exec("CREATE TABLE IF NOT EXISTS bnb_msg (id BIGINT AUTO_INCREMENT PRIMARY KEY, table_id INT NOT NULL, private TINYINT NOT NULL, data TEXT NOT NULL, KEY by_table (table_id, id)) $end");
+    $db->exec("CREATE TABLE IF NOT EXISTS bnb_setting (name VARCHAR(32) PRIMARY KEY, value VARCHAR(255) NOT NULL) $end");
+}
+// The Steward password is shared by the people who run games. Only its hash is kept.
+const MIN_PASSWORD = 8;
+function steward_password_matches(PDO $db, string $try): bool {
+    $hash = run($db, "SELECT value FROM bnb_setting WHERE name = 'steward_password'")->fetchColumn();
+    return $hash !== false && password_verify($try, $hash);
 }
 function keys(): array {
     return ['player' => bin2hex(random_bytes(16)), 'steward' => bin2hex(random_bytes(16))];
