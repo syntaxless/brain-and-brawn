@@ -10,6 +10,7 @@ edit here, rebuild, commit the source and the rebuilt PDFs together, open a PR.
 | `character-sheets/<setting>/` | The two-page character sheet + quick reference as self-contained HTML (all seven settings) | `pdfs/Brain-and-Brawn-Fantasy-Character-Sheet.pdf` |
 | `creator-kit/` | The Creator Kit docs, pieces and module renderer | `pdfs/Brain-and-Brawn-Creator-Kit.zip` (zip it up by hand; not yet scripted). The sample module PDF `pdfs/Brain-and-Brawn-Creator-Kit-Sample-Module.pdf` builds from `modules/creator-kit-sample/` |
 | `art-briefs/` | Art briefs and aspect ratios | (reference only) |
+| `creator/` | `make_creators.py`: Pirate and WW2 character creators, derived from the Western and Modern ones plus each setting's sheet | `character-creator/pirate/`, `character-creator/ww2/` |
 | `legacy/` | The old build workspace (rules XML exports, generators, character sheet and character creator scripts) | Not yet wired up; see `legacy/README.md` |
 
 ## Build
@@ -52,7 +53,7 @@ Commit the stamp file with the PDF. A document with no stamp yet starts at the d
 - Books, all six settings: stamp file `books/<setting>/.revised`, one entry each for Rules (`rules.html`, `cover.html`), Players Reference (`qr.html`) and Stewards Reference (`ref.html`), plus the art each page uses, `pdf.py` and `typeset.py`. Each setting's `pdf.py` footer reads `BNB_REVISED`.
 - Character sheets, all six settings: stamp file `character-sheets/<setting>/.revised`; input is `sheet.html`. `build_sheets.py` adds `Revised <date>` to both footer lines.
 - Creator Kit renderer: stamps the build day in the footer (no stamp file; kit users build their own).
-- Not built from `source/` yet, so no date: the character creator. (The Creator Kit sample module PDF is `modules/creator-kit-sample/`; its `sample.md` body must match the kit's `Module-Template.md`, and the build stops if it doesn't.)
+- Not built from `source/` yet, so no date: the Fantasy, Western, Sci-Fi, Modern and Victorian character creators. The Pirate and WW2 creators come from `creator/make_creators.py` (run it after building their character sheets; their exported PDFs carry the sheet's date). (The Creator Kit sample module PDF is `modules/creator-kit-sample/`; its `sample.md` body must match the kit's `Module-Template.md`, and the build stops if it doesn't.)
 
 ## Boon Cost
 
