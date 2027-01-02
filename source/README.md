@@ -35,6 +35,11 @@ Each setting's `pdf.py` holds its footer and page-fitting; `build_books.py` runs
 renders the one-page Stewards Reference (shrinking zoom until it fits on one page), and re-encodes
 Fantasy and module images as gray (this replaces the old `shrink.py` step, same file sizes).
 
+## Settings
+
+Every module, the gazetteer and The Gullet exist once per setting: `modules/<setting>-<name>/` (fantasy, western, scifi, modern, victorian).
+Non-Fantasy builds add `modules/theme-<setting>.css` (`theme-sci-fi.css` for Sci-Fi): the setting's book fonts and a `zoom` that keeps page counts equal to Fantasy.
+
 ## Revised dates
 
 Covers carry no date. Every PDF shows `Revised <date>` in the footer of every page, next to the copyright line, e.g.

@@ -1,0 +1,13 @@
+/* Victorian edition: heading, label and body faces of the Victorian books. Loaded after body.css and cover.css. */
+@font-face{font-family:'Pirata One';src:url(FONT:pirata) format('woff2')}
+@font-face{font-family:'Cinzel';src:url(FONT:cinzel) format('woff2')}
+@font-face{font-family:'IM Fell English';src:url(FONT:fellen) format('woff2')}
+h1,h2{font-family:'Pirata One',serif;text-transform:capitalize;letter-spacing:.03em}
+.cvt{font-family:'Pirata One',serif!important;text-transform:capitalize;letter-spacing:.03em}
+h3,th,.lab,.npc .nh{font-family:'Cinzel',sans-serif;font-weight:700;letter-spacing:.02em;font-size:.98em}
+b,strong{font-family:'Cinzel',sans-serif;font-weight:700;letter-spacing:.02em;font-size:.98em}
+.tag strong,.gn{font-family:inherit}
+body,.vp,.vig p,.npc .nh .nt{font-family:'IM Fell English',serif}
+body{font-size:10.3pt}.cols{font-size:9.5pt}h2{font-size:23pt}.two table,table{font-size:9pt}.npc{font-size:9.2pt}
+h2::before,h2::after,h1::before,h1::after,.cvt::before,.cvt::after{content:"\2726";width:auto;height:auto;background:none;font:400 9pt/1 "DejaVu Sans",sans-serif;transform:translateY(-50%)}
+body{zoom:.96}

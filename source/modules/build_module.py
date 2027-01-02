@@ -8,10 +8,11 @@ Writes: <Setting>-Module-<N>-<Title>.pdf next to your .md file.
         The footer date ("Revised ...") is stamped automatically (see _revised, file .revised)
         and file: (output file name); label: (footer text instead of "Module N: Title")
         and nocover: true (a short handout with no cover page).
+        A theme-<setting>.css next to this script (theme-western.css ...) gives that setting its book fonts.
         placeholders: kit (art placeholders worded like the Creator Kit renderer's).
         Flowing two-column text goes between @@cols and @@endcols.
 """
-import re, sys, os, datetime, markdown, pypdf
+import re, sys, os, base64, datetime, markdown, pypdf
 from playwright.sync_api import sync_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -35,6 +36,15 @@ if m:
             k, v = line.split(':', 1); fm[k.strip()] = v.strip()
     body_md = raw[m.end():]
 T = lambda k, d='': fm.get(k, d)
+
+# Each setting other than Fantasy wears its own book fonts: theme-<setting>.css.
+THEME = os.path.join(HERE, 'theme-%s.css' % T('setting', 'Fantasy').lower())
+THEME_CSS = ''
+if os.path.exists(THEME):
+    def _font(m):
+        with open(os.path.join(HERE, '..', '..', 'fonts', m.group(1) + '.woff2'), 'rb') as f:
+            return 'url(data:font/woff2;base64,' + base64.b64encode(f.read()).decode() + ')'
+    THEME_CSS = re.sub(r'url\(FONT:(\w+)\)', _font, open(THEME).read())
 
 md = lambda s: markdown.markdown(s, extensions=['tables'])
 
@@ -115,9 +125,7 @@ def withcols(src):
     return '\n'.join(parts)
 
 body = _dg(withcols(body_md))
-open(os.path.join(WORK, '_body.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{BODY_CSS}</style>{body}')
-
-THEME = os.path.join(HERE, 'theme-' + T('setting', 'Fantasy').lower() + '.css')
+open(os.path.join(WORK, '_body.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{BODY_CSS}{THEME_CSS}</style>{body}')
 
 def _revised():
     """Footer date, stamped automatically by source/revised.py (stamp file: <module>/.revised)."""
@@ -132,9 +140,6 @@ if T('revised'):
     print('note: front-matter "revised:" is ignored now; the date is stamped automatically (.revised)')
 UPD = _revised()
 title = T('title', 'Untitled Module'); setting = T('setting', 'Fantasy'); num = T('module', '1')
-if os.path.exists(THEME):   # a setting's own fonts (theme-<setting>.css), appended so it wins
-    theme = open(THEME).read(); BODY_CSS += theme; COVER_CSS += theme
-    open(os.path.join(WORK, '_body.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{BODY_CSS}</style>{body}')
 cover_art = T('cover', 'art/cover.png')
 cover_art_abs = os.path.join(WORK, cover_art)
 art_html = (f'<div class="ph art cva"><img src="file://{cover_art_abs}"></div>' if os.path.exists(cover_art_abs)
@@ -149,10 +154,15 @@ cover = (f'<div class="cv"><div style="display:flex;justify-content:space-betwee
          f'<div class="cvu" style="margin:0;color:#fff;font-size:14pt;letter-spacing:.02em;white-space:nowrap">{T("tagline")}</div>'
          f'<div class="cvf dg" style="margin-top:34pt">{T("credit")}</div></div>')
 FITJS = "<script>document.fonts.ready.then(function(){var t=document.querySelector('.cvt'),s=t.querySelector('span'),f=56,max=t.clientWidth-2*54*1.3333;while(s.getBoundingClientRect().width>max&&f>24){f-=1;t.style.fontSize=f+'pt'}})</script>"
-open(os.path.join(WORK, '_cover.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{COVER_CSS}.cvt{{padding-left:54pt!important;padding-right:54pt!important}}</style>{cover}' + FITJS)
+open(os.path.join(WORK, '_cover.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{COVER_CSS}{THEME_CSS}.cvt{{padding-left:54pt!important;padding-right:54pt!important}}</style>{cover}' + FITJS)
 
+fam = 'Special Elite'
 face = re.search(r"@font-face\{[^}]*Special Elite[^}]*\}", BODY_CSS).group(0)
-foot = (f'<style>{face}</style><div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px \'Special Elite\';'
+label = re.search(r"h3,th,\.lab,\.npc \.nh\{font-family:'([^']+)'", THEME_CSS)
+if label:   # footer in the setting's label face
+    fam = label.group(1)
+    face = re.search(r"@font-face\{font-family:'%s'[^}]*\}" % fam, THEME_CSS).group(0)
+foot = (f'<style>{face}</style><div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px "{fam}";'
         f'letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span>'
         f'<span>Brain &amp; Brawn &nbsp;|&nbsp; {T("label") or f"Module {num}: {title}"} &nbsp;|&nbsp; Revised {UPD} &nbsp; {T("credit")}</span></div>')
 out_name = T('file') or f'Brain-and-Brawn-{setting}-Module-{num}-{slug(title).title().replace(" ", "")}.pdf'.replace('--', '-')
