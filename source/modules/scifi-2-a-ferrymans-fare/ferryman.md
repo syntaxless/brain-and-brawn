@@ -13,11 +13,11 @@ credit: ©2026 itschefff.ltd
 
 A drowned ferryman follows whoever holds his fare chit until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to melt them. This follows Module 1, *The Sunken Sanctum*.
 
-**The secret.** The bells once told travelers the crossing was safe. Gray-coated founders of the colony (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the chapel and shrine to hide them. Harrow's grandfather wore a gray coat.
+**The Secret.** The bells once told travelers the crossing was safe. Gray-coated founders of the colony (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the chapel and shrine to hide them. Harrow's grandfather wore a gray coat.
 
-**The chit.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
+**The Chit.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
 
-**How to use this module.**
+**How to Use This Module.**
 
 - Boxes marked **Read aloud** are for the players. Everything else is for you.
 - Numbers are **ranges** you can bend. Use the low end for a careful hero and the high end for a bad position.
@@ -25,7 +25,7 @@ A drowned ferryman follows whoever holds his fare chit until his three bells rin
 - You have final say. Lean toward the players when it is unclear and reward cleverness (the rule of cool).
 - The short passages beside a black rule show how one table played it. They are not the only answer.
 
-**The shape of the adventure.**
+**The Shape of the Adventure.**
 
 | Area | What's there | The turn |
 | --- | --- | --- |
@@ -52,20 +52,20 @@ Pip leans in at the Drowned Lantern. "Tall one. Soaked through, and it hasn't ra
 
 @@two
 :::steward
-- **The message.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
-- **No deal with Harrow?** The Administrator gives the party Harrow's name and address.
+- **The Message.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
+- **No Deal with Harrow?** The Administrator gives the party Harrow's name and address.
 - **Pip** talks for 5 credits and shows the chit. He says the stranger has also stood under the Administrator's viewport.
 - **Maren Ashby**, the Administrator, explains what the chit does, if she is asked well.
 :::
 @@|
-**Ways through.**
+**Ways Through.**
 
-- **Take the chit.** The ferryman now follows that hero.
-- **Leave it with Pip.** Pip is followed, and asks the party for help.
-- **Ask around.** Wet boot prints lead to the water.
+- **Take the Chit.** The ferryman now follows that hero.
+- **Leave It with Pip.** Pip is followed, and asks the party for help.
+- **Ask Around.** Wet boot prints lead to the water.
 @@end
 
-**Between places.** Buy power cells (5 credits for six), rest at the Cot House, drink at the Drowned Lantern.
+**Between Places.** Buy power cells (5 credits for six), rest at the Cot House, drink at the Drowned Lantern.
 
 <div style="break-before:page"></div>
 
@@ -82,10 +82,10 @@ The barge pilot waves you aboard. Wet boot prints cross her deck, going on. None
 
 @@two
 :::steward
-- **Hover barge.** Quicker, but on water after dark.
-- **Crawler track.** Slower, and dry as far as the ford.
+- **Hover Barge.** Quicker, but on water after dark.
+- **Crawler Track.** Slower, and dry as far as the ford.
 - **The drifter** will sell a spoon for the chit. If he takes it, the curse is his.
-- **The truce.** Once he can speak, he gives seven nights and the holder keeps the chit. This is a milestone.
+- **The Truce.** Once he can speak, he gives seven nights and the holder keeps the chit. This is a milestone.
 :::
 @@|
 **Ranges.**
@@ -95,15 +95,15 @@ The barge pilot waves you aboard. Wet boot prints cross her deck, going on. None
 | Snare him | DC 16 |
 | Calm him without a snare | Brain DC 12 to 16 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Snare him** under the dry roof.
-- **Speak first.** Mercy shown to the drowned in Module 1 earns an answer.
+- **Speak First.** Mercy shown to the drowned in Module 1 earns an answer.
 - **Pass the chit** on, and live with who took it.
 - **Keep moving** and stay away from water after dark.
 @@end
 
-**Between places.** The drifter sells small goods. Rumor: a founder on Kiln Lane owes everyone at the dice table.
+**Between Places.** The drifter sells small goods. Rumor: a founder on Kiln Lane owes everyone at the dice table.
 
 <div style="break-before:page"></div>
 
@@ -115,9 +115,9 @@ Dark comes early on the river. The barge slides between black banks, and the wat
 
 @@two
 :::steward
-- **His ground.** After dark the ferryman can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
-- **The ford.** The crawler track crosses a stone ford. It is shin-deep by day and swift at night.
-- **No rescues from nowhere.** A hero who goes under is pulled out only by someone beside them or on a line.
+- **His Ground.** After dark the ferryman can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
+- **The Ford.** The crawler track crosses a stone ford. It is shin-deep by day and swift at night.
+- **No Rescues from Nowhere.** A hero who goes under is pulled out only by someone beside them or on a line.
 :::
 @@|
 **Ranges.**
@@ -128,11 +128,11 @@ Dark comes early on the river. The barge slides between black banks, and the wat
 | Cross the ford at night | Brawn DC 12; a failure is 1d4 and swept downstream |
 | Break his grip | Brawn DC 12, or 16 in deep water; he lets go for one turn |
 
-**Ways through.**
+**Ways Through.**
 
-- **Stay dry.** Take the crawler track and camp on high ground, a heater away from water.
-- **Tie up at dusk.** Pay the barge pilot to stop before dark.
-- **Hold the chit out.** Offering it back to him buys a few words.
+- **Stay Dry.** Take the crawler track and camp on high ground, a heater away from water.
+- **Tie Up at Dusk.** Pay the barge pilot to stop before dark.
+- **Hold the Chit Out.** Offering it back to him buys a few words.
 @@end
 
 <div style="break-before:page"></div>
@@ -150,20 +150,20 @@ Steps drop between stacked hab blocks to a blue door. Behind the house, one view
 
 @@two
 :::steward
-- **The date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
-- **The watch.** Sallis, the lean bladesman from Module 1's agents, guards the door. A heavy crate went in.
+- **The Date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
+- **The Watch.** Sallis, the lean bladesman from Module 1's agents, guards the door. A heavy crate went in.
 - **Osric** has dice debts of 60 credits. He would do a great deal to clear them.
 :::
 @@|
-**Ways through.**
+**Ways Through.**
 
-- **Swap them.** Pay Osric's debts and have him dress up three scrap bells.
+- **Swap Them.** Pay Osric's debts and have him dress up three scrap bells.
 - **Gamble** Osric for his help.
 - **Climb** to the river viewport and take the crate (Brawn DC 16, slick plate; a fall is 1d6 into the river, with cold).
 - **Tell Harrow the truth** and see what he does.
 @@end
 
-**Between places.** The noodle stall at lights-down, dice at the Eel and Kettle, a medic for hire.
+**Between Places.** The noodle stall at lights-down, dice at the Eel and Kettle, a medic for hire.
 
 <div style="break-before:page"></div>
 
@@ -180,7 +180,7 @@ The smelter throws orange light up the walls. Harrow stands close, gray coat sea
 
 @@two
 :::steward
-- **The swap.** One hero holds Harrow's attention while Osric trades the bells. A signet ring makes a good distraction.
+- **The Swap.** One hero holds Harrow's attention while Osric trades the bells. A signet ring makes a good distraction.
 - **Success.** Harrow watches the fakes melt.
 - **Failure.** He sees. The party must grab the bells and run.
 - Real bells in hand are a milestone.
@@ -194,7 +194,7 @@ The smelter throws orange light up the walls. Harrow stands close, gray coat sea
 | Sallis | 8 to 10 Brawn, 1d6 |
 | Harrow | 4 to 6 Brawn, 1d4 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Distract** with talk, a keepsake or a staged quarrel.
 - **Cut the power** and swap in the dark.
@@ -211,8 +211,8 @@ The smelter throws orange light up the walls. Harrow stands close, gray coat sea
 
 @@two
 :::steward
-- **Who is here.** Harrow, who stays behind his hirelings, and Sallis, who holds the door and does not want to kill. Two foundry hands take orders from Harrow.
-- **The spill.** A knocked smelter pot throws white-hot metal across the floor.
+- **Who Is Here.** Harrow, who stays behind his hirelings, and Sallis, who holds the door and does not want to kill. Two foundry hands take orders from Harrow.
+- **The Spill.** A knocked smelter pot throws white-hot metal across the floor.
 - **If they get out,** the bells are real and in hand. That is a milestone.
 :::
 @@|
@@ -226,7 +226,7 @@ The smelter throws orange light up the walls. Harrow stands close, gray coat sea
 | Hirelings (each) | 8 to 10 Brawn, 1d6 |
 | Shame Harrow before Osric | Brain DC 16 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Break for Kiln Lane** and lose them in the service ducts.
 - **Hold the hatch** and fight one at a time.
@@ -248,15 +248,15 @@ Flat water, a flat stone, three bells. The reeds go still.
 
 @@two
 :::steward
-- **Ring them.** He takes back his chit and rests. This is a milestone.
+- **Ring Them.** He takes back his chit and rests. This is a milestone.
 - **Then ask** what becomes of the bells.
 - **If they will not ring them**, he comes after dark when the seven nights are gone.
 :::
 @@|
-**The bells.**
+**The Bells.**
 
-- **Disguise and hang them.** Seal them in black resin and file off the stamps. They still work and Harrow can prove little.
-- **Carry them off.** The crossing falls silent. Decide who comes asking.
+- **Disguise and Hang Them.** Seal them in black resin and file off the stamps. They still work and Harrow can prove little.
+- **Carry Them Off.** The crossing falls silent. Decide who comes asking.
 @@end
 
 <div style="break-before:page"></div>

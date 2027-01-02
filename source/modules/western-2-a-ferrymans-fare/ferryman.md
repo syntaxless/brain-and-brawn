@@ -13,11 +13,11 @@ credit: ©2026 itschefff.ltd
 
 A drowned ferryman follows whoever holds his silver dollar until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to melt them. This follows Module 1, *The Sunken Sanctum*.
 
-**The secret.** The bells once told travelers the ford was safe. Gray-coated circuit preachers (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the mission and shrine to hide them. Harrow's grandfather wore a gray coat.
+**The Secret.** The bells once told travelers the ford was safe. Gray-coated circuit preachers (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the mission and shrine to hide them. Harrow's grandfather wore a gray coat.
 
-**The dollar.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
+**The Dollar.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
 
-**How to use this module.**
+**How to Use This Module.**
 
 - Boxes marked **Read aloud** are for the players. Everything else is for you.
 - Numbers are **ranges** you can bend. Use the low end for a careful hero and the high end for a bad position.
@@ -25,7 +25,7 @@ A drowned ferryman follows whoever holds his silver dollar until his three bells
 - You have final say. Lean toward the players when it is unclear and reward cleverness (the rule of cool).
 - The short passages beside a black rule show how one table played it. They are not the only answer.
 
-**The shape of the adventure.**
+**The Shape of the Adventure.**
 
 | Area | What's there | The turn |
 | --- | --- | --- |
@@ -52,20 +52,20 @@ Pip leans in at the Drowned Lantern. "Tall fella. Soaked through, and it ain't r
 
 @@two
 :::steward
-- **The note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
-- **No deal with Harrow?** The Mayor gives the party Harrow's name and street.
+- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
+- **No Deal with Harrow?** The Mayor gives the party Harrow's name and street.
 - **Pip** talks for 5 dollars and shows the coin. He says the stranger has also stood under the Mayor's window.
 - **Maren Ashby**, the Mayor, explains what the dollar does, if she is asked well.
 :::
 @@|
-**Ways through.**
+**Ways Through.**
 
-- **Take the dollar.** The ferryman now follows that hero.
-- **Leave it with Pip.** Pip is followed, and asks the party for help.
-- **Ask around.** Wet boot prints lead to the water.
+- **Take the Dollar.** The ferryman now follows that hero.
+- **Leave It with Pip.** Pip is followed, and asks the party for help.
+- **Ask Around.** Wet boot prints lead to the water.
 @@end
 
-**Between places.** Buy cartridges (5 dollars a box), rest at the Cot House, drink at the Drowned Lantern.
+**Between Places.** Buy cartridges (5 dollars a box), rest at the Cot House, drink at the Drowned Lantern.
 
 <div style="break-before:page"></div>
 
@@ -83,9 +83,9 @@ The flatboat man waves you aboard. Wet boot prints cross his deck, going on. Non
 @@two
 :::steward
 - **Flatboat.** Quicker, but on water after dark.
-- **Wagon road.** Slower, and dry as far as the ford.
+- **Wagon Road.** Slower, and dry as far as the ford.
 - **The peddler** will sell a spoon for the dollar. If he takes it, the curse is his.
-- **The truce.** Once he can speak, he gives seven nights and the holder keeps the dollar. This is a milestone.
+- **The Truce.** Once he can speak, he gives seven nights and the holder keeps the dollar. This is a milestone.
 :::
 @@|
 **Ranges.**
@@ -95,15 +95,15 @@ The flatboat man waves you aboard. Wet boot prints cross his deck, going on. Non
 | Snare him | DC 16 |
 | Calm him without a snare | Brain DC 12 to 16 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Snare him** under the dry roof.
-- **Speak first.** Mercy shown to the drowned in Module 1 earns an answer.
+- **Speak First.** Mercy shown to the drowned in Module 1 earns an answer.
 - **Pass the dollar** on, and live with who took it.
 - **Keep riding** and stay away from water after dark.
 @@end
 
-**Between places.** The peddler sells small goods. Rumor: a founder on Kiln Lane owes everyone at the faro table.
+**Between Places.** The peddler sells small goods. Rumor: a founder on Kiln Lane owes everyone at the faro table.
 
 <div style="break-before:page"></div>
 
@@ -115,9 +115,9 @@ Dark comes early on the river. The flatboat slides between black cutbanks, and t
 
 @@two
 :::steward
-- **His ground.** After dark the ferryman can reach anyone near water: the flatboat, the ford, the causeway. He does not strike first. He takes hold, and he asks.
-- **The ford.** The wagon road crosses a stone ford. It is shin-deep by day and swift at night.
-- **No rescues from nowhere.** A hero who goes under is pulled out only by someone beside them or on a rope.
+- **His Ground.** After dark the ferryman can reach anyone near water: the flatboat, the ford, the causeway. He does not strike first. He takes hold, and he asks.
+- **The Ford.** The wagon road crosses a stone ford. It is shin-deep by day and swift at night.
+- **No Rescues from Nowhere.** A hero who goes under is pulled out only by someone beside them or on a rope.
 :::
 @@|
 **Ranges.**
@@ -128,11 +128,11 @@ Dark comes early on the river. The flatboat slides between black cutbanks, and t
 | Cross the ford at night | Brawn DC 12; a failure is 1d4 and swept downstream |
 | Break his grip | Brawn DC 12, or 16 in deep water; he lets go for one turn |
 
-**Ways through.**
+**Ways Through.**
 
-- **Stay dry.** Take the wagon road and camp on high ground, a fire away from water.
-- **Tie up at dusk.** Pay the flatboat man to stop before dark.
-- **Hold the dollar out.** Offering it back to him buys a few words.
+- **Stay Dry.** Take the wagon road and camp on high ground, a fire away from water.
+- **Tie Up at Dusk.** Pay the flatboat man to stop before dark.
+- **Hold the Dollar Out.** Offering it back to him buys a few words.
 @@end
 
 <div style="break-before:page"></div>
@@ -150,20 +150,20 @@ Steps drop between leaning clapboard houses to a blue door. Behind the house, on
 
 @@two
 :::steward
-- **The date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
-- **The watch.** Sallis, the lean gunhand from Module 1's agents, guards the door. A heavy chest went in.
+- **The Date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
+- **The Watch.** Sallis, the lean gunhand from Module 1's agents, guards the door. A heavy chest went in.
 - **Osric** has faro debts of 60 dollars. He would do a great deal to clear them.
 :::
 @@|
-**Ways through.**
+**Ways Through.**
 
-- **Swap them.** Pay Osric's debts and have him dress up three scrap bells.
+- **Swap Them.** Pay Osric's debts and have him dress up three scrap bells.
 - **Gamble** Osric for his help.
 - **Climb** to the river window and take the chest (Brawn DC 16, slick timber; a fall is 1d6 into the river, with cold).
 - **Tell Harrow the truth** and see what he does.
 @@end
 
-**Between places.** The pie stall at sundown, cards at the Eel and Kettle, a doc for hire.
+**Between Places.** The pie stall at sundown, cards at the Eel and Kettle, a doc for hire.
 
 <div style="break-before:page"></div>
 
@@ -180,7 +180,7 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 
 @@two
 :::steward
-- **The swap.** One hero holds Harrow's attention while Osric trades the bells. A signet ring makes a good distraction.
+- **The Swap.** One hero holds Harrow's attention while Osric trades the bells. A signet ring makes a good distraction.
 - **Success.** Harrow watches the fakes melt.
 - **Failure.** He sees. The party must grab the bells and run.
 - Real bells in hand are a milestone.
@@ -194,7 +194,7 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 | Sallis | 8 to 10 Brawn, 1d6 |
 | Harrow | 4 to 6 Brawn, 1d4 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Distract** with talk, a keepsake or a staged quarrel.
 - **Shoot out the lamp** and swap in the dark.
@@ -211,8 +211,8 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 
 @@two
 :::steward
-- **Who is here.** Harrow, who stays behind his hired men, and Sallis, who holds the door and does not want to kill. Two foundry hands take orders from Harrow.
-- **The spill.** A knocked crucible throws white-hot metal across the floor.
+- **Who Is Here.** Harrow, who stays behind his hired men, and Sallis, who holds the door and does not want to kill. Two foundry hands take orders from Harrow.
+- **The Spill.** A knocked crucible throws white-hot metal across the floor.
 - **If they get out,** the bells are real and in hand. That is a milestone.
 :::
 @@|
@@ -226,7 +226,7 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 | Hired men (each) | 8 to 10 Brawn, 1d6 |
 | Shame Harrow before Osric | Brain DC 16 |
 
-**Ways through.**
+**Ways Through.**
 
 - **Break for Kiln Lane** and lose them in the alleys.
 - **Hold the door** and fight one at a time.
@@ -248,15 +248,15 @@ Flat water, a flat stone, three bells. The cane goes still.
 
 @@two
 :::steward
-- **Ring them.** He takes back his dollar and rests. This is a milestone.
+- **Ring Them.** He takes back his dollar and rests. This is a milestone.
 - **Then ask** what becomes of the bells.
 - **If they will not ring them**, he comes after dark when the seven nights are gone.
 :::
 @@|
-**The bells.**
+**The Bells.**
 
-- **Disguise and hang them.** Tar them and file off the stamps. They still work and Harrow can prove little.
-- **Carry them off.** The crossing falls silent. Decide who comes asking.
+- **Disguise and Hang Them.** Tar them and file off the stamps. They still work and Harrow can prove little.
+- **Carry Them Off.** The crossing falls silent. Decide who comes asking.
 @@end
 
 <div style="break-before:page"></div>

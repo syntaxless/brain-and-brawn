@@ -5,13 +5,13 @@ Every obstacle gets several solutions, from the obvious to the clever. This is t
 Copy this into your module and replace the sample text:
 
 ```markdown
-**Ways through.**
+**Ways Through.**
 
-- **Fight it.** What it costs.
-- **Go around it.** A clever route.
-- **Distract it.** An item or trick.
-- **Make it leave.** A weakness.
-- **Skip the area.** A shortcut and its price.
+- **Fight It.** What it costs.
+- **Go Around It.** A clever route.
+- **Distract It.** An item or trick.
+- **Make It Leave.** A weakness.
+- **Skip the Area.** A shortcut and its price.
 ```
 
 Notes:

@@ -7,7 +7,7 @@ h1,h2{font-family:'Orbitron',serif;text-transform:uppercase;letter-spacing:.06em
 h3,th,.lab,.npc .nh{font-family:'Rajdhani',sans-serif;font-weight:700;letter-spacing:.04em}
 b,strong{font-family:'Rajdhani',sans-serif;font-weight:700;letter-spacing:.04em}
 .tag strong,.gn{font-family:inherit}
-body,.stew,.read,.vp,.vig p,.npc .nh .nt{font-family:'Share Tech Mono',monospace}.vig p,.npc .nh .nt{font-style:italic}
+body,.stew,.read,.vp,.vig p,.npc .nh .nt{font-family:'Share Tech Mono',monospace}.npc .nh .nt{font-style:italic}
 h2{font-size:15pt;padding-top:8pt;padding-bottom:6pt}.cvt{font-size:34pt!important}
 h2::before,h2::after,h1::before,h1::after,.cvt::before,.cvt::after{content:"\25B0\25B0";width:auto;height:auto;background:none;font:400 8pt/1 "DejaVu Sans",sans-serif;transform:translateY(-50%)}
 body{zoom:.93}

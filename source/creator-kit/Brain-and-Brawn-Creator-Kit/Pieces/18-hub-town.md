@@ -5,7 +5,7 @@ The table that tells the heroes where to shop, rest, and learn rumors before the
 Copy this into your module and replace the sample text:
 
 ```markdown
-**Where to spend and heal.**
+**Where to Spend and Heal.**
 
 | Place | Who | What's there |
 | --- | --- | --- |

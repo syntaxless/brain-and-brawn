@@ -6,13 +6,13 @@ Copy this into your module and replace the sample text:
 
 ```markdown
 @@two
-**Foes at a glance.**
+**Foes at a Glance.**
 
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |
 | A common foe | 4 to 6 | 1d4 | One short note |
 @@|
-**Hazards, in case the players ask.**
+**Hazards, in Case the Players Ask.**
 
 | Hazard | Range |
 | --- | --- |

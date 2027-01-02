@@ -8,6 +8,6 @@ h3,th,.lab,.npc .nh{font-family:'Cinzel',sans-serif;font-weight:700;letter-spaci
 b,strong{font-family:'Cinzel',sans-serif;font-weight:700;letter-spacing:.02em;font-size:.98em}
 .tag strong,.gn{font-family:inherit}
 body,.vp,.vig p,.npc .nh .nt{font-family:'IM Fell English',serif}
-body{font-size:10.3pt}.cols{font-size:9.5pt}h2{font-size:23pt}.two table,table{font-size:9pt}.npc{font-size:9.2pt}.vig p{font-size:9.6pt}
+body{font-size:10.3pt}.cols{font-size:9.5pt}h2{font-size:23pt}.two table,table{font-size:9pt}.npc{font-size:9.2pt}
 h2::before,h2::after,h1::before,h1::after,.cvt::before,.cvt::after{content:"\2726";width:auto;height:auto;background:none;font:400 9pt/1 "DejaVu Sans",sans-serif;transform:translateY(-50%)}
 body{zoom:.96}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the Character Sheet PDF(s) from source.
 
-Usage:  python3 source/character-sheets/build_sheets.py [setting ...]   (default: all five)
+Usage:  python3 source/character-sheets/build_sheets.py [setting ...]   (default: all six)
 
 <setting>/sheet.html is the self-contained two-page sheet (fonts inlined): page 1 the
 sheet, page 2 the quick reference. Edit the text right in the HTML, then run this.
@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, os.path.join(HERE, '..'))
 import typeset, revised
-NAMES = {'fantasy': 'Fantasy', 'western': 'Western', 'scifi': 'SciFi', 'modern': 'Modern', 'victorian': 'Victorian'}
+NAMES = {'fantasy': 'Fantasy', 'western': 'Western', 'scifi': 'SciFi', 'modern': 'Modern', 'victorian': 'Victorian', 'pirate': 'Pirate'}
 
 
 def build(setting):
