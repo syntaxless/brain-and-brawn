@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make the Pirate and WW2 character creators.
 
-Usage:  python3 source/creator/make_creators.py [pirate ww2]
+Usage:  python3 source/creator/make_creators.py [pirate ww2 heist]
 
 Each is derived from a published creator (Pirate from Western, WW2 from Modern, the same
 way their books are) plus the setting's own character sheet:
@@ -95,6 +95,28 @@ SETTINGS = {
             ['Chaplain', 'Comfort, last rites, talking people down', 'A prayer book, 1 calming supply'],
             ['Tunneler', 'Darkness, tunnels, digging in', 'A trench tool and a lamp'],
             ['Entertainer', 'Songs, rumors, morale', 'A harmonica']]),
+    'heist': dict(
+        base='modern', base_name='Modern', name='Heist', race='Nickname',
+        fonts={'ts': 'Racing Sans One', 'fell': 'Barlow Condensed', 'elite': 'Special Elite'},
+        css={'Bebas Neue': 'Racing Sans One'},
+        boons='Signature moves, gadgets or tradecraft.',
+        known='the rest of the crew knows',
+        slots='Six slots to start. Belt pouch +2, satchel +4, duffel +6, beater +4, van +12. '
+              'Bundles of 6 small items share a slot. Cash is free to 1,000.',
+        gear=gear(['Light weapon (knife, taser, baton)', 'Standard weapon (pistol, tire iron, bat)', 'Long gun', 'Heavy ranged weapon', 'Two-hander', 'Cap or helmet', 'Leather jacket or vest', 'Kevlar vest or heavy coat', 'Riot gear', 'Riot shield', 'Wristguards or gloves', 'Charm, badge, hoodie or keepsake', 'Good light (work light)', 'Flares, bundle of 6', 'Rations, bundle of 6 days', 'Rope or cable, 50 ft', 'Crowbar, bolt cutters, cutting torch, or similar tool', 'Lockpicks', 'Healing supplies (first-aid kit, painkillers)', 'Calming supplies (coffee, gum)'] + [('Beater (car)', 50)]),
+        backgrounds=[
+            ['Wheel', 'Driving, chases, reading traffic', 'Keys to a Beater'],
+            ['Grinder', 'Safes, locks, alarms, patience', 'Lockpicks'],
+            ['Hacker', 'Cameras, networks, phones, code', 'A laptop'],
+            ['Grifter', 'Lies, disguises, uniforms, marks', 'Fine clothes and a fake badge'],
+            ['Muscle', 'Brawling, lifting, looking scary', 'A sledgehammer'],
+            ['Climber', 'Rooftops, vents, leaps, balance', '50 ft of cable'],
+            ['Mechanic', 'Engines, welding, building rigs', 'A toolkit'],
+            ['Medic', 'First aid, sedatives, staying calm', '2 healing supplies'],
+            ['Sparkie', 'Charges, wiring, timing, smoke', '2 flash-bangs (boon, 1 charge each)'],
+            ['Lookout', 'Spotting trouble, tailing, marksmanship', 'A scope and a radio'],
+            ['Pickpocket', 'Sleight of hand, sneaking, crowds', 'A deck of cards, lockpicks'],
+            ['Fixer', 'Contacts, fences, bargaining, paperwork', 'A burner phone, 50 dollars']]),
 }
 
 

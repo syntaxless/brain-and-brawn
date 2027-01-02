@@ -19,9 +19,9 @@ sys.path.insert(0, os.path.join(HERE, '..'))
 import revised  # automatic Revised dates (source/revised.py)
 import typeset   # no single word alone on a last line (source/typeset.py)
 NAMES = {'fantasy': 'Fantasy', 'western': 'Western', 'scifi': 'SciFi', 'ww2': 'WW2',
-         'modern': 'Modern', 'victorian': 'Victorian', 'pirate': 'Pirate'}
+         'modern': 'Modern', 'victorian': 'Victorian', 'pirate': 'Pirate', 'heist': 'Heist'}
 # Settings whose art is printed in grayscale (keeps the PDFs small).
-GRAY = {'fantasy', 'pirate'}
+GRAY = {'fantasy', 'pirate', 'heist'}
 
 
 def launch(p):

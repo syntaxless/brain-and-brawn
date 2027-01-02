@@ -1,0 +1,12 @@
+/* Heist edition: heading, label and body faces of the Heist books. Loaded after body.css and cover.css. */
+@font-face{font-family:'Racing Sans One';src:url(FONT:racing) format('woff2')}
+@font-face{font-family:'Barlow Condensed';src:url(FONT:barlow) format('woff2')}
+@font-face{font-family:'Special Elite';src:url(FONT:elite) format('woff2')}
+h1,h2{font-family:'Racing Sans One',serif;text-transform:uppercase;letter-spacing:.07em}
+.cvt{font-family:'Racing Sans One',serif!important;text-transform:uppercase;letter-spacing:.07em}
+h3,th,.lab,.npc .nh{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.03em}
+b,strong{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.03em}
+.tag strong,.gn{font-family:inherit}
+body,.vp,.vig p,.npc .nh .nt{font-family:'Special Elite',monospace}
+h2{font-size:23pt}.cvt{font-size:50pt}
+body{zoom:.90}
