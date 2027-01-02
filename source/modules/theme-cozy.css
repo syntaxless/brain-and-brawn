@@ -1,0 +1,7 @@
+/* Cozy edition: heading and body faces of the Cozy books. Loaded after body.css and cover.css. */
+@font-face{font-family:'Caprasimo';src:url(FONT:caprasimo) format('woff2')}
+@font-face{font-family:'Special Elite';src:url(FONT:elite) format('woff2')}
+h1,h2,h3,.cvt{font-family:'Caprasimo',serif!important;font-weight:400;text-transform:none!important}
+h3{letter-spacing:.03em}
+body,.vp,.vig p,.npc .nh .nt,th,.lab,.npc .nh{font-family:'Special Elite',monospace}
+.cvt{font-size:50pt}

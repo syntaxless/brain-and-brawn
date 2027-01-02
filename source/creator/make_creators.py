@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the Pirate and WW2 character creators.
+"""Make the Pirate, Cozy and WW2 character creators.
 
 Usage:  python3 source/creator/make_creators.py [pirate ww2]
 
@@ -67,6 +67,34 @@ SETTINGS = {
             ['Chaplain', 'Rites, comfort, talking folk down', 'A symbol of faith, 1 calming supply'],
             ['Diver', 'Deep water, wrecks, darkness', 'A hooked knife and a lamp'],
             ['Entertainer', 'Songs, rumors, high society', 'An instrument']]),
+    'cozy': dict(
+        base='western', base_name='Western', name='Cozy', race='Nickname',
+        fonts={'ts': 'Caprasimo', 'fell': None, 'elite': 'Special Elite'},
+        css={'Rye': 'Caprasimo', 'Sancreek': 'Special Elite'},
+        boons='Gifts, knowhow or a trick from Gran.',
+        known='the whole village knows',
+        slots='Six slots to start. Belt pouch +2, satchel +4, big basket +6, picnic hamper +4, handcart +12. '
+              'Bundles of 6 small items share a slot. Coins are free to 1,000.',
+        gear=gear(['Small tool (penknife, teaspoon, thimble)', 'Standard tool (rolling pin, trowel, whisk)',
+                   'Long tool (rake, rod or net)', 'Hefty tool', 'Two-hander',
+                   'Sun hat or flat cap', 'Apron or cardigan', 'Mackintosh or wax jacket', 'Beekeeping suit',
+                   'Umbrella', 'Gloves or oven cloth', 'Keepsake, badge or lucky hat',
+                   'Good light (torch, storm lantern)', 'Basic light, bundle of 6', 'Sandwiches, bundle of 6 days',
+                   'Rope or washing line, 50 ft', 'Spade, crook, hammer and nails, or similar tool', 'Old keys and hairpins',
+                   'First-aid supplies (plasters, liniment)', 'Calming supplies (tea, biscuits)', ('Picnic hamper', 20)]),
+        backgrounds=[
+            ['Baker', 'Baking, tasting, ovens, timing', 'A good rolling pin'],
+            ['Gardener', 'Plants, soil, weather', 'A trowel and seeds'],
+            ['Nurse', 'First aid, remedies, bedside manner', '2 first-aid supplies'],
+            ['Librarian', 'Records, old maps, languages', 'A notebook and pencils'],
+            ['Postie', 'Addresses, legs, local gossip', 'A bicycle and satchel'],
+            ['Farmer', 'Animals, lifting, ditches and gates', '50 ft of rope'],
+            ['Herbalist', 'Old remedies, hedgerows, folklore', 'One random boon'],
+            ['Tinker', 'Mending, locks, gadgets', 'A ring of old keys'],
+            ['Publican', 'Cards, bluffing, keeping secrets', 'A deck of cards, a smart waistcoat'],
+            ['Vicar', 'Comfort, making peace, sermons', 'A thermos of tea'],
+            ['Rambler', 'Footpaths, darkness, not being seen', 'A penknife and a lamp'],
+            ['Performer', 'Songs, rumors, amateur theatrics', 'An instrument']]),
     'ww2': dict(
         base='modern', base_name='Modern', name='WW2', race='Unit',
         fonts={'ts': 'Stardos Stencil', 'fell': 'Barlow Condensed', 'elite': 'Courier Prime'},
@@ -121,6 +149,26 @@ def pirate_star(white):
     return url.replace('%23000', '%23TMP').replace('%23fff', '%23000').replace('%23TMP', '%23fff') if white else url
 
 
+# The base creator's fixed text, reworded for Cozy.
+COZY_WORDS = [
+    ('A rules-lite, setting-agnostic framework for chaos and consequence.', 'A rules-lite village framework for curiosity and consequence.'),
+    ('Safe rest (all back)', 'Proper rest (all back)'), ('Catch Your Breath', 'Cup of Tea'), ('Safe rest:', 'Proper rest:'),
+    ('Against a foe, the DC', 'Against a rival, the DC'), ('the Steward rolls for foes.', 'the Steward rolls for rivals.'),
+    ('>Damage</span>', '>Die</span>'), ('<span>attacks</span>', '<span>moves</span>'),
+    ("Damage is the weapon's dice (d6, 2d6). A better weapon gets bigger or more dice", "Your die is your tool's (d6, 2d6). A better tool gets bigger or more dice"),
+    ('Armor and charms are just gear', 'Comforts and keepsakes are just gear'),
+    ('Each untreated Quirk lowers Max Brain by 1. Each untreated Scar lowers Max Brawn by 1.', 'Each untreated Fluster lowers Max Brain by 1. Each untreated Ache lowers Max Brawn by 1.'),
+    ('t:"Scar",k:"scar"', 't:"Ache",k:"scar"'), ('t:"Quirk",k:"quirk"', 't:"Fluster",k:"quirk"'),
+    ('pool==="health"?"Scars":"Quirks"', 'pool==="health"?"Aches":"Flusters"'),
+    ('− 1 hurt', '− 1 point'), ('+ 1 heal', '+ 1 back'),
+    ('Dead Dead. Dead in 10 minutes unless tended. Tended: wake with 1 Brawn, Max −1, roll a scar.', 'Puffed Out. Sit down. Seen to, or home until tomorrow: 1 Brawn, Max −1, roll an ache.'),
+    ('Brain Dead. Lost for good in an hour unless calmed. Calmed: wake with 1 Brain, Max −1, roll a quirk.', 'Frazzled. Calmed, or home until tomorrow: 1 Brain, Max −1, roll a fluster.'),
+    ('["dmg","Damage",', '["dmg","Die",'), ('"on":"","Scar"', '"on":"","Ache"'), ('"on":"","Quirk"', '"on":"","Fluster"'),
+    ('"Scar or quirk "', '"Ache or fluster "'), ('addLog("Damage "', 'addLog("Die "'),
+    ('e.k==="scar"?"Scar: ":"Quirk: "', 'e.k==="scar"?"Ache: ":"Fluster: "'),
+]
+
+
 def build(setting):
     c = SETTINGS[setting]
     read = lambda *p: open(os.path.join(ROOT, *p), encoding='utf-8').read()
@@ -141,6 +189,11 @@ def build(setting):
     html = sub(html, r'(?s)(?<=\n)\["Light weapon.*?\["(?:Horse or mule|Car)",50,0,0,\["pack"\]\]', c['gear'])
     html = sub(html, r'(?m)^var BGS=\[\[.*\]\];$', 'var BGS=' + json.dumps(c['backgrounds'], separators=(',', ':')) + ';')
 
+    if setting == 'cozy':  # no combat: contest wording in place of the Western text
+        for old, new in COZY_WORDS:
+            assert old in html, f'no match for {old!r}'
+            html = html.replace(old, new)
+
     # Fonts
     for old, new in c['css'].items():
         html = sub(html, f"'{old}'", f"'{new}'", None)
@@ -155,7 +208,7 @@ def build(setting):
     if setting == 'ww2':  # same size as in the WW2 books
         html = sub(html, r"format\('woff2'\);font-display:swap\}",
                    "format('woff2');font-display:swap\"+(k===\"Stardos Stencil\"?\";size-adjust:80%\":\"\")+\"}")
-    if setting == 'pirate':  # nautical stars in place of the Western five-point star
+    if setting in ('pirate', 'cozy'):  # nautical stars in place of the Western five-point star
         mark = 'content:"";width:{0}px;height:{0}px;background:{1} center/contain no-repeat'
         html = sub(html, r'content:"\\2605";position:absolute;top:50%;font:400 12px/1 sans-serif;color:#fff',
                    mark.format(15, pirate_star(True)) + ';position:absolute;top:50%')
