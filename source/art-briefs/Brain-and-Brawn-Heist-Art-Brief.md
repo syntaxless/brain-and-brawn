@@ -17,3 +17,5 @@ Same engraved, gritty black-and-white style as the other settings. Big, over-the
 | blade.png | A tire iron and bolt cutters |
 | qbanner.png | Taillights streaking down a highway (wide banner) |
 | refbanner.png | An armored truck convoy from above (wide banner) |
+
+Module art in `source/modules/heist-*/art/` is also placeholder; file names match each `[[ART|...]]` label.
