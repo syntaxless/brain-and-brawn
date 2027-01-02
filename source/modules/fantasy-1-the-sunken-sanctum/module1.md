@@ -14,16 +14,16 @@ credit: ©2026 itschefff.ltd
 
 *The Sunken Sanctum* is a short delve for a small party of new heroes, about two sessions. A building at the edge of the heroes' base (a chapel, a mill, a watchtower) has slipped into a sinkhole, and something below keeps ringing a bell at night. This is the Fantasy edition. Other settings get their own tailored versions.
 
-**The secret.** There are three bells. Each is a key, and each was meant to be carried away from the place that holds it. Someone is collecting all three. Two of them sit in two toll-rooms (the Chained Chamber and the Drowned Crossing), and the third is still owed. Coins stamped with a bell are the toll in every room, and a brass seal with three bells in a triangle marks the collector's people.
+**The Secret.** There are three bells. Each is a key, and each was meant to be carried away from the place that holds it. Someone is collecting all three. Two of them sit in two toll-rooms (the Chained Chamber and the Drowned Crossing), and the third is still owed. Coins stamped with a bell are the toll in every room, and a brass seal with three bells in a triangle marks the collector's people.
 
-**How to use this module.**
+**How to Use This Module.**
 
 - Boxes marked **Read aloud** are for the players. Everything else is for you.
 - Numbers are **ranges** you can bend. Use the low end for a careful hero and the high end for a bad position.
 - Every obstacle lists several **ways through**. If the players find a fifth way, take it.
 - The module is a framework, like the rules: you have final say, so lean toward the players when it is unclear and reward cleverness (the rule of cool).
 
-**The shape of the delve.**
+**The Shape of the Delve.**
 
 | Area | What's there | The turn |
 | --- | --- | --- |
@@ -48,26 +48,26 @@ A marsh-edge village of about two hundred, half a day west of the sinkhole. The 
 Tollbrook sits where the road gives out into reeds: a dozen crooked roofs, a ferry landing on a brown channel, and a small new chapel on the only hill. Smoke from chimneys lies flat in the cold. Dogs bark once and fall silent. On every doorframe someone has hung a small iron bell, and none of them ring.
 :::
 
-**Who lives here.** Tollbrook is small and out of the way, and mostly one people: marsh-born locals who have farmed, fished, and ferried here for generations. A few families came in from the road (the Smith, the Silver Buyer, the Rival Delver's crew), and the town still thinks of them as newer. If your table wants a mixed town, it works: Tollbrook sits on a trade route, which is a good reason strangers pass through often.
+**Who Lives Here.** Tollbrook is small and out of the way, and mostly one people: marsh-born locals who have farmed, fished, and ferried here for generations. A few families came in from the road (the Smith, the Silver Buyer, the Rival Delver's crew), and the town still thinks of them as newer. If your table wants a mixed town, it works: Tollbrook sits on a trade route, which is a good reason strangers pass through often.
 
 @@two
-**Why the heroes are here.** Any of these works, and several can stack:
+**Why the Heroes Are Here.** Any of these works, and several can stack:
 
 - The bell-silver in their pockets came from Tollbrook, and they are tracing it.
 - The Reeve posted a notice for hired hands and the pay is good.
 - Tollbrook is the last stop before the marsh road to a bigger town, so they stopped to resupply.
 - A friend or relative of a hero lives here, or went missing here.
 @@|
-**How the town treats outsiders.**
+**How the Town Treats Outsiders.**
 
-- **Default: wary but fair.** Strangers are watched, not mistreated. People will sell, trade, and talk, but they will not share secrets with someone they do not know.
-- **Warmer when:** the party pays in bell-silver, helps with the bell, shows respect to the Sexton or the ferry, or brings news from the road.
-- **Colder when:** the party picks fights, asks too many questions about the chapel in public, or flashes gold and ignores the old silver.
-- **A shift in tone.** Once the bell rings again, the town turns inward and suspicious. People close doors. Use that to show the story moving.
+- **Default: Wary but Fair.** Strangers are watched, not mistreated. People will sell, trade, and talk, but they will not share secrets with someone they do not know.
+- **Warmer When:** the party pays in bell-silver, helps with the bell, shows respect to the Sexton or the ferry, or brings news from the road.
+- **Colder When:** the party picks fights, asks too many questions about the chapel in public, or flashes gold and ignores the old silver.
+- **A Shift in Tone.** Once the bell rings again, the town turns inward and suspicious. People close doors. Use that to show the story moving.
 @@end
 
 :::steward
-**Who is the collector?** Voss is the obvious pick, so keep him an agent. Better twists: the **Reeve** (she has the most to lose) or **Brother Cassian** (he knows the third bell). Leave it open and choose at your table.
+**Who Is the Collector?** Voss is the obvious pick, so keep him an agent. Better twists: the **Reeve** (she has the most to lose) or **Brother Cassian** (he knows the third bell). Leave it open and choose at your table.
 :::
 
 <div style="break-before:page"></div>
@@ -242,21 +242,21 @@ Dusk, half a mile past the last farm. The old hillside chapel has slipped into a
 :::
 
 :::steward
-- **The coins.** Thirty tarnished silver coins, each stamped with a small bell. They are bait and also the toll. Taking them is not a roll if nobody is watching.
-- **The bell.** The moment the last coin leaves the stone, the bell tolls again, closer, and something below stirs. The chalk ring goes dark.
-- **The rope.** Tied off and holding, but frost-stiff. It is the way down, and it is the way back.
-- **Weather and light.** Late autumn dusk, clear and cold, no moon. Under the lip it is already dark, so a light matters. Tell the players this before they choose.
+- **The Coins.** Thirty tarnished silver coins, each stamped with a small bell. They are bait and also the toll. Taking them is not a roll if nobody is watching.
+- **The Bell.** The moment the last coin leaves the stone, the bell tolls again, closer, and something below stirs. The chalk ring goes dark.
+- **The Rope.** Tied off and holding, but frost-stiff. It is the way down, and it is the way back.
+- **Weather and Light.** Late autumn dusk, clear and cold, no moon. Under the lip it is already dark, so a light matters. Tell the players this before they choose.
 :::
 
 @@two
-**Why the heroes come, if not from Tollbrook.** Pick one, or let a player invent one:
+**Why the Heroes Come, If Not from Tollbrook.** Pick one, or let a player invent one:
 
 - A gambler took bell-stamped silver as a debt and was never seen again.
 - The village hired the heroes to find out why the bell rings at night.
 - A relative or friend followed the rumor into the pit.
 - The heroes noticed the silver and want to know where it came from.
 @@|
-**Ways to begin.** The heroes can take the silver, leave it, or watch the rim to see who comes for it. The rope is not the only way in: a patient hero who walks the rim can find the chapel's old side door (see the Sunken Chapel) and enter from above.
+**Ways to Begin.** The heroes can take the silver, leave it, or watch the rim to see who comes for it. The rope is not the only way in: a patient hero who walks the rim can find the chapel's old side door (see the Sunken Chapel) and enter from above.
 @@end
 
 <div style="break-before:page"></div>
@@ -273,9 +273,9 @@ The water is waist-deep and bitterly cold. Pillars rise out of it, and a rotted 
 
 @@two
 :::steward
-- **The threat.** A great lamprey-eel, rowboat-long, living under the water. It cannot leave the water, so it cannot reach anyone on the rim or on dry stone. It lashes at anything in the water or hanging on the rope.
-- **Show it before it bites.** Describe the long shape and the ripples early. State plainly that the bridge is *past* the eel. Do not let a player run toward it without knowing.
-- **It is guarding something.** It drags a pale shape (a previous visitor) toward the archway. A hero who kills it learns the archway is the only way on.
+- **The Threat.** A great lamprey-eel, rowboat-long, living under the water. It cannot leave the water, so it cannot reach anyone on the rim or on dry stone. It lashes at anything in the water or hanging on the rope.
+- **Show It Before It Bites.** Describe the long shape and the ripples early. State plainly that the bridge is *past* the eel. Do not let a player run toward it without knowing.
+- **It Is Guarding Something.** It drags a pale shape (a previous visitor) toward the archway. A hero who kills it learns the archway is the only way on.
 - **Light.** Dim dusk comes down from the opening, and nothing deeper in is lit. A lantern matters here.
 :::
 @@|
@@ -289,16 +289,16 @@ The water is waist-deep and bitterly cold. Pillars rise out of it, and a rotted 
 | Leap for the bridge | DC 12 to 16 | the hero has no run-up or is hurt |
 | Climb the rope back up | DC 8 to 12 | frost, or both hands full |
 
-**Ways through.**
+**Ways Through.**
 
-- **Shoot it.** From the rim or the toppled pillar, a ranged hero can kill it before it reaches anyone. It is hurt by two or three good hits.
-- **Go around it.** Climb the toppled pillar and edge along the standing ones. Brawn rolls, one per stretch.
-- **Distract it.** Throw rations or a bloody rag to pull it to one side, then slip past.
-- **Make it leave.** Fire or loud noise makes it dive deep for a few turns.
-- **Skip the hall.** A hero who finds the chapel's side door never has to enter the water.
+- **Shoot It.** From the rim or the toppled pillar, a ranged hero can kill it before it reaches anyone. It is hurt by two or three good hits.
+- **Go Around It.** Climb the toppled pillar and edge along the standing ones. Brawn rolls, one per stretch.
+- **Distract It.** Throw rations or a bloody rag to pull it to one side, then slip past.
+- **Make It Leave.** Fire or loud noise makes it dive deep for a few turns.
+- **Skip the Hall.** A hero who finds the chapel's side door never has to enter the water.
 @@end
 
-**If it goes wrong.** A hero who drops to 0 here is alone and dying. Keep rescues rare and earned: a companion nearby, a rope, a quick hand. Do not add an unplanned one.
+**If It Goes Wrong.** A hero who drops to 0 here is alone and dying. Keep rescues rare and earned: a companion nearby, a rope, a quick hand. Do not add an unplanned one.
 
 <div style="break-before:page"></div>
 
@@ -314,27 +314,27 @@ A broad figure stands waist-deep in the water, wrapped in rusted chain from shou
 
 @@two
 :::steward
-- **The figure.** A drowned dead man bound by an iron collar and chain, a head taller than a hero. It never breathes, bleeds, or flinches. It will not step onto the dry step in front of the alcove. It wants one thing: the bell.
-- **The first bell.** A hand-sized bell of dull green metal, stamped like the coins, in the chest. The lid sits a finger open, a lure, as if someone wanted it found. A second hollow beside it shows a bell was taken earlier.
-- **The toll.** When the bell is lifted, the figure stops attacking and holds out an open hand. It takes only bell-stamped silver, one coin per loop of chain, and says "Ten" at the third loop. Plain coin slides off its palm and is lost. Ten coins free it; the collar splits and it says, "Not the rope. Not up. Not for them," then sinks.
+- **The Figure.** A drowned dead man bound by an iron collar and chain, a head taller than a hero. It never breathes, bleeds, or flinches. It will not step onto the dry step in front of the alcove. It wants one thing: the bell.
+- **The First Bell.** A hand-sized bell of dull green metal, stamped like the coins, in the chest. The lid sits a finger open, a lure, as if someone wanted it found. A second hollow beside it shows a bell was taken earlier.
+- **The Toll.** When the bell is lifted, the figure stops attacking and holds out an open hand. It takes only bell-stamped silver, one coin per loop of chain, and says "Ten" at the third loop. Plain coin slides off its palm and is lost. Ten coins free it; the collar splits and it says, "Not the rope. Not up. Not for them," then sinks.
 :::
 @@|
 **Ranges.**
 
 | Thing | Range | Use the high end when |
 | --- | --- | --- |
-| The figure's strike | 1d6 to 1d8, ignores most armor | the hero is in open water |
+| The figure's strike | 1d6 to 1d8, ignores most&nbsp;armor | the hero is in open water |
 | Its toughness | about 12 to 16 Brawn, no pain | arrows barely slow it |
 | Chain swing hits the chest or wall | grit, 1d4 | a hero is bent over the chest |
 | Stealth past it | DC 12 to 16 | the water is loud |
 | Toll | 10 silver | always, the number is part of the puzzle |
 
-**Ways through.**
+**Ways Through.**
 
-- **Pay the toll.** Ten stamped silver, one at a time. Best result: the figure is freed and tells them what it wanted.
-- **Take the bell.** Reach the dry step, grab the bell, and keep it between you and the figure. It will not attack while the bell is held. Ringing it nearby is a choice, not a trap. The stairs behind the chest lead up to the chapel.
-- **Fight it.** Possible, but it is tough, painless, and the chain turns blades. It never leaves the water, so heroes can retreat to the step.
-- **Learn what it is.** A hunter or healer can read the signs (no breath, no blood, a collar). Understanding may earn advantage.
+- **Pay the Toll.** Ten stamped silver, one at a time. Best result: the figure is freed and tells them what it wanted.
+- **Take the Bell.** Reach the dry step, grab the bell, and keep it between you and the figure. It will not attack while the bell is held. Ringing it nearby is a choice, not a trap. The stairs behind the chest lead up to the chapel.
+- **Fight It.** Possible, but it is tough, painless, and the chain turns blades. It never leaves the water, so heroes can retreat to the step.
+- **Learn What It Is.** A hunter or healer can read the signs (no breath, no blood, a collar). Understanding may earn advantage.
 @@end
 
 <div style="break-before:page"></div>
@@ -351,10 +351,10 @@ A ruined chapel, stone pews and broken beams, gray dark showing through the hole
 
 @@two
 :::steward
-- **The ambusher.** One of the collector's people, sent to take the first bell from whoever pays the toll and carry it to the second place. Bored, watching the front door, not the side one.
-- **The signal lantern.** A dark lantern with a red pane and two worn notches on the shutter, flashed in the same pattern. A signal answers from the dead tree: someone else waits outside.
-- **The two on the track.** Two more wait at the dead tree. Answered correctly, they walk up. Answered wrong, they come warily or not at all.
-- **What the heroes can learn.** Fresh boots, and older ones leading to the stair door and back. Bell-stamped coins on all three. The leader's oiled-cloth map shows the chapel, the dead tree, and a third mark east with a small bell and a "2." The note says: *Second toll, the drowned crossing. Bring the first.*
+- **The Ambusher.** One of the collector's people, sent to take the first bell from whoever pays the toll and carry it to the second place. Bored, watching the front door, not the side one.
+- **The Signal Lantern.** A dark lantern with a red pane and two worn notches on the shutter, flashed in the same pattern. A signal answers from the dead tree: someone else waits outside.
+- **The Two on the Track.** Two more wait at the dead tree. Answered correctly, they walk up. Answered wrong, they come warily or not at all.
+- **What the Heroes Can Learn.** Fresh boots, and older ones leading to the stair door and back. Bell-stamped coins on all three. The leader's oiled-cloth map shows the chapel, the dead tree, and a third mark east with a small bell and a "2." The note says: *Second toll, the drowned crossing. Bring the first.*
 :::
 @@|
 **Ranges.**
@@ -366,12 +366,12 @@ A ruined chapel, stone pews and broken beams, gray dark showing through the hole
 | Weapons | crossbow 1d8, sword 1d6 | the hero is cornered |
 | Their loot | 10 to 60 gold, 1 to 3 stamped silver each | the leader carries the most |
 
-**Ways through.**
+**Ways Through.**
 
-- **Ambush him.** He is unaware. A clean ambush does double damage, and a crit stacks on top.
-- **Talk, bluff, or pay.** He wants the bell, not a fight. A convincing bluff or a stamped coin can buy a few moments.
-- **Sneak past.** The front doors are past him, but a gap in the wall where a window used to be is thirty feet away and out of his line.
-- **Use his signal.** Flash the lantern as the notches suggest. If it works, the others walk into a trap, and waiting in the scrub beside the track gives advantage on the first shot. If it fails, they come wary.
+- **Ambush Him.** He is unaware. A clean ambush does double damage, and a crit stacks on top.
+- **Talk, Bluff, or Pay.** He wants the bell, not a fight. A convincing bluff or a stamped coin can buy a few moments.
+- **Sneak Past.** The front doors are past him, but a gap in the wall where a window used to be is thirty feet away and out of his line.
+- **Use His Signal.** Flash the lantern as the notches suggest. If it works, the others walk into a trap, and waiting in the scrub beside the track gives advantage on the first shot. If it fails, they come wary.
 @@end
 
 <div style="break-before:page"></div>
@@ -387,16 +387,16 @@ A pale mist hangs over the marsh. A stone road runs straight into it, awash to t
 
 @@two
 :::steward The Camp
-- **Whose it is.** The collector's people waited here before the chapel. The ash is days old and the boot prints match the ones in the chapel.
-- **In the pack.** Two healing supplies, a bundle of rations, a waterskin, and flint and steel. The pack is a backpack, +6 slots.
-- **The seal.** A brass seal the size of a coin on a leather cord, stamped with *three bells in a triangle*. Beside it, a folded note: *one bell paid, one bell paid, one bell owed*, with a sketch of the shrine.
+- **Whose It Is.** The collector's people waited here before the chapel. The ash is days old and the boot prints match the ones in the chapel.
+- **In the Pack.** Two healing supplies, a bundle of rations, a waterskin, and flint and steel. The pack is a backpack, +6 slots.
+- **The Seal.** A brass seal the size of a coin on a leather cord, stamped with *three bells in a triangle*. Beside it, a folded note: *one bell paid, one bell paid, one bell owed*, with a sketch of the shrine.
 :::
 @@|
 :::steward The Crossing
-- **The line.** If a bell rings in the open, figures rise from the reeds on both sides of the causeway, seven to nine of them, gray, swollen, with open palms. They stop at the water's edge and wait. None of them is armed or hostile.
-- **A fresh face.** One of them is newer than the rest: gray but not yet swollen, in a gambler's good vest, with a loop of loaded dice at his belt. This is Hob Roe, Tamsin's missing brother. He rang a bell at the rim, paid what he could, and ran short at the second toll. Let a hero who knew him recognize him. Paid his coin, he stops at the water and does not sink.
-- **The toll.** One stamped silver each. A tall one in a ferryman's coat is last. After it takes its coin it points to the island, then sinks.
-- **The risk.** If the heroes lack coin, or attack the line, the drowned turn on them. Treat each as a weaker version of the chained figure.
+- **The Line.** If a bell rings in the open, figures rise from the reeds on both sides of the causeway, seven to nine of them, gray, swollen, with open palms. They stop at the water's edge and wait. None of them is armed or hostile.
+- **A Fresh Face.** One of them is newer than the rest: gray but not yet swollen, in a gambler's good vest, with a loop of loaded dice at his belt. This is Hob Roe, Tamsin's missing brother. He rang a bell at the rim, paid what he could, and ran short at the second toll. Let a hero who knew him recognize him. Paid his coin, he stops at the water and does not sink.
+- **The Toll.** One stamped silver each. A tall one in a ferryman's coat is last. After it takes its coin it points to the island, then sinks.
+- **The Risk.** If the heroes lack coin, or attack the line, the drowned turn on them. Treat each as a weaker version of the chained figure.
 :::
 @@end
 
@@ -409,11 +409,11 @@ A pale mist hangs over the marsh. A stone road runs straight into it, awash to t
 | Stamped silver for the line | 9 | always |
 | Healing supplies in the pack | 1d6 Brawn per use, two uses | no change |
 
-**Ways through.**
+**Ways Through.**
 
-- **Pay the line.** Eight or nine coins buys a clear causeway. The ferryman will bargain.
-- **Ring from cover.** Position first (a hollow of fallen blocks above the water is good), then ring. Being ready is a reward. A party with no bell yet can use the handbell on the leader's belt.
-- **Wait for the collector.** The camp's owners will return. Heroes who ambush them get the seal sooner.
+- **Pay the Line.** Eight or nine coins buys a clear causeway. The ferryman will bargain.
+- **Ring from Cover.** Position first (a hollow of fallen blocks above the water is good), then ring. Being ready is a reward. A party with no bell yet can use the handbell on the leader's belt.
+- **Wait for the Collector.** The camp's owners will return. Heroes who ambush them get the seal sooner.
 
 <div style="break-before:page"></div>
 
@@ -423,24 +423,24 @@ A pale mist hangs over the marsh. A stone road runs straight into it, awash to t
 A squat windowless shrine stands on the island at the end of the causeway, beside a rotted wooden frame that once held bells.
 
 :::steward The Shrine
-- **The pedestal.** A round, low-roofed chamber lit green. A waist-high stone post holds the second bell on an iron hook, ringed by a channel of black water with **nine coin-sized hollows** on the rim.
-- **The nine coins.** One stamped silver in each hollow drains the channel and frees the bell. The number matches the line outside. Heroes who paid the drowned may be short.
-- **Taking the bell.** Both bells ring once together in a soft chord that carries across the marsh, so anyone on the shore knows where the heroes are.
+- **The Pedestal.** A round, low-roofed chamber lit green. A waist-high stone post holds the second bell on an iron hook, ringed by a channel of black water with **nine coin-sized hollows** on the rim.
+- **The Nine Coins.** One stamped silver in each hollow drains the channel and frees the bell. The number matches the line outside. Heroes who paid the drowned may be short.
+- **Taking the Bell.** Both bells ring once together in a soft chord that carries across the marsh, so anyone on the shore knows where the heroes are.
 :::
 
-**Ways through.**
+**Ways Through.**
 
-- **Swap the coins.** If short, the hollows accept any stamped coin. The camp or the track may supply more.
-- **Sneak, do not ring.** Without ringing, the line never rises, but the shrine door stays shut. Another way in is a lock or ritual.
+- **Swap the Coins.** If short, the hollows accept any stamped coin. The camp or the track may supply more.
+- **Sneak, Do Not Ring.** Without ringing, the line never rises, but the shrine door stays shut. Another way in is a lock or ritual.
 
 :::steward The Cell Below
 Once the channel drains, an iron ladder under the pedestal drops to a dry round cell with a low stone shelf. The **third bell** sits there among a drowned priest's offerings. Lifting it rings all three together and sinks the shelf, opening a **drain** to the marsh bank.
 
 - **Keepsakes.** Prayer beads, a bog-oak saint, a censer, vestments. Little worth, but an hour with them (Brain, DC 12) reveals what the bells do and may open a door in Tollbrook.
-- **Better than average.** *The sexton's bell-charm*, a silver bell on a cord (a +1/0 charm). *A bell-lantern* that never gutters, even wet; the drowned will not cross its glow.
-- **The bow.** In oilcloth on the shelf: *Hunter's Luck†*, a reusable bog-oak bow (500 gold, 3 charges). Cost 1 hits a named spot, 3 doubles damage too, 5 drops a foe to 0 Brawn.
-- **Silver bells.** About forty tiny silver bells, Tollbrook's old currency, good at face value in town.
-- **The three bells.** Rung together: the water ring shivers and a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
+- **Better than Average.** *The sexton's bell-charm*, a silver bell on a cord (a +1/0 charm). *A bell-lantern* that never gutters, even wet; the drowned will not cross its glow.
+- **The Bow.** In oilcloth on the shelf: *Hunter's Luck†*, a reusable bog-oak bow (500 gold, 3 charges). Cost 1 hits a named spot, 3 doubles damage too, 5 drops a foe to 0 Brawn.
+- **Silver Bells.** About forty tiny silver bells, Tollbrook's old currency, good at face value in town.
+- **The Three Bells.** Rung together: the water ring shivers and a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
 :::
 
 <div style="break-before:page"></div>
@@ -456,7 +456,7 @@ The note in the camp says *one bell owed*. This module leaves it open on purpose
 | want a short ending | in the cell under the shrine pedestal (this module's default) | a climb down that closes the loop |
 | want a mystery | missing altogether, with the collector holding a forgery | a hunt for who made the set |
 
-**Bell boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one, unless the hero carries all three: then it adds *Safe crossing* (Cost 4, a Greater boon): ring them, and for one scene the drowned and the water let the party pass unharmed. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). The hero has it only while carrying those two bells. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
+**Bell Boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one, unless the hero carries all three: then it adds *Safe crossing* (Cost 4, a Greater boon): ring them, and for one scene the drowned and the water let the party pass unharmed. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). The hero has it only while carrying those two bells. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
 
 | d6 | Boon | Cost | Effect |
 | --- | --- | --- | --- |
@@ -470,10 +470,10 @@ The note in the camp says *one bell owed*. This module leaves it open on purpose
 :::steward The Collector's Offer
 The module ends when the heroes meet the collector, at the camp, in Tollbrook, or wherever the seal leads. He is polite, patient, and plainly powerful, and he pushes one idea: *sell me the bells*. He is not a man to cross.
 
-- **The trade.** He buys the bells with loot: gold (50 to 100), a favor, a keepsake, or a lesson (he teaches one hero a Knack of your choosing). Haggling is a Brain roll, DC 12, and a good bargain adds a little more.
-- **More work.** Heroes who deal with him are offered further jobs, which is where the next adventure starts.
-- **Walking away.** They may refuse and keep the bells. He lets them go smiling, but they must watch their backs from then on.
-- **The three together.** He will not explain what they do. Heroes who studied the keepsakes already know.
+- **The Trade.** He buys the bells with loot: gold (50 to 100), a favor, a keepsake, or a lesson (he teaches one hero a Knack of your choosing). Haggling is a Brain roll, DC 12, and a good bargain adds a little more.
+- **More Work.** Heroes who deal with him are offered further jobs, which is where the next adventure starts.
+- **Walking Away.** They may refuse and keep the bells. He lets them go smiling, but they must watch their backs from then on.
+- **The Three Together.** He will not explain what they do. Heroes who studied the keepsakes already know.
 :::
 
 <div style="break-before:page"></div>
@@ -483,7 +483,7 @@ The module ends when the heroes meet the collector, at the camp, in Tollbrook, o
 Every number here is a range. Pick what fits the party, then say it in words at the table: a foe is *unfazed*, *hurting*, or *barely standing*. Keep exact numbers behind the screen.
 
 @@two
-**Foes at a glance.**
+**Foes at a Glance.**
 
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |
@@ -492,7 +492,7 @@ Every number here is a range. Pick what fits the party, then say it in words at 
 | Collector's agent | 6 to 10 | 1d6 to 1d8 | Lesser than the Rules' Soldier. Wary if the signal fails. Name two Sallis and Wick to carry on |
 | The drowned (each) | 5 to 8 | 1d4 to 1d6 | Peaceful until provoked or cheated |
 @@|
-**Hazards, in case the players ask.**
+**Hazards, in Case the Players Ask.**
 
 | Hazard | Range |
 | --- | --- |
@@ -507,15 +507,15 @@ These are the Steward's to bend. The core rules stay silent on falls on purpose.
 @@two
 **Treasure.**
 
-- **Bell-stamped silver.** Each stamped coin is a toll and also a clue. The module needs about 28 (10 chained figure, 9 line, 9 hollows). There are 30 at the rim, plus a few on each agent and in the camp.
-- **Plain coin and gear.** 10 to 60 gold on each agent. Two healing supplies, rations, flint and steel, a rope, a crossbow and bolts, a dark lantern, a backpack (+6 slots).
-- **The leader's pack.** 80 to 120 gold, the brass seal, a signet ring (a keepsake worth 20 gold), and a sealed note that only hints at the collector (a title, a Tollbrook street, a signature with the name torn off). It points toward him without naming him.
-- **Hob's dice.** Proof for Tamsin Roe, who pays 20 gold and answers one question about the collector.
+- **Bell-Stamped Silver.** Each stamped coin is a toll and also a clue. The module needs about 28 (10 chained figure, 9 line, 9 hollows). There are 30 at the rim, plus a few on each agent and in the camp.
+- **Plain Coin and Gear.** 10 to 60 gold on each agent. Two healing supplies, rations, flint and steel, a rope, a crossbow and bolts, a dark lantern, a backpack (+6 slots).
+- **The Leader's Pack.** 80 to 120 gold, the brass seal, a signet ring (a keepsake worth 20 gold), and a sealed note that only hints at the collector (a title, a Tollbrook street, a signature with the name torn off). It points toward him without naming him.
+- **Hob's Dice.** Proof for Tamsin Roe, who pays 20 gold and answers one question about the collector.
 - **Boons.** A hero carrying any two bells together gains a small Boon (see Bell boons). Freeing the chained figure or settling the drowned line peacefully earns another.
 @@|
 **Rewards.** Each bell recovered is a milestone, which also resets Catch Your Breath. Treasure carried home pays for growth at base. This module pays for cleverness: paying the tolls, reading the signs, finding the side door, and getting both bells out alive.
 
-**Consequences that stick.** A hero dragged out at 0 Brawn can wake missing something small (two fingers, a sense of balance) with a rehab cost to be paid somewhere safe. It should hurt but not end the story.
+**Consequences That Stick.** A hero dragged out at 0 Brawn can wake missing something small (two fingers, a sense of balance) with a rehab cost to be paid somewhere safe. It should hurt but not end the story.
 
 [[ART|Coin, seal, and bells|Black-and-white ink illustration, a small coin stamped with a bell beside a brass seal showing three bells in a triangle and a hand-sized bell, top-down, clean linework, laid on a flat surface. Wide landscape.]]
 @@end
@@ -526,13 +526,13 @@ These are the Steward's to bend. The core rules stay silent on falls on purpose.
 
 The module is a map, not a track. If a player has an idea that is fun and plausible, say yes, set a DC, and move on.
 
-**Rule of cool.**
+**Rule of Cool.**
 
 - A bold, clever, or stylish plan earns **advantage**, or an automatic success when the risk is small.
 - A bad roll on a cool plan still moves the story: the plan works but costs something.
 - Reward ideas the module does not mention, like swinging from the bell frame.
 
-**If the players...**
+**If the Players...**
 
 | ...do this | Try this |
 | --- | --- |
@@ -544,15 +544,15 @@ The module is a map, not a track. If a player has an idea that is fun and plausi
 | Skip the shrine | The bell frame is empty. Someone else takes the second bell, and the chase shifts to the third |
 | Want to talk to the figure | It speaks only in fragments. Let them guess. Guessing right is the reward |
 
-**Keep it moving.** If a scene stalls, ring the bell, send a new voice, or let the water rise. Never stop the game to look up a rule.
+**Keep It Moving.** If a scene stalls, ring the bell, send a new voice, or let the water rise. Never stop the game to look up a rule.
 
 :::steward Loose Ends
 Before the table breaks, check where each thread landed.
 
 - **Hob Roe.** Found at the end of the drowned line. His dice go to Tamsin for 20 gold and one answer.
-- **The chained figure and the drowned.** Freed or settled, and the Boon is earned or not.
-- **The chalk ring.** Decide who drew it as bait, and say so when a hero asks.
-- **The seal and the agents.** The leader's note points at the collector, and the seal names his people.
-- **The three bells.** Sold, kept, or studied. The collector is the last scene.
+- **The Chained Figure and the Drowned.** Freed or settled, and the Boon is earned or not.
+- **The Chalk Ring.** Decide who drew it as bait, and say so when a hero asks.
+- **The Seal and the Agents.** The leader's note points at the collector, and the seal names his people.
+- **The Three Bells.** Sold, kept, or studied. The collector is the last scene.
 - **Voss, Cassian, and the Reeve.** One of them may be the collector. The rest stay what they seem.
 :::

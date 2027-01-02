@@ -65,6 +65,7 @@ def npc(t):
         if not l.startswith('- ') or ': ' not in l: continue
         k, v = l[2:].split(': ', 1)
         v = v[:1].upper() + v[1:]; v = re.sub(r'\*(.+?)\*', r'<i>\1</i>', v)
+        k = ' '.join(w[:1].upper() + w[1:] for w in k.split())
         rows += f'<div class="r"><b>{k}</b> {v}</div>'
     return (f'<div class="npc"><div class="nh"><span class="nn">{name}</span><span class="nt">{title}</span></div>'
             f'<div class="nd">{md(desc)[3:-4]}</div>{rows}</div>')
@@ -116,18 +117,24 @@ def withcols(src):
 body = _dg(withcols(body_md))
 open(os.path.join(WORK, '_body.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{BODY_CSS}</style>{body}')
 
+THEME = os.path.join(HERE, 'theme-' + T('setting', 'Fantasy').lower() + '.css')
+
 def _revised():
     """Footer date, stamped automatically by source/revised.py (stamp file: <module>/.revised)."""
     import revised
     files = [SRC] + [os.path.join(HERE, n) for n in ('body.css', 'cover.css', os.path.join('..', 'typeset.py'))]
     for dp, _, fns in os.walk(os.path.join(WORK, 'art')):
         files += [os.path.join(dp, f) for f in fns]
+    files += [THEME] if os.path.exists(THEME) else []
     return revised.stamp(os.path.join(WORK, '.revised'), 'module', files, strip=r'^revised:.*\n')
 
 if T('revised'):
     print('note: front-matter "revised:" is ignored now; the date is stamped automatically (.revised)')
 UPD = _revised()
 title = T('title', 'Untitled Module'); setting = T('setting', 'Fantasy'); num = T('module', '1')
+if os.path.exists(THEME):   # a setting's own fonts (theme-<setting>.css), appended so it wins
+    theme = open(THEME).read(); BODY_CSS += theme; COVER_CSS += theme
+    open(os.path.join(WORK, '_body.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{BODY_CSS}</style>{body}')
 cover_art = T('cover', 'art/cover.png')
 cover_art_abs = os.path.join(WORK, cover_art)
 art_html = (f'<div class="ph art cva"><img src="file://{cover_art_abs}"></div>' if os.path.exists(cover_art_abs)
@@ -138,14 +145,14 @@ cover = (f'<div class="cv"><div style="display:flex;justify-content:space-betwee
          f'<span style="flex:1;text-align:left">Brain &amp; Brawn</span>'
          f'<span style="flex:1;text-align:center">{setting} &middot; Module <span class="dg">{num}</span></span>'
          f'<span style="flex:1;text-align:right">{T("tier", "New Players")}</span></div>'
-         f'<div class="cvt"><span>{title.lower()}</span></div>{art_html}'
+         f'<div class="cvt"><span>{title if os.path.exists(THEME) else title.lower()}</span></div>{art_html}'
          f'<div class="cvu" style="margin:0;color:#fff;font-size:14pt;letter-spacing:.02em;white-space:nowrap">{T("tagline")}</div>'
          f'<div class="cvf dg" style="margin-top:34pt">{T("credit")}</div></div>')
 FITJS = "<script>document.fonts.ready.then(function(){var t=document.querySelector('.cvt'),s=t.querySelector('span'),f=56,max=t.clientWidth-2*54*1.3333;while(s.getBoundingClientRect().width>max&&f>24){f-=1;t.style.fontSize=f+'pt'}})</script>"
 open(os.path.join(WORK, '_cover.html'), 'w').write(f'<!doctype html><meta charset=utf-8><style>{COVER_CSS}.cvt{{padding-left:54pt!important;padding-right:54pt!important}}</style>{cover}' + FITJS)
 
-fell = re.search(r"@font-face\{[^}]*IM Fell English SC[^}]*\}", BODY_CSS).group(0)
-foot = (f'<style>{fell}</style><div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px \'IM Fell English SC\';'
+face = re.search(r"@font-face\{[^}]*Special Elite[^}]*\}", BODY_CSS).group(0)
+foot = (f'<style>{face}</style><div style="width:100%;box-sizing:border-box;padding:0 0.5in;font:11px \'Special Elite\';'
         f'letter-spacing:.06em;color:#444;display:flex;justify-content:space-between"><span class="pageNumber"></span>'
         f'<span>Brain &amp; Brawn &nbsp;|&nbsp; {T("label") or f"Module {num}: {title}"} &nbsp;|&nbsp; Revised {UPD} &nbsp; {T("credit")}</span></div>')
 out_name = T('file') or f'Brain-and-Brawn-{setting}-Module-{num}-{slug(title).title().replace(" ", "")}.pdf'.replace('--', '-')

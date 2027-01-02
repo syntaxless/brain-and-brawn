@@ -7,7 +7,7 @@ edit here, rebuild, commit the source and the rebuilt PDFs together, open a PR.
 | --- | --- | --- |
 | `books/<setting>/` | Rules (`rules.html`), Players Reference (`qr.html`), Stewards Reference (`ref.html`), cover (`cover.html`) and `art/` for each setting | `pdfs/Brain-and-Brawn-<Setting>-{Rules,Players-Reference,Stewards-Reference}.pdf` |
 | `modules/<module>/` | One markdown file per module plus its `art/` | `pdfs/Brain-and-Brawn-<Setting>-Module-*.pdf` |
-| `character-sheets/<setting>/` | The two-page character sheet + quick reference as self-contained HTML (all five settings) | `pdfs/Brain-and-Brawn-Fantasy-Character-Sheet.pdf` |
+| `character-sheets/<setting>/` | The two-page character sheet + quick reference as self-contained HTML (all five settings and Pirate) | `pdfs/Brain-and-Brawn-Fantasy-Character-Sheet.pdf` |
 | `creator-kit/` | The Creator Kit docs, pieces and module renderer | `pdfs/Brain-and-Brawn-Creator-Kit.zip` (zip it up by hand; not yet scripted). The sample module PDF `pdfs/Brain-and-Brawn-Creator-Kit-Sample-Module.pdf` builds from `modules/creator-kit-sample/` |
 | `art-briefs/` | Art briefs and aspect ratios | (reference only) |
 | `legacy/` | The old build workspace (rules XML exports, generators, character sheet and character creator scripts) | Not yet wired up; see `legacy/README.md` |
@@ -68,3 +68,7 @@ Players Reference, Stewards Reference (all five settings) and the three Fantasy
 modules with identical text and page counts, and page images matching what's published
 (compared at low resolution). The only differences are the Fantasy boon Cost pages, which
 main was missing.
+
+## Pirate (unpublished draft)
+
+Pirate is a sixth setting, skinned from the Western books and the Fantasy character sheet with the Dec 19 rules. Its PDFs are excluded from Pages (`pdfs/Brain-and-Brawn-Pirate-*.pdf` in `.github/workflows/pages.yml`) until the author has reviewed it. No art yet: each slot prints its Midjourney prompt (`art-briefs/Brain-and-Brawn-Pirate-Art-Brief.md`). Release = delete that exclude line and add the setting to the site.

@@ -6,16 +6,16 @@ Copy this into your module and replace the sample text:
 
 ```markdown
 :::steward
-- **The threat.** What is here and what it wants.
-- **Show it before it bites.** The warning sign.
-- **It is guarding something.** What, and why it matters.
+- **The Threat.** What is here and what it wants.
+- **Show It Before It Bites.** The warning sign.
+- **It Is Guarding Something.** What, and why it matters.
 :::
 
 :::steward The Hidden Room
 A two-sentence description, then a short list.
 
-- **Personal items.** Worth little in coin.
-- **Better than average.** One or two good items.
+- **Personal Items.** Worth little in coin.
+- **Better than Average.** One or two good items.
 :::
 ```
 
