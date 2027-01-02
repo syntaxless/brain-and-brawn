@@ -37,7 +37,7 @@ Fantasy and module images as gray (this replaces the old `shrink.py` step, same 
 
 ## Settings
 
-Every module, the gazetteer and The Gullet exist once per setting: `modules/<setting>-<name>/` (fantasy, western, scifi, modern, victorian).
+Every module, the gazetteer and The Gullet exist once per setting: `modules/<setting>-<name>/` (fantasy, western, scifi, modern, victorian, pirate, ww2).
 Non-Fantasy builds add `modules/theme-<setting>.css` (`theme-sci-fi.css` for Sci-Fi): the setting's book fonts and a `zoom` that keeps page counts equal to Fantasy.
 
 ## Revised dates
