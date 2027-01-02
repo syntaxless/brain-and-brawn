@@ -1,21 +1,23 @@
 ---
-file: Brain-and-Brawn-Modern-Module-2-A-Ferrymans-Fare.pdf
-title: A Ferryman’s Fare
+file: Brain-and-Brawn-Modern-Module-2-The-Ferrymans-Fare.pdf
+title: The Ferryman’s Fare
 setting: Modern
 module: 2
 tier: Experienced Players
-tagline: The Brotherhood’s past comes knocking. How will you answer?
+tagline: A missing man wants his fare back. How will you answer?
 cover: art/cover.png
-coverprompt: A tall drowned ferryman in a sodden raincoat and brimmed hat holds a brass lantern aloft on a flooded causeway, in silhouette against an enormous full moon under a storm sky.
+coverprompt: A tall ferry pilot in a sodden raincoat and brimmed hat holds a hurricane lamp aloft on a flooded causeway, in silhouette against an enormous full moon under a storm sky.
 credit: ©2026 itschefff.ltd
 ---
 ## For the Steward
 
-A drowned ferryman follows whoever holds his token until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to melt them. This follows Module 1, *The Sunken Sanctum*.
+A man in a wet raincoat follows whoever holds a certain transit token, and he will not stop until his three key drives are back at the crossing. The heroes have seven nights to take them from Lucan Harrow, who means to destroy them. This follows Module 1, *The Sunken Station*.
 
-**The Secret.** The bells once told travelers the crossing was safe. A lay order in gray (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the chapel and shrine to hide them. Harrow's grandfather wore the gray.
+**The Secret.** The man is Cal Reyes, a ferry pilot reported drowned. He was carrying the drives to a county investigator when Gray Line Holdings, a company in gray vans, ran him off the crossing, took them and hid them in the old station. He lived. Harrow's grandfather founded Gray Line.
 
-**The Token.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
+**The Token.** The investigator will only meet whoever carries it. Reyes is hurt, sleepless and trusts nobody. He walks and asks questions by day. After dark, near water, he comes for the holder.
+
+**Want the Supernatural?** Nothing here needs it. If your table does, let Reyes have truly drowned, and let bullets pass through him. Keep the same numbers.
 
 **How to Use This Module.**
 
@@ -30,37 +32,37 @@ A drowned ferryman follows whoever holds his token until his three bells ring at
 | Area | What's there | The turn |
 | --- | --- | --- |
 | Tollbrook | A wet token and a stranger asking questions | Someone takes the token |
-| The Cressford run | A barge, a back road, a dry shed | The ferryman can be spoken to |
-| Cressford | Harrow's blue door and a bellfounder | The bells have a melting date |
-| Melt night | A crucible and three false bells | Harrow must be watching the wrong thing |
-| The drowned crossing | A flat stone and still reeds | What happens to the bells |
+| The Cressford run | A barge, a back road, a dry shed | The pilot can be talked to |
+| Cressford | Harrow's blue door and a scrapyard furnace | The drives have a melting date |
+| Melt night | A furnace and three dud drives | Harrow must be watching the wrong thing |
+| The crossing | A flat stone and still reeds | What happens to the drives |
 
-[[ART|Map of the road|Top-down hand-drawn map: a river town, a back road and a river running to a city, a ford with a shed, a causeway to a shrine island. No labels.]]
+[[ART|Map of the road|Top-down hand-drawn map: a river town, a back road and a river running to a city, a ford with a shed, a causeway to an island. No labels.]]
 
 <div style="break-before:page"></div>
 
 ## Tollbrook: The Token
 
-[[ART|Tollbrook tavern|A smoky roadside bar, a nervous young man holding up a wet silver token stamped with a bell, wet boot prints on the floor. Wide banner.]]
+[[ART|Tollbrook tavern|A smoky roadside bar, a nervous young man holding up a wet brass transit token, wet boot prints on the floor. Wide banner.]]
 
 :::read
-Pip leans in at the Drowned Lantern. "Tall guy. Soaked through, and it hasn't rained. Old brass lantern, burning green. He's asking about one of you."
+Pip leans in at the Drowned Lantern. "Tall guy. Soaked through, and it hasn't rained. Old lamp, green glass. He's asking about one of you."
 :::
 
-<div class="vig"><p>Worm took the token from Pip and heard one bell ring.</p></div>
+<div class="vig"><p>Worm took the token from Pip and heard a voice say it from the reeds.</p></div>
 <p class="vp">A clever hero can still be the one who is marked.</p>
 
 @@two
 :::steward
-- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
+- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the control room.
 - **No Deal with Harrow?** The Councilwoman gives the party Harrow's name and address.
 - **Pip** talks for 5 dollars and shows the token. He says the stranger has also stood under the Councilwoman's window.
-- **Maren Ashby**, the Councilwoman, explains what the token does, if she is asked well.
+- **Maren Ashby**, the Councilwoman, knows an old pilot's token when she sees one, if she is asked well.
 :::
 @@|
 **Ways Through.**
 
-- **Take the Token.** The ferryman now follows that hero.
+- **Take the Token.** The man now follows that hero.
 - **Leave It with Pip.** Pip is followed, and asks the party for help.
 - **Ask Around.** Wet boot prints lead to the water.
 @@end
@@ -71,7 +73,7 @@ Pip leans in at the Drowned Lantern. "Tall guy. Soaked through, and it hasn't ra
 
 ## The Cressford Run
 
-[[ART|The shepherd hut|A ruined fishing shed with half a roof above a river ford at night, a trip line in the weeds, a distant green lantern. Wide banner.]]
+[[ART|The shepherd hut|A ruined fishing shed with half a roof above a river ford at night, a trip line in the weeds, a distant green lamp. Wide banner.]]
 
 :::read
 The barge captain waves you aboard. Wet boot prints cross his deck, going on. None come off.
@@ -84,8 +86,8 @@ The barge captain waves you aboard. Wet boot prints cross his deck, going on. No
 :::steward
 - **Barge.** Quicker, but on water after dark.
 - **Back Road.** Slower, and dry as far as the ford. The bridge is washed out.
-- **The flea seller** will sell a spoon for the token. If he takes it, the curse is his.
-- **The Truce.** Once he can speak, he gives seven nights and the holder keeps the token. This is a milestone.
+- **The flea seller** will buy the token. If he takes it, the man is his problem.
+- **The Truce.** Once he believes the party are friends, he gives seven nights and the holder keeps the token. This is a milestone.
 :::
 @@|
 **Ranges.**
@@ -98,7 +100,7 @@ The barge captain waves you aboard. Wet boot prints cross his deck, going on. No
 **Ways Through.**
 
 - **Snare him** under the dry roof.
-- **Speak First.** Mercy shown to the drowned in Module 1 earns an answer.
+- **Speak First.** Mercy shown to the squatters in Module 1 earns an answer.
 - **Pass the token** on, and live with who took it.
 - **Keep moving** and stay away from water after dark.
 @@end
@@ -115,7 +117,7 @@ Dark comes early on the river. The barge slides between black banks, and the wat
 
 @@two
 :::steward
-- **His Ground.** After dark the ferryman can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
+- **His Ground.** He knows every yard of this river. After dark he can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
 - **The Ford.** The back road crosses a stone ford. It is shin-deep by day and swift at night.
 - **No Rescues from Nowhere.** A hero who goes under is pulled out only by someone beside them or on a rope.
 :::
@@ -145,19 +147,19 @@ Dark comes early on the river. The barge slides between black banks, and the wat
 Steps drop between leaning row houses to a blue door. Behind the house, one window hangs over the river.
 :::
 
-<div class="vig"><p>Worm bought rumors while Crow watched the stair. By sundown, over takeout, they knew the bells had four nights left.</p></div>
+<div class="vig"><p>Worm bought rumors while Crow watched the stair. By sundown, over takeout, they knew the drives had four nights left.</p></div>
 <p class="vp">Split up, roll, and compare notes.</p>
 
 @@two
 :::steward
-- **The Date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
+- **The Date.** Harrow has booked Osric Pennock, who runs a scrapyard furnace on Kiln Lane, to melt the drives in four nights.
 - **The Watch.** Sallis, the lean knife man from Module 1's agents, guards the door. A heavy case went in.
 - **Osric** has card debts of 60 dollars. He would do a great deal to clear them.
 :::
 @@|
 **Ways Through.**
 
-- **Swap Them.** Pay Osric's debts and have him dress up three scrap bells.
+- **Swap Them.** Pay Osric's debts and have him dress up three dud drives.
 - **Gamble** Osric for his help.
 - **Climb** to the river window and take the case (Brawn DC 16, slick brick; a fall is 1d6 into the river, with cold).
 - **Tell Harrow the truth** and see what he does.
@@ -169,21 +171,21 @@ Steps drop between leaning row houses to a blue door. Behind the house, one wind
 
 ## Melt Night
 
-[[ART|The foundry|A night foundry, a glowing crucible, a man in a gray overcoat with silver spectacles watching closely while a founder swaps bells behind him. Wide banner.]]
+[[ART|The foundry|A night scrapyard furnace, a glowing crucible, a man in a gray overcoat with silver spectacles watching closely while a worker swaps parts behind him. Wide banner.]]
 
 :::read
-The crucible throws orange light up the walls. Harrow stands close, gray coat buttoned, and does not blink.
+The furnace throws orange light up the walls. Harrow stands close, gray coat buttoned, and does not blink.
 :::
 
-<div class="vig"><p>Worm turned Harrow's own signet ring in the firelight and kept talking. Behind them, three bells changed places. "Done, Grandfather," said Harrow.</p></div>
+<div class="vig"><p>Worm turned Harrow's own signet ring in the firelight and kept talking. Behind them, three drives changed places. "Done, Grandfather," said Harrow.</p></div>
 <p class="vp">One hero holds the eye while another does the work.</p>
 
 @@two
 :::steward
-- **The Swap.** One hero holds Harrow's attention while Osric trades the bells. A signet ring makes a good distraction.
+- **The Swap.** One hero holds Harrow's attention while Osric trades the drives. A signet ring makes a good distraction.
 - **Success.** Harrow watches the fakes melt.
-- **Failure.** He sees. The party must grab the bells and run.
-- Real bells in hand are a milestone.
+- **Failure.** He sees. The party must grab the drives and run.
+- Real drives in hand are a milestone.
 :::
 @@|
 **Ranges.**
@@ -198,7 +200,7 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 
 - **Distract** with talk, a keepsake or a staged quarrel.
 - **Trip the breaker** and swap in the dark.
-- **Rush it** and carry the bells off.
+- **Rush it** and carry the drives off.
 @@end
 
 <div style="break-before:page"></div>
@@ -211,9 +213,9 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 
 @@two
 :::steward
-- **Who Is Here.** Harrow, who stays behind his hired men, and Sallis, who holds the door and does not want to kill. Two foundry workers take orders from Harrow.
+- **Who Is Here.** Harrow, who stays behind his hired men, and Sallis, who holds the door and does not want to kill. Two yard workers take orders from Harrow.
 - **The Spill.** A knocked crucible throws white-hot metal across the floor.
-- **If they get out,** the bells are real and in hand. That is a milestone.
+- **If they get out,** the drives are real and in hand. That is a milestone.
 :::
 @@|
 **Ranges.**
@@ -230,33 +232,33 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 
 - **Break for Kiln Lane** and lose them in the alleys.
 - **Hold the door** and fight one at a time.
-- **Turn Osric.** A founder who sees the lie may stand aside.
+- **Turn Osric.** A man who sees the lie may stand aside.
 @@end
 
 <div style="break-before:page"></div>
 
-## The Drowned Crossing
+## The Crossing
 
-[[ART|The crossing bells|Three small bells on a flat stone at the edge of still marsh water, a drowned ferryman rising from reeds with his hand held out. Wide banner.]]
+[[ART|The crossing bells|Three steel key drives on a flat stone at the edge of still marsh water, a man in a raincoat rising from the reeds with his hand held out. Wide banner.]]
 
 :::read
-Flat water, a flat stone, three bells. The reeds go still.
+Flat water, a flat stone, three drives. Far off, an outboard motor.
 :::
 
-<div class="vig"><p>Crow chambered a round, just in case. Worm rang the bells. The ferryman took back his token, said "Crossing's safe," and rested.</p></div>
+<div class="vig"><p>Crow chambered a round, just in case. Worm flashed the lamp. Reyes took back his token, said "Crossing's clear," and waited for the boat.</p></div>
 <p class="vp">Be ready, then let the peaceful answer happen.</p>
 
 @@two
 :::steward
-- **Ring Them.** He takes back his token and rests. This is a milestone.
-- **Then ask** what becomes of the bells.
-- **If they will not ring them**, he comes after dark when the seven nights are gone.
+- **Signal the Boat.** The investigator's boat comes in. Reyes takes back his token and leaves with the drives. This is a milestone.
+- **Or ask** him to leave one behind, and why.
+- **If they will not signal**, he comes after dark when the seven nights are gone.
 :::
 @@|
-**The Bells.**
+**The Drives.**
 
-- **Disguise and Hang Them.** Paint them black and grind off the stamps. They still work and Harrow can prove little.
-- **Carry Them Off.** The crossing falls silent. Decide who comes asking.
+- **Copy and Hide Them.** Keep a copy and sink the drives by the weir. Harrow can prove little.
+- **Carry Them Off.** The crossing goes quiet. Decide who comes asking.
 @@end
 
 <div style="break-before:page"></div>
@@ -265,15 +267,15 @@ Flat water, a flat stone, three bells. The reeds go still.
 
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |
-| The ferryman | 14 to 18 | 1d6 to 1d8 | Returns at dusk if beaten; only the bells end it |
+| The pilot | 14 to 18 | 1d6 to 1d8 | Slips away if beaten and returns at dusk; only the drives end it |
 | Sallis | 8 to 10 | 1d6 | Fights to hold the door, not to kill |
-| Foundry hired men (two) | 8 to 10 | 1d6 | Paid by the night; they quit when Harrow is shamed or gone |
+| Yard workers (two) | 8 to 10 | 1d6 | Paid by the night; they quit when Harrow is shamed or gone |
 | Lucan Harrow | 4 to 6 | 1d4 | Never raises his voice; stays behind his hired men |
 
-**Ferryman's Due.** The hero who rings the bells gains this boon (Cost 2, used like any boon in the Rules) while carrying the bells: one Brain roll succeeds without rolling.
+**Ferryman's Due.** The hero who flashes the lamp gains this boon (Cost 2, used like any boon in the Rules) while carrying the drives or the token: one Brain roll succeeds without rolling.
 
 :::steward Loose Ends
-- **Harrow** believes the bells are melted and expects a visit on Eel Stair next week. This leads into Module 3.
-- **Brother Cassian** in Tollbrook may know what the Gray Brothers wrote down.
-- **The far lantern** that searched the shrine is still unexplained. The ferryman is a natural answer.
+- **Harrow** believes the drives are melted and expects a visit on Eel Stair next week. This leads into Module 3.
+- **Brother Cassian** in Tollbrook may know what Gray Line filed away.
+- **The far lamp** that searched the control room is still unexplained. Reyes is a natural answer.
 :::
