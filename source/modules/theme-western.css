@@ -1,0 +1,11 @@
+/* Western edition: heading, label and body faces of the Western books. Loaded after body.css and cover.css. */
+@font-face{font-family:'Rye';src:url(FONT:rye) format('woff2')}
+@font-face{font-family:'Sancreek';src:url(FONT:sancreek) format('woff2')}
+h1,h2{font-family:'Rye',serif;text-transform:none}
+.cvt{font-family:'Rye',serif!important;text-transform:none}
+h3,th,.lab,.npc .nh{font-family:'Sancreek',sans-serif;font-weight:400;letter-spacing:.03em}
+b,strong{font-family:'Sancreek',sans-serif;font-weight:400;letter-spacing:.03em}
+.tag strong,.gn{font-family:inherit}
+h2{font-size:18pt}.npc .nh .nn{font-weight:400}
+h2::before,h2::after,h1::before,h1::after,.cvt::before,.cvt::after{content:"\2605";width:auto;height:auto;background:none;font:400 11pt/1 "DejaVu Sans",sans-serif;transform:translateY(-50%)}
+body{zoom:.96}
