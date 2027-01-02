@@ -79,6 +79,10 @@ main was missing.
 
 `books/ww2/` and `character-sheets/ww2/` are the WW2 skin: the Modern layout with the setting's words changed (scrip for money, wartime backgrounds, weapons, armor, boons and foes), same engine and numbers. Its headings use Stardos Stencil (OFL), inlined in the HTML. Build with `python3 source/books/build_books.py ww2` and `python3 source/character-sheets/build_sheets.py ww2`. Its art was made with ChatGPT. Released Jan 1, 2027.
 
+## Cozy
+
+Cozy is a village setting with no combat: `books/cozy/`, `character-sheets/cozy/`, `character-creator/cozy/` (from `creator/make_creators.py`) and `modules/cozy-*`. Same engine and numbers; fights become contests, weapons are tools, armor is comforts, and nobody dies (at 0 you are worn out). No magic unless the Steward adds it. Headings are Caprasimo (OFL), text Special Elite. Art is placeholder plates (see `art-briefs/Brain-and-Brawn-Cozy-Art-Brief.md`). Unpublished: Pages excludes its PDFs and creator.
+
 ## Pirate
 
 Pirate is a sixth setting, skinned from the Western books and the Fantasy character sheet with the Dec 19 rules. Released Jan 1, 2027. Its art was made with ChatGPT.
