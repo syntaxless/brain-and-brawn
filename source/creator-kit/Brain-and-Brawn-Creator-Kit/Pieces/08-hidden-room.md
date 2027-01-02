@@ -8,10 +8,10 @@ Copy this into your module and replace the sample text:
 :::steward The Hidden Room
 Describe the room in two sentences.
 
-- **Personal items.** Mostly things that matter to someone, worth little in coin.
-- **Better than average.** One or two clearly better items.
+- **Personal Items.** Mostly things that matter to someone, worth little in coin.
+- **Better than Average.** One or two clearly better items.
 - **Money.** A little coin in the local currency.
-- **The key.** What the heroes came for, and what it does with its partners.
+- **The Key.** What the heroes came for, and what it does with its partners.
 :::
 ```
 

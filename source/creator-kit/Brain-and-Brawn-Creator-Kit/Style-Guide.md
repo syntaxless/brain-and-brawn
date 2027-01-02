@@ -38,7 +38,7 @@ The short version: be brief, give ranges, give choices, leave room to breathe.
 | Use | Font |
 | --- | --- |
 | Title and area headings | Trade Winds |
-| Small headings, table headers | IM Fell English SC |
+| Small headings, table headers | Special Elite |
 | Body text and cover text | Special Elite |
 
 All three are free to use. The renderer embeds them, so you do not need to install them.
