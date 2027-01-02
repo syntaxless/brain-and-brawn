@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Make the Pirate and WW2 character creators.
+"""Make the Pirate, WW2 and Samurai character creators.
 
-Usage:  python3 source/creator/make_creators.py [pirate ww2]
+Usage:  python3 source/creator/make_creators.py [pirate ww2 samurai]
 
-Each is derived from a published creator (Pirate from Western, WW2 from Modern, the same
+Each is derived from a published creator (Pirate and Samurai from Western, WW2 from Modern, the same
 way their books are) plus the setting's own character sheet:
   page 1 art and fonts  source/character-sheets/<setting>/sheet.html
   page 2 (reference)    the built pdfs/...-Character-Sheet.pdf, so build the sheet first
@@ -67,6 +67,34 @@ SETTINGS = {
             ['Chaplain', 'Rites, comfort, talking folk down', 'A symbol of faith, 1 calming supply'],
             ['Diver', 'Deep water, wrecks, darkness', 'A hooked knife and a lamp'],
             ['Entertainer', 'Songs, rumors, high society', 'An instrument']]),
+    'samurai': dict(
+        base='western', base_name='Western', name='Samurai', race='Clan',
+        fonts={'ts': 'Reggae One', 'fell': None, 'elite': 'Special Elite'},
+        css={'Rye': 'Reggae One', 'Sancreek': 'Special Elite'},
+        boons='Techniques, tools or training.',
+        known='everyone in the village knows',
+        slots='Six slots to start. Belt pouch +2, satchel +4, traveling pack +6, wooden chest +4, pack horse +12. '
+              'Bundles of 6 small items share a slot. Money is free up to 1,000 mon.',
+        gear=gear(['Light weapon (dagger, sickle, throwing blades)', 'Standard weapon (sword, fighting staff, club)',
+                   'Bow or matchlock', 'Heavy ranged weapon', 'Two-hander',
+                   'Helmet or straw hat', 'Padded jacket or leather breastplate', 'Mail shirt or lamellar', 'Great armor',
+                   'Iron war fan', 'Arm guards', 'Charm, crest, hood or keepsake',
+                   'Good light (paper lantern, oil lamp)', 'Basic light, bundle of 6', 'Rations, bundle of 6 days',
+                   'Rope or chain, 50 ft', 'Grappling hook, pry bar, hammer and spikes, or similar tool', 'Lockpicks',
+                   'Healing supplies (bandages, sake)', 'Calming supplies (tea, incense)', ('Wooden chest', 20)]),
+        backgrounds=[
+            ['Shinobi', 'Sneaking, locks, climbing, traps', 'Lockpicks'],
+            ['Samurai', 'Drill, tactics, courtly manners', 'A leather breastplate'],
+            ['Healer', 'First aid, herbs, poisons', '2 healing supplies'],
+            ['Scribe', 'Letters, maps, law, forgery', 'A brush case and writing tools'],
+            ['Archer', 'Sharp eyes, ranged weapons, spotting', 'A bow and arrows'],
+            ['Boatman', 'Rivers, knots, swimming, weather', '50 ft of rope'],
+            ['Mountain Ascetic', 'Omens, shrines, the wilds', 'One random boon'],
+            ['Smith', 'Forge, repair, judging blades', 'A heavy hammer (as a club)'],
+            ['Gambler', 'Bluffing, odds, cheating', 'Loaded dice, fine clothes'],
+            ['Monk', 'Rites, comfort, talking folk down', 'Prayer beads, 1 calming supply'],
+            ['Hunter', 'Tracking, snares, nights outdoors', 'A skinning knife and a lamp'],
+            ['Performer', 'Songs, rumors, disguise', 'A flute or lute']]),
     'ww2': dict(
         base='modern', base_name='Modern', name='WW2', race='Unit',
         fonts={'ts': 'Stardos Stencil', 'fell': 'Barlow Condensed', 'elite': 'Courier Prime'},
@@ -114,9 +142,9 @@ def font(sheet, family):
     return m.group(1)
 
 
-def pirate_star(white):
-    """The Pirate books' nautical star, as a CSS url(), recoloured for a black page."""
-    book = open(os.path.join(ROOT, 'source/books/pirate/rules.html'), encoding='utf-8').read()
+def setting_mark(setting, white):
+    """The setting's heading mark (nautical star, shuriken), as a CSS url(), recoloured for a black page."""
+    book = open(os.path.join(ROOT, 'source/books', setting, 'rules.html'), encoding='utf-8').read()
     url = re.search(r'h1::after\{content:"";width:14pt;height:14pt;background:(url\("[^"]+"\))', book).group(1)
     return url.replace('%23000', '%23TMP').replace('%23fff', '%23000').replace('%23TMP', '%23fff') if white else url
 
@@ -141,6 +169,9 @@ def build(setting):
     html = sub(html, r'(?s)(?<=\n)\["Light weapon.*?\["(?:Horse or mule|Car)",50,0,0,\["pack"\]\]', c['gear'])
     html = sub(html, r'(?m)^var BGS=\[\[.*\]\];$', 'var BGS=' + json.dumps(c['backgrounds'], separators=(',', ':')) + ';')
 
+    if setting == 'samurai':
+        html = sub(html, r'" dollars"', '" mon"', None)
+
     # Fonts
     for old, new in c['css'].items():
         html = sub(html, f"'{old}'", f"'{new}'", None)
@@ -155,12 +186,12 @@ def build(setting):
     if setting == 'ww2':  # same size as in the WW2 books
         html = sub(html, r"format\('woff2'\);font-display:swap\}",
                    "format('woff2');font-display:swap\"+(k===\"Stardos Stencil\"?\";size-adjust:80%\":\"\")+\"}")
-    if setting == 'pirate':  # nautical stars in place of the Western five-point star
+    if setting in ('pirate', 'samurai'):  # the book's own marks in place of the Western five-point star
         mark = 'content:"";width:{0}px;height:{0}px;background:{1} center/contain no-repeat'
         html = sub(html, r'content:"\\2605";position:absolute;top:50%;font:400 12px/1 sans-serif;color:#fff',
-                   mark.format(15, pirate_star(True)) + ';position:absolute;top:50%')
+                   mark.format(15, setting_mark(setting, True)) + ';position:absolute;top:50%')
         html = sub(html, r'\.dv i::before\{content:"\\2605"\}',
-                   '.dv i::before{display:block;' + mark.format(16, pirate_star(True)) + '}')
+                   '.dv i::before{display:block;' + mark.format(16, setting_mark(setting, True)) + '}')
 
     # Site icons sit two folders up
     html = sub(html, r'href="\.\./(?=favicon|icons/)', 'href="../../', None)

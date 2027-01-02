@@ -1,0 +1,558 @@
+---
+file: Brain-and-Brawn-Samurai-Module-1-The-Sunken-Temple.pdf
+title: The Sunken Temple
+setting: Samurai
+module: 1
+tier: New Players
+tagline: Bells long silent ring out, luring you in. Was answering a mistake?
+cover: art/cover.png
+coverprompt: A leaning bell tower of a drowned temple rising from a sinkhole at dusk, a knotted rope hanging from a dead pine, a stack of bell-stamped coins in a chalk ring on a flat stone.
+credit: ©2026 itschefff.ltd
+---
+## For the Steward
+
+*The Sunken Temple* is a short delve for a small party of new heroes, about two sessions. An old temple above the village has slipped into a sinkhole, and something below keeps ringing a bell at night. Samurai, shinobi, monks and porters all fit the same party.
+
+**The Secret.** There are three bells. Each is a key, and each was meant to be carried away from the place that holds it. Someone is collecting all three. Two of them sit in two toll-rooms (the Chained Chamber and the Drowned Crossing), and the third is still owed. Coins stamped with a bell are the toll in every room, and a brass seal with three bells in a triangle marks the collector's people.
+
+**How to Use This Module.**
+
+- Boxes marked **Read aloud** are for the players. Everything else is for you.
+- Numbers are **ranges** you can bend. Use the low end for a careful hero and the high end for a bad position.
+- Every obstacle lists several **ways through**. If the players find a fifth way, take it.
+- Nothing here needs magic. If your table wants spirits, the chained guard and the marsh folk make fine drowned dead.
+- You have final say, so lean toward the players when it is unclear and reward cleverness (the rule of cool).
+
+**The Shape of the Delve.**
+
+| Area | What's there | The turn |
+| --- | --- | --- |
+| Kanebuchi | A marsh village, shops, healers, rumors | The silver is already in their pockets |
+| Flooded Hall | Rope down, black water, something long and hungry | Danger is shown before it bites |
+| Chained Chamber | A chained guard, a chest, the first bell | A toll, not a fight |
+| Broken Main Hall | A signal lantern and a patient ambusher | Someone wants the bell carried out |
+| Drowned Crossing | A causeway, a camp, masks in the reeds | A bigger toll, paid one coin at a time |
+| Shrine | Nine hollows, the second bell | The collector's seal and a third bell |
+
+[[ART|Map of the delve|Top-down hand-drawn dungeon map in black ink on white: the sinkhole rim at the left edge with marsh around it, a rope descending into a flooded pillared hall, a short tunnel to a chained chamber, a stair up to a ruined temple hall, a long straight causeway across marsh to a round shrine on an island. No labels.]]
+
+<div style="break-before:page"></div>
+
+## Kanebuchi: The Starting Village
+
+[[ART|Kanebuchi|Black-and-white ink illustration, a marsh-edge Japanese village at dusk, thatched roofs, a ferry landing on a brown channel, a small temple on a hill, small iron bells hung on every doorframe.|sm]]
+
+A marsh-edge village of about two hundred, half a day west of the sinkhole. The temple that sank twenty years ago was Kanebuchi's own, and the village still pays in its old bell-stamped silver. Use it as a starting point, a market, or a place the party passes through. Every person here is optional: introduce two or three per visit and let the party find the rest.
+
+:::read
+Kanebuchi sits where the road gives out into reeds: a dozen thatched roofs, a ferry landing on a brown channel, and a small new temple on the only hill. Smoke lies flat in the cold. Dogs bark once and fall silent. On every doorframe someone has hung a small iron bell, and none of them ring.
+:::
+
+**Who Lives Here.** Kanebuchi is small and out of the way, and mostly one people: marsh families who have farmed rice, fished and ferried here for generations. A few came in from the road (the Smith, the Silver Buyer, the Rival's crew), and the village still thinks of them as new. The nearest lord's officials come only at harvest, so people here settle their own trouble.
+
+@@two
+**Why the Heroes Are Here.** Any of these works, and several can stack:
+
+- The bell-silver in their pockets came from Kanebuchi, and they are tracing it.
+- The Headwoman posted a notice for hired swords and quiet hands, and the pay is good.
+- Kanebuchi is the last stop before the marsh road to a castle town, so they stopped to resupply.
+- A friend or relative of a hero lives here, or went missing here.
+@@|
+**How the Village Treats Outsiders.**
+
+- **Default: Wary but Polite.** Strangers are watched, not mistreated. People will sell, trade and talk, but they will not share secrets with someone they do not know.
+- **Warmer When:** the party pays in bell-silver, helps with the bell, bows to the bell-keeper or the ferry, or brings news from the road.
+- **Colder When:** the party draws steel in the street, asks too openly about the old temple, or flashes a lord's crest and expects to be obeyed.
+- **A Shift in Tone.** Once the bell rings again, the village turns inward. Doors slide shut. Use that to show the story moving.
+@@end
+
+:::steward
+**Who Is the Collector?** Tokubei is the obvious pick, so keep him an agent. Better twists: the **Headwoman** (she has the most to lose) or **Brother Kaian** (he knows the third bell). Leave it open and choose at your table.
+:::
+
+<div style="break-before:page"></div>
+
+## Kanebuchi: Where to Spend and Heal
+
+[[ART|Market street|Black-and-white pen illustration, a narrow muddy village street with a paper inn lantern, a smithy glowing, a goods stall with ropes and lanterns hanging out front, villagers glancing at strangers.]]
+| Place | Who | What's there |
+| --- | --- | --- |
+| The Wet Lantern (inn) | Gonta | Beds, meals, rumors, a safe place to Camp or pay rehab |
+| Granny Haru's Drying Room | Granny Haru, with Koume | Healing supplies, poultices, antivenom, rehab for lost fingers and bad breaks |
+| The Sick House | Sister Myoshin | Healing for a small fee; free care for the dying (but not the greedy) |
+| Bunzo's Goods | Bunzo | Rope, torches, lanterns, rice, gourds, carrying packs, chalk, a long pole |
+| The Forge | O-Kane | Daggers, short swords, bows, arrows, arrowheads, repairs |
+| The Hill Temple | Priest Shunkai | Blessings, a quiet word, a place to rest |
+| The Notice Board | none | Jobs, a reward poster, a torn notice about the bell |
+
+Prices are the Steward's call: cheap for friends, fair for strangers, steep for people who have been rude. Healing supplies heal 1d6. Rehab for a serious wound is around 100 mon.
+
+<div style="break-before:page"></div>
+
+## Kanebuchi: The People
+
+Each person has a **Knack**, a rumor that is **true**, one that is **false**, and a secret they will share only if **asked well**. Asked well means a good reason, a kind word, a favor, or a hero's Brain roll (DC 12 to 16).
+
+
+:::npc
+**Headwoman Fumi Ashida.** Fifties, weathered, ink-stained hands and a ring of keys. She runs the village and pays hired hands 50 mon.
+
+- Knack: *Everyone owes me a favor.*
+- True: the temple's offering box was never recovered.
+- False: she says the bell is "just settling stone."
+- Asked well: she paid a stranger to look into the sinkhole last month.
+:::
+
+:::npc
+**Gonta, the Innkeeper.** Round, cheerful, never lets a cup go empty. He runs the Wet Lantern.
+
+- Knack: *Hears everything over the bar.*
+- True: bell-silver turns up in strangers' sleeves.
+- False: the missing gambler "ran off with the pot."
+- Asked well: a quiet traveler pays in old silver and asks about the temple.
+:::
+
+:::npc
+**Shino, the Ferryman's Widow.** Tall and silent, with a boat pole hung over her door.
+
+- Knack: *Knows the marsh like her own hands.*
+- True: the marsh folk have never harmed anyone who paid.
+- False: the causeway is haunted by her husband.
+- Asked well: her husband paid the toll once and never said what it cost.
+:::
+
+:::npc
+**Brother Kaian, the Old Bell-Keeper.** Eighty, half-deaf, keeps the barred gate of the old temple.
+
+- Knack: *Remembers every bell by its voice.*
+- True: there were three bells, cast together.
+- False: the temple sank on purpose.
+- Asked well: the third bell was never in the tower. He will not say where, unless someone sits with him a while.
+:::
+
+:::npc
+**Tokubei, the Silver Buyer.** Sleek and polite, with a good robe and a brass pin.
+
+- Knack: *Always knows what a coin is worth.*
+- True: he pays above market for stamped silver.
+- False: he says he is collecting for a lord's curio room.
+- Asked well: the pin matches the seal in the Crossing camp. He is an agent, not the head.
+:::
+
+:::npc
+**Ren, the Missing Gambler's Sister.** Twenties, sharp, wants answers.
+
+- Knack: *Never lets go of a lead.*
+- True: her brother owed bell-silver to a stranger.
+- False: she thinks he is already dead.
+- Asked well: he left a note with her, to be opened if he did not return by the fifth night.
+:::
+
+:::npc
+**Kichi, the Ferry Boy.** Twelve, quick, O-Sato's son.
+
+- Knack: *Can slip through any crowd.*
+- True: he saw hooded men on the marsh road.
+- False: he claims he has been down the pit.
+- Asked well: he followed one to the camp.
+:::
+
+:::npc
+**Granny Haru, the Herbwife.** Brusque, smells of mugwort. The village's doctor.
+
+- Knack: *Knows what's in every cup.*
+- True: she sold healing supplies to men she did not recognize.
+- False: she says the water has turned bad.
+- Asked well: the gambler came to her sick.
+:::
+
+:::npc
+**Koume, the Herbwife's Apprentice.** Twenties, tired, minds the shop.
+
+- Knack: *Steady hands.*
+- True: Haru has been buying marsh moss in bulk.
+- False: she thinks the water is poisoned.
+- Asked well: she saw the quiet traveler buy bandages and a map case.
+:::
+
+:::npc
+**Sister Myoshin, the Nun.** Fifties, kind, runs the sick house by the temple gate.
+
+- Knack: *Calm in a crisis.*
+- True: she sat with Brother Kaian when he last spoke of the third bell.
+- False: she says the sinking was the will of heaven.
+- Asked well: she knows where the box went.
+:::
+
+:::npc
+**Bunzo, the Goods Seller.** Big, loud, honest.
+
+- Knack: *Never out of stock.*
+- True: he sold a hooded lantern with a red pane last week.
+- False: he says nothing has ever been stolen from him.
+- Asked well: he keeps a ledger of who bought what.
+:::
+
+:::npc
+**O-Kane, the Smith.** Wide shoulders, burn-scarred forearms.
+
+- Knack: *Reads a blade's history.*
+- True: she repaired a bow for the agents.
+- False: she says she is retiring.
+- Asked well: she knows the bell metal. It was not cast in Kanebuchi.
+:::
+
+:::npc
+**Priest Shunkai.** Gentle, anxious, serves the new temple on the hill.
+
+- Knack: *A voice people trust.*
+- True: he fears the old bell more than he admits.
+- False: he calls it a harmless ghost story.
+- Asked well: he has the sunken temple's old register, and a name in it is missing.
+:::
+
+:::npc
+**Kagero, the Rival Shinobi.** Cocky, well-equipped, with a crew of three.
+
+- Knack: *Always one step ahead.*
+- True: she has been to the rim twice and left.
+- False: she says she has seen the third bell.
+- Asked well: she will sell her half-drawn map for a favor.
+:::
+
+:::npc
+**Old Genta, the Fisherman.** Mutters and smells of eel.
+
+- Knack: *Reads the water.*
+- True: the great salamander is older than the village.
+- False: he says it only bites after dark.
+- Asked well: he once saw it nosing something shiny toward the archway.
+:::
+
+<div style="break-before:page"></div>
+
+## The Rim: Opening Scene
+
+[[ART|The rim|Black-and-white pen illustration, a leaning temple bell tower rising out of a sinkhole at dusk, a knotted rope hanging from a dead pine, a stack of old coins inside a smudged chalk ring on a flat stone at the edge.]]
+
+The heroes arrive at the sinkhole at dusk, with the bell already ringing in rumor. Start here, and let them look around before anyone climbs down.
+
+:::read
+Dusk, half a mile past the last rice field. The old hillside temple has slipped into a sinkhole, and its bell tower leans out of the earth like a broken finger. A knotted rope hangs over the edge, tied off to a dead pine, and below it a dark doorway shows a flooded hall. Damp air breathes out of it, and you hear a slow drip. Then, very faintly, a bell rings once. On a flat stone by the rim, someone has left a neat stack of old silver coins inside a ring of chalk, half smeared away by a sandal.
+:::
+
+:::steward
+- **The Coins.** Thirty tarnished silver coins, each stamped with a small bell. They are bait and also the toll. Taking them is not a roll if nobody is watching.
+- **The Bell.** The moment the last coin leaves the stone, the bell tolls again, closer. A thread under the stone runs down into the dark, and something below stirs.
+- **The Rope.** Tied off and holding, but frost-stiff. It is the way down, and it is the way back.
+- **Weather and Light.** Late autumn dusk, clear and cold, no moon. Under the lip it is already dark, so a light matters. Tell the players this before they choose.
+:::
+
+@@two
+**Why the Heroes Come, If Not from Kanebuchi.** Pick one, or let a player invent one:
+
+- A gambler took bell-stamped silver as a debt and was never seen again.
+- The village hired the heroes to find out why the bell rings at night.
+- A relative or friend followed the rumor into the pit.
+- A master or a clan elder wants to know where the silver comes from.
+@@|
+**Ways to Begin.** The heroes can take the silver, leave it, or lie hidden on the rim to see who comes for it. The rope is not the only way in: a patient hero who walks the rim can find the temple's old side door (see the Broken Main Hall) and enter from above.
+@@end
+
+<div style="break-before:page"></div>
+
+## The Flooded Hall
+
+[[ART|The Flooded Hall|Black-and-white ink illustration, a flooded temple hall with wooden pillars rising from black water, a toppled pillar like a ramp, a rotted rope bridge, long ripples hinting at a huge salamander beneath.]]
+
+A long hall with pillars standing out of waist-deep black water, a toppled pillar leaning against a standing one like a ramp, and a half-collapsed rope bridge near the far end. Under the bridge, a low archway leads on.
+
+:::read
+The water is waist-deep and bitterly cold. Pillars rise out of it, and a rotted rope bridge hangs near the far end. You smell wet wood and old incense. Ripples spread across the dark water toward you.
+:::
+
+@@two
+:::steward
+- **The Threat.** A great salamander, boat-long, living under the water. It will not leave the water, so it cannot reach anyone on the rim or on dry stone. It lashes at anything in the water or hanging on the rope.
+- **Show It Before It Bites.** Describe the long shape and the ripples early. State plainly that the bridge is *past* the beast. Do not let a player run toward it without knowing.
+- **It Is Guarding Something.** It drags a pale shape (a previous visitor) toward the archway. A hero who kills it learns the archway is the only way on.
+- **Light.** Dim dusk comes down from the opening, and nothing deeper in is lit. A lantern matters here.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range | Use the high end when |
+| --- | --- | --- |
+| Fall from the rope | 1d4 to 1d6 | the rope slips, or the hero is carrying a heavy load |
+| Salamander bite | 1d6 to 1d8 | the hero is in the water and surprised |
+| Its toughness | about 8 to 12 Brawn | the hero is alone and unprepared |
+| Leap for the bridge | DC 12 to 16 | the hero has no run-up or is hurt |
+| Climb the rope back up | DC 8 to 12 | frost, or both hands full |
+
+**Ways Through.**
+
+- **Shoot It.** From the rim or the toppled pillar, an archer can kill it before it reaches anyone. It is hurt by two or three good hits.
+- **Go Around It.** Climb the toppled pillar and edge along the standing ones. Brawn rolls, one per stretch.
+- **Distract It.** Throw rations or a bloody rag to pull it to one side, then slip past.
+- **Make It Leave.** Fire or loud noise makes it dive deep for a few turns.
+- **Skip the Hall.** A hero who finds the temple's side door never has to enter the water.
+@@end
+
+**If It Goes Wrong.** A hero who drops to 0 here is alone and dying. Keep rescues rare and earned: a companion nearby, a rope, a quick hand. Do not add an unplanned one.
+
+<div style="break-before:page"></div>
+
+## The Chained Chamber
+
+[[ART|The Chained Chamber|Black-and-white ink illustration, a huge gaunt guard in a cracked demon mask wrapped in rusted chain waist-deep in water, an alcove with a stone chest, iron hooks on the ceiling.]]
+
+A short flooded tunnel (fifteen feet, too low to draw a bow) opens into a larger chamber lit by a single oil lamp. A stone chest sits in a dry alcove at the far end, with a narrow stair climbing out of the water behind it. Rusted iron hooks line the ceiling, made to hang bells.
+
+:::read
+A broad figure stands waist-deep in the water, wrapped in rusted chain from shoulder to hip, its back mostly turned. A cracked demon mask hangs to one side of its face. It faces an alcove cut into the far wall, where a stone chest sits in the lamplight.
+:::
+
+@@two
+:::steward
+- **The Guard.** A starved giant of a man in an iron collar and chain, fed through a hole in the roof and dosed until he barely feels a blade. He will not step onto the dry step in front of the alcove. He wants one thing: the bell left where it is.
+- **The First Bell.** A hand-sized bell of dull green metal, stamped like the coins, in the chest. The lid sits a finger open, a lure, as if someone wanted it found. A second hollow beside it shows a bell was taken earlier.
+- **The Toll.** When the bell is lifted, the guard stops and holds out an open hand. He was promised his freedom for ten bell coins. He counts one for each loop of chain, says "Ten" at the third loop, and throws plain coin away. Ten coins and he unhooks the collar, says, "Not the rope. Not up. Not for them," and wades off into the dark.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range | Use the high end when |
+| --- | --- | --- |
+| The guard's strike | 1d6 to 1d8, ignores most&nbsp;armor | the hero is in open water |
+| His toughness | about 12 to 16 Brawn, feels little | arrows barely slow him |
+| Chain swing hits the chest or wall | grit, 1d4 | a hero is bent over the chest |
+| Stealth past him | DC 12 to 16 | the water is loud |
+| Toll | 10 silver | always, the number is part of the puzzle |
+
+**Ways Through.**
+
+- **Pay the Toll.** Ten stamped silver, one at a time. Best result: the man is free and tells them what he was guarding.
+- **Take the Bell.** Reach the dry step, grab the bell, and keep it between you and the guard. He will not swing at the bell. Ringing it nearby is a choice, not a trap. The stairs behind the chest lead up to the temple.
+- **Fight Him.** Possible, but he is tough, numb, and the chain turns blades. He never leaves the water, so heroes can retreat to the step.
+- **Read Him.** A hunter or healer can read the signs (the drugged eyes, the fresh rice husks, the collar). Understanding may earn advantage.
+@@end
+
+<div style="break-before:page"></div>
+
+## The Broken Main Hall
+
+[[ART|The Broken Main Hall|Black-and-white ink illustration, a ruined temple hall with a fallen roof, a hooded man seated on a step with a bow and a shuttered lantern, moonlight through holes in the roof.]]
+
+The stair from the Chained Chamber climbs ten minutes to a rotted sliding door and the main hall. The side door above the pit (for heroes who walked the rim) opens beside it, and that stair leads down to the chamber.
+
+:::read
+A ruined temple hall, cracked steps and broken beams, gray dark showing through the holes in the roof. Forty feet away, a man in a dark traveling cloak sits on the altar step with his back to you, a shuttered lantern at his feet and a strung bow across his knees. A bell-stamped coin turns between his fingers.
+:::
+
+@@two
+:::steward
+- **The Ambusher.** One of the collector's people, sent to take the first bell from whoever pays the toll and carry it to the second place. Bored, watching the front door, not the side one.
+- **The Signal Lantern.** A hooded lantern with a red pane and two worn notches on the shutter, flashed in the same pattern. A signal answers from the dead pine: someone else waits outside.
+- **The Two on the Track.** Two more wait at the dead pine. Answered correctly, they walk up. Answered wrong, they come warily or not at all.
+- **What the Heroes Can Learn.** Fresh sandal prints, and older ones leading to the stair door and back. Bell-stamped coins on all three. The leader's oiled-paper map shows the temple, the dead pine, and a third mark east with a small bell and a "2." The note says: *Second toll, the drowned crossing. Bring the first.*
+:::
+@@|
+**Ranges.**
+
+| Thing | Range | Use the high end when |
+| --- | --- | --- |
+| Each of his people | about 6 to 10 Brawn, Defense 10 to 12 | they are alert and armed |
+| Attack bonus | +1 to +3 | the hero is lit and exposed |
+| Weapons | bow 1d6, sword 1d6 | the hero is cornered |
+| Their loot | 10 to 60 mon, 1 to 3 stamped silver each | the leader carries the most |
+
+**Ways Through.**
+
+- **Ambush Him.** He is unaware. A clean ambush does double damage, and a crit stacks on top.
+- **Talk, Bluff, or Pay.** He wants the bell, not a fight. A convincing bluff or a stamped coin can buy a few moments.
+- **Slip Past.** The front doors are past him, but a gap in the wall where a screen used to be is thirty feet away and out of his sight.
+- **Use His Signal.** Flash the lantern as the notches suggest. If it works, the others walk into a trap, and waiting in the scrub beside the track gives advantage on the first shot. If it fails, they come wary.
+@@end
+
+<div style="break-before:page"></div>
+
+## The Drowned Crossing
+
+[[ART|The Drowned Crossing|Black-and-white ink illustration, a straight drowned stone causeway through misty reeds, figures in straw rain capes and pale masks standing with open palms on both sides, a ferryman in a wide hat at the end.]]
+About half a day east of the temple, a drowned stone causeway runs a hundred yards across a misty marsh to a small island. On the island stands a squat windowless shrine and a rotted wooden frame that once held bells. At the near bank is an old camp, recently used.
+
+:::read
+A pale mist hangs over the marsh. A stone road runs straight into it, awash to the shin, with tall reeds on both sides. At the far end, a squat shrine stands on a rise of stone beside an empty bell frame. At the near bank are two sleeping mats, a cold fire ring, and a heavy pack leaning against a boulder.
+:::
+
+@@two
+:::steward The Camp
+- **Whose It Is.** The collector's people waited here before the temple. The ash is days old and the sandal prints match the ones in the hall.
+- **In the Pack.** Two healing supplies, a bundle of rations, a water gourd, and flint and steel. The pack is a carrying frame, +6 slots.
+- **The Seal.** A brass seal the size of a coin on a cord, stamped with *three bells in a triangle*. Beside it, a folded note: *one bell paid, one bell paid, one bell owed*, with a sketch of the shrine.
+:::
+@@|
+:::steward The Crossing
+- **The Line.** If a bell rings in the open, figures rise from the reeds on both sides of the causeway, seven to nine of them, in straw rain capes and white masks, with open palms. These are the marsh folk, outcast boat families who have taken the toll since the temple fell. They stop at the water's edge and wait. They carry only poles.
+- **A Fresh Face.** One of them is newer than the rest, with a gambler's good vest under the straw and loaded dice at his belt. This is Hachi, Ren's missing brother. He rang a bell at the rim, paid what he could, and ran short at the second toll, so he works it off. Paid his coin, he pulls off the mask.
+- **The Toll.** One stamped silver each. A tall one in a ferryman's hat is last. After he takes his coin he points to the island, then slips away.
+- **The Risk.** If the heroes lack coin, or attack the line, the marsh folk fight from the water, where they are at home.
+:::
+@@end
+
+**Ranges.**
+
+| Thing | Range | Use the high end when |
+| --- | --- | --- |
+| The marsh folk (if provoked) | 5 to 8 Brawn, a strike of 1d4 to 1d6 | they surround a hero in water |
+| Crossing the causeway | no roll; Brawn DC 8 if it is dark or rushed | a hero is carrying a wounded companion |
+| Stamped silver for the line | 9 | always |
+| Healing supplies in the pack | 1d6 Brawn per use, two uses | no change |
+
+**Ways Through.**
+
+- **Pay the Line.** Eight or nine coins buys a clear causeway. The ferryman will bargain.
+- **Ring from Cover.** Position first (a hollow of fallen blocks above the water is good), then ring. Being ready is a reward. A party with no bell yet can use the handbell on the leader's belt.
+- **Wait for the Collector.** The camp's owners will return. Heroes who ambush them get the seal sooner.
+
+<div style="break-before:page"></div>
+
+## The Shrine
+
+[[ART|The Shrine|Black-and-white ink illustration, a round lamplit shrine, a stone post holding a small bell, a ring of black water with nine coin-sized hollows around it.|sm]]
+A squat windowless shrine stands on the island at the end of the causeway, beside a rotted wooden frame that once held bells.
+
+:::steward The Shrine
+- **The Pedestal.** A round, low-roofed chamber. A waist-high stone post holds the second bell on an iron hook, ringed by a channel of black water with **nine coin-sized hollows** on the rim.
+- **The Nine Coins.** Each hollow is a scale pan. One stamped silver in each trips a gate, drains the channel and frees the bell. The number matches the line outside. Heroes who paid the marsh folk may be short.
+- **Taking the Bell.** Both bells ring once together in a soft chord that carries across the marsh, so anyone on the shore knows where the heroes are.
+:::
+
+**Ways Through.**
+
+- **Swap the Coins.** If short, the hollows take any stamped coin. The camp or the track may supply more.
+- **Sneak, Do Not Ring.** Without ringing, the line never rises, but the shrine door stays barred. Another way in is a picked lock or the roof.
+
+:::steward The Cell Below
+Once the channel drains, an iron ladder under the pedestal drops to a dry round cell with a low stone shelf. The **third bell** sits there among a dead monk's offerings. Lifting it rings all three together and sinks the shelf, opening a **drain** to the marsh bank.
+
+- **Keepsakes.** Prayer beads, a carved guardian, a censer, robes. Little worth, but an hour with them (Brain, DC 12) reveals how the bells were used and may open a door in Kanebuchi.
+- **Better than Average.** *The bell-keeper's charm*, a silver bell on a cord (a +1/0 charm). *A storm lantern* that stays lit in any rain.
+- **The Bow.** In oiled cloth on the shelf: *Hunter's Luck†*, a reusable black lacquer bow (500 mon, 3 charges). Cost 1 hits a named spot, 3 doubles damage too, 5 drops a foe to 0 Brawn.
+- **Silver Bells.** About forty tiny silver bells, Kanebuchi's old currency, good at face value in the village.
+- **The Three Bells.** Rung together: a counterweight shifts and a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
+:::
+
+<div style="break-before:page"></div>
+
+## The Third Bell
+
+The note in the camp says *one bell owed*. This module leaves it open on purpose, so the Steward can fit it to the table. Pick one, mix them, or invent your own.
+
+| If the heroes... | The third bell could be... | And it leads to... |
+| --- | --- | --- |
+| want a bigger chase | held by the collector, in a castle town or a camp a few days off | a ride, a trade, or a night break-in |
+| want a moral choice | already in the heroes' own school, hidden under its floor | a question of who put it there |
+| want a short ending | in the cell under the shrine pedestal (this module's default) | a climb down that closes the loop |
+| want a mystery | missing altogether, with the collector holding a forgery | a hunt for who made the set |
+
+**Bell Boons.** One bell alone teaches nothing. A hero who carries any two bells together learns one small Boon from the marks cast inside them, and the third bell adds no second one, unless the hero carries all three: then it adds *Safe crossing* (Cost 4, a Greater boon): ring the old pattern, and for one scene the marsh folk let the party pass unharmed. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). The hero has it only while carrying those two bells. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
+
+| d6 | Boon | Cost | Effect |
+| --- | --- | --- | --- |
+| 1 | **Quiet step** | 2 | Pass unheard and unseen for a scene |
+| 2 | **Deep breath** | 1 | Hold your breath for minutes and shrug off cold water for a scene |
+| 3 | **Keen ear** | 1 | Advantage on one roll to notice danger or an ambush |
+| 4 | **Bell-guard** | 2 | Turn aside one hit as a reaction |
+| 5 | **Marsh sense** | 1 | Never lost in a marsh for a day; you feel the safe ground |
+| 6 | **Toll paid** | 3 | Reroll one failed roll |
+
+:::steward The Collector's Offer
+The module ends when the heroes meet the collector, at the camp, in Kanebuchi, or wherever the seal leads. He is polite, patient, and plainly powerful, and he pushes one idea: *sell me the bells*. He is not a man to cross.
+
+- **The Trade.** He buys the bells with loot: coin (50 to 100 mon), a favor, a keepsake, or a lesson (he teaches one hero a Knack of your choosing). Haggling is a Brain roll, DC 12, and a good bargain adds a little more.
+- **More Work.** Heroes who deal with him are offered further jobs, which is where the next adventure starts.
+- **Walking Away.** They may refuse and keep the bells. He lets them go smiling, but they must watch their backs from then on.
+- **The Three Together.** He will not explain what they do. Heroes who studied the keepsakes already know.
+:::
+
+<div style="break-before:page"></div>
+
+## Foes, Treasure, and Rewards
+
+Every number here is a range. Pick what fits the party, then say it in words at the table: a foe is *unfazed*, *hurting*, or *barely standing*. Keep exact numbers behind the screen.
+
+@@two
+**Foes at a Glance.**
+
+| Foe | Brawn | Hits for | Notes |
+| --- | --- | --- | --- |
+| Great salamander | 8 to 12 | 1d6 to 1d8 | Water only; flees fire and noise |
+| The chained guard | 12 to 16 | 1d6 to 1d8 | Never leaves the water; stops when the bell is held |
+| Collector's agent | 6 to 10 | 1d6 to 1d8 | Lesser than the Rules' Soldier. Wary if the signal fails. Name two Jubei and Yasu to carry on |
+| Marsh folk (each) | 5 to 8 | 1d4 to 1d6 | Peaceful until provoked or cheated |
+@@|
+**Hazards, in Case the Players Ask.**
+
+| Hazard | Range |
+| --- | --- |
+| A fall of about 10 feet | 1d4, or 1d6 for a bad landing |
+| A fall onto stone or from a rotten ledge | 1d6 |
+| Cold water, a few turns in | 1d4 Brawn or disadvantage on climbing |
+| Collapsing masonry | 1d6 to 1d8, Brawn DC 12 to dodge |
+@@end
+
+These are the Steward's to bend. The core rules stay silent on falls on purpose.
+
+@@two
+**Treasure.**
+
+- **Bell-Stamped Silver.** Each stamped coin is a toll and also a clue. The module needs about 28 (10 chained guard, 9 line, 9 hollows). There are 30 at the rim, plus a few on each agent and in the camp.
+- **Plain Coin and Gear.** 10 to 60 mon on each agent. Two healing supplies, rations, flint and steel, a rope, a bow and arrows, a hooded lantern, a carrying frame (+6 slots).
+- **The Leader's Pack.** 80 to 120 mon, the brass seal, a carved seal case (a keepsake worth 20 mon), and a sealed note that only hints at the collector (a title, a Kanebuchi street, a signature with the name torn off). It points toward him without naming him.
+- **Hachi Himself.** Brought home, Ren pays 20 mon and answers one question about the collector.
+- **Boons.** A hero carrying any two bells together learns a small Boon (see Bell boons). Freeing the chained guard or settling with the marsh folk peacefully earns another.
+@@|
+**Rewards.** Each bell recovered is a milestone, which also resets Catch Your Breath. Treasure carried home pays for growth at base. This module pays for cleverness: paying the tolls, reading the signs, finding the side door, and getting both bells out alive.
+
+**Consequences That Stick.** A hero dragged out at 0 Brawn can wake missing something small (two fingers, a sense of balance) with a rehab cost to be paid somewhere safe. It should hurt but not end the story.
+
+[[ART|Coin, seal, and bells|Black-and-white ink illustration, a small coin stamped with a bell beside a brass seal showing three bells in a triangle and a hand-sized temple bell, top-down.]]
+@@end
+
+<div style="break-before:page"></div>
+
+## Going Off-Script
+
+The module is a map, not a track. If a player has an idea that is fun and plausible, say yes, set a DC, and move on.
+
+**Rule of Cool.**
+
+- A bold, clever, or stylish plan earns **advantage**, or an automatic success when the risk is small.
+- A bad roll on a cool plan still moves the story: the plan works but costs something.
+- Reward ideas the module does not mention, like swinging from the bell frame.
+
+**If the Players...**
+
+| ...do this | Try this |
+| --- | --- |
+| Leave the coins alone | The bell tolls anyway at midnight, and the salamander stirs. They can still be baited in |
+| Skip the pit and walk the rim | The side door to the Broken Main Hall is waiting, with a wounded agent or a clue |
+| Kill the agents and take the map | They arrive at the Crossing with the advantage of knowing the place |
+| Leave the agents alive | The collector sends more, wary, and the camp is guarded |
+| Hoard the silver | The marsh folk turn hostile, and the shrine stays shut. Make the cost visible before they pay it |
+| Skip the shrine | The bell frame is empty. Someone else takes the second bell, and the chase shifts to the third |
+| Want to talk to the guard | He speaks only in fragments. Let them guess. Guessing right is the reward |
+
+**Keep It Moving.** If a scene stalls, ring the bell, send a new voice, or let the water rise. Never stop the game to look up a rule.
+
+:::steward Loose Ends
+Before the table breaks, check where each thread landed.
+
+- **Hachi.** Found at the end of the line. Bringing him home to Ren earns 20 mon and one answer.
+- **The Guard and the Marsh Folk.** Freed or settled, and the Boon is earned or not.
+- **The Chalk Ring.** Decide who drew it as bait, and say so when a hero asks.
+- **The Seal and the Agents.** The leader's note points at the collector, and the seal names his people.
+- **The Three Bells.** Sold, kept, or studied. The collector is the last scene.
+- **Tokubei, Kaian, and the Headwoman.** One of them may be the collector. The rest stay what they seem.
+:::
