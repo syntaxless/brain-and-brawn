@@ -1,6 +1,6 @@
 ---
-file: Brain-and-Brawn-Western-Module-1-The-Sunken-Sanctum.pdf
-title: The Sunken Sanctum
+file: Brain-and-Brawn-Western-Module-1-The-Sunken-Mission.pdf
+title: The Sunken Mission
 setting: Western
 module: 1
 tier: New Players
@@ -11,9 +11,9 @@ credit: ©2026 itschefff.ltd
 ---
 ## For the Steward
 
-*The Sunken Sanctum* is a short delve for a small party of new heroes, about two sessions. A building at the edge of the heroes' base (a chapel, a stamp mill, a water tower) has dropped into a sinkhole, and something below keeps ringing a bell at night. This is the Western edition. Other settings get their own tailored versions.
+*The Sunken Mission* is a short dig for a small party of new heroes, about two sessions. A building at the edge of the heroes' base (a mission, a stamp mill, a water tower) has dropped into an old silver working, and something below keeps ringing a bell at night. This is the Western edition. Other settings get their own tailored versions.
 
-**The Secret.** There are three bells. Each is a key, and each was meant to be carried away from the place that holds it. Someone is collecting all three. Two of them sit in two toll-rooms (the Chained Chamber and the Drowned Crossing), and the third is still owed. Silver dollars stamped with a bell are the toll in every room, and a brass seal with three bells in a triangle marks the collector's people.
+**The Secret.** There are three mission bells. Each is a key, and each was meant to be carried away from the place that holds it. A rail agent is buying up all three. Two of them sit in two toll-rooms (the Chained Chamber and the Drowned Crossing), and the third is still owed. Silver dollars stamped with a bell are the toll in every room, and a brass seal with three bells in a triangle marks the rail agent's people.
 
 **How to Use This Module.**
 
@@ -22,7 +22,7 @@ credit: ©2026 itschefff.ltd
 - Every obstacle lists several **ways through**. If the players find a fifth way, take it.
 - The module is a framework, like the rules: you have final say, so lean toward the players when it is unclear and reward cleverness (the rule of cool).
 
-**The Shape of the Delve.**
+**The Shape of the Dig.**
 
 | Area | What's there | The turn |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ credit: ©2026 itschefff.ltd
 | Chained Chamber | A chained dead thing, a strongbox, the first bell | A toll, not a fight |
 | Sunken Chapel | A signal lantern and a patient bushwhacker | Someone wants the bell carried out |
 | Drowned Crossing | A causeway, a camp, a line of the drowned | A bigger toll, paid one dollar at a time |
-| Shrine | Nine hollows, the second bell | The collector's seal and a third bell |
+| Reliquary | Nine hollows, the second bell | The rail agent's seal and a third bell |
 
 [[ART|Map of the delve|Top-down hand-drawn map: sinkhole rim, rope down into a flooded hall, a tunnel to a chamber, a stair to a ruined chapel, a long causeway to a round shrine on an island. No labels.]]
 
@@ -66,7 +66,7 @@ Tollbrook sits where the wagon road gives out into cane and cottonwood: a dozen 
 @@end
 
 :::steward
-**Who Is the Collector?** Voss is the obvious pick, so keep him an agent. Better twists: the **Mayor** (she has the most to lose) or **Brother Cassian** (he knows the third bell). Leave it open and choose at your table.
+**Who Is the Rail Agent?** Voss is the obvious pick, so keep him an agent. Better twists: the **Mayor** (she has the most to lose) or **Brother Cassian** (he knows the third bell). Leave it open and choose at your table.
 :::
 
 <div style="break-before:page"></div>
@@ -135,7 +135,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 - Knack: *Always knows what a coin is worth.*
 - True: he pays above market for stamped silver.
 - False: he says he is collecting for a museum back East.
-- Asked well: the pin matches the seal in the Crossing camp. He is an agent, not the head.
+- Asked well: the pin matches the seal in the Crossing camp. He is a go-between, not the head.
 :::
 
 :::npc
@@ -196,7 +196,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 **Hild Ironhand, the Blacksmith.** Wide shoulders, burn-scarred forearms.
 
 - Knack: *Reads a gun's history.*
-- True: she repaired a shotgun for the agents.
+- True: she repaired a shotgun for the hired guns.
 - False: she says she is retiring.
 - Asked well: she knows the bell metal. It was not cast in this territory.
 :::
@@ -237,7 +237,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 The heroes arrive at the sinkhole at dusk, with the bell already ringing in rumor. Start here, and let them look around before anyone climbs down.
 
 :::read
-Dusk, half a mile past the last homestead. The old mission church has dropped into a sinkhole, and its bell tower leans out of the earth like a broken finger. A knotted lariat hangs over the edge, dallied off to a dead cottonwood, and below it a dark doorway shows a flooded hall. Damp air breathes out of it, and you hear a slow drip. Then, very faintly, a bell rings once. On a flat rock by the rim, someone has left a neat stack of old silver dollars inside a ring of chalk, half scuffed away by a boot.
+Dusk, half a mile past the last homestead. The old mission church has dropped into an old silver working, and its bell tower leans out of the earth like a broken finger. A knotted lariat hangs over the edge, dallied off to a dead cottonwood, and below it a dark doorway shows a flooded hall. Damp air breathes out of it, and you hear a slow drip. Then, very faintly, a bell rings once. On a flat rock by the rim, someone has left a neat stack of old silver dollars inside a ring of chalk, half scuffed away by a boot.
 :::
 
 :::steward
@@ -350,7 +350,7 @@ A ruined chapel, split pews and broken beams, gray dark showing through the hole
 
 @@two
 :::steward
-- **The Bushwhacker.** One of the collector's people, sent to take the first bell from whoever pays the toll and carry it to the second place. Bored, watching the front door, not the side one.
+- **The Bushwhacker.** One of the rail agent's people, sent to take the first bell from whoever pays the toll and carry it to the second place. Bored, watching the front door, not the side one.
 - **The Signal Lantern.** A bull's-eye lantern with a red pane and two worn notches on the shutter, flashed in the same pattern. A signal answers from the dead cottonwood: someone else waits outside.
 - **The Two on the Trail.** Two more wait at the dead tree. Answered correctly, they walk up. Answered wrong, they come warily or not at all.
 - **What the Heroes Can Learn.** Fresh boot prints, and older ones leading to the stair door and back. Bell-stamped dollars on all three. The leader's oilcloth map shows the chapel, the dead tree, and a third mark east with a small bell and a "2." The note says: *Second toll, the drowned crossing. Bring the first.*
@@ -378,17 +378,17 @@ A ruined chapel, split pews and broken beams, gray dark showing through the hole
 ## The Drowned Crossing
 
 [[ART|The Drowned Crossing|A straight drowned stone causeway through misty river cane, pale swollen figures with open palms rising on both sides, a ferryman in a long coat at the end. Wide landscape.]]
-About half a day east of the chapel, a drowned stone causeway runs a hundred yards across a misty slough to a small island. On the island stands a squat windowless shrine and a rotted wooden frame that once held bells. At the near bank is an old camp, recently used.
+About half a day east of the chapel, a drowned stone causeway runs a hundred yards across a misty slough to a small island. On the island stands a squat windowless reliquary and a rotted wooden frame that once held bells. At the near bank is an old camp, recently used.
 
 :::read
-A pale mist hangs over the slough. A stone road runs straight into it, awash to the shin, with tall cane on both sides. At the far end, a squat shrine stands on a rise of stone beside an empty bell frame. At the near bank are two bedrolls, a cold fire ring, and a heavy pack leaning against a boulder.
+A pale mist hangs over the slough. A stone road runs straight into it, awash to the shin, with tall cane on both sides. At the far end, a squat reliquary stands on a rise of stone beside an empty bell frame. At the near bank are two bedrolls, a cold fire ring, and a heavy pack leaning against a boulder.
 :::
 
 @@two
 :::steward The Camp
-- **Whose It Is.** The collector's people waited here before the chapel. The ash is days old and the boot prints match the ones in the chapel.
+- **Whose It Is.** The rail agent's people waited here before the chapel. The ash is days old and the boot prints match the ones in the chapel.
 - **In the Pack.** Two healing supplies, a bundle of rations, a canteen, and matches in a tin. The pack is a backpack, +6 slots.
-- **The Seal.** A brass seal the size of a dollar on a leather cord, stamped with *three bells in a triangle*. Beside it, a folded note: *one bell paid, one bell paid, one bell owed*, with a sketch of the shrine.
+- **The Seal.** A brass seal the size of a dollar on a leather cord, stamped with *three bells in a triangle*. Beside it, a folded note: *one bell paid, one bell paid, one bell owed*, with a sketch of the reliquary.
 :::
 @@|
 :::steward The Crossing
@@ -412,16 +412,16 @@ A pale mist hangs over the slough. A stone road runs straight into it, awash to 
 
 - **Pay the Line.** Eight or nine dollars buys a clear causeway. The ferryman will bargain.
 - **Ring from Cover.** Position first (a hollow of fallen blocks above the water is good), then ring. Being ready is a reward. A party with no bell yet can use the handbell on the leader's belt.
-- **Wait for the Collector.** The camp's owners will return. Heroes who ambush them get the seal sooner.
+- **Wait for the Rail Agent.** The camp's owners will return. Heroes who ambush them get the seal sooner.
 
 <div style="break-before:page"></div>
 
-## The Shrine
+## The Reliquary
 
 [[ART|The Shrine|A round green-lit shrine, a stone post holding a small bell, a ring of black water with nine coin-sized hollows around it. Wide landscape.]]
-A squat windowless shrine stands on the island at the end of the causeway, beside a rotted wooden frame that once held bells.
+A squat windowless reliquary stands on the island at the end of the causeway, beside a rotted wooden frame that once held bells.
 
-:::steward The Shrine
+:::steward The Reliquary
 - **The Pedestal.** A round, low-roofed chamber lit green. A waist-high stone post holds the second bell on an iron hook, ringed by a channel of black water with **nine dollar-sized hollows** on the rim.
 - **The Nine Dollars.** One stamped silver in each hollow drains the channel and frees the bell. The number matches the line outside. Heroes who paid the drowned may be short.
 - **Taking the Bell.** Both bells ring once together in a soft chord that carries across the slough, so anyone on the shore knows where the heroes are.
@@ -430,16 +430,16 @@ A squat windowless shrine stands on the island at the end of the causeway, besid
 **Ways Through.**
 
 - **Swap the Silver.** If short, the hollows accept any stamped dollar. The camp or the trail may supply more.
-- **Sneak, Do Not Ring.** Without ringing, the line never rises, but the shrine door stays shut. Another way in is a lock or ritual.
+- **Sneak, Do Not Ring.** Without ringing, the line never rises, but the reliquary door stays shut. Another way in is a lock or ritual.
 
 :::steward The Cell Below
 Once the channel drains, an iron ladder under the pedestal drops to a dry round cell with a low stone shelf. The **third bell** sits there among a drowned priest's offerings. Lifting it rings all three together and sinks the shelf, opening a **drain** to the river bank.
 
 - **Keepsakes.** Prayer beads, a carved wooden saint, a censer, vestments. Little worth, but an hour with them (Brain, DC 12) reveals what the bells do and may open a door in Tollbrook.
 - **Better Than Average.** *The sexton's bell charm*, a silver bell on a cord (a +1/0 charm). *A bell lantern* that never gutters, even wet; the drowned will not cross its glow.
-- **The Rifle.** In oilcloth on the shelf: *Hunter's Luck†*, a reusable walnut-stocked rifle (500 dollars, 3 charges). Cost 1 hits a named spot, 3 doubles damage too, 5 drops a foe to 0 Brawn.
+- **The Rifle.** In oilcloth on the shelf: *Dead-Eye Rifle†*, a reusable walnut-stocked rifle (500 dollars, 3 charges). Cost 1 hits a named spot, 3 doubles damage too, 5 drops a foe to 0 Brawn.
 - **Silver Bells.** About forty tiny silver bells, Tollbrook's old trade money, good at face value in town.
-- **The Three Bells.** Rung together: the water ring shivers and a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
+- **The Three Bells.** Rung together: the water ring shivers and a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the rail agent informed, or skip him.
 :::
 
 <div style="break-before:page"></div>
@@ -450,24 +450,24 @@ The note in the camp says *one bell owed*. This module leaves it open on purpose
 
 | If the heroes... | The third bell could be... | And it leads to... |
 | --- | --- | --- |
-| want a bigger chase | held by the collector, in a city, a ranch, or a camp a few days off | a ride, a trade, or a holdup |
+| want a bigger chase | held by the rail agent, in a city, a ranch, or a camp a few days off | a ride, a trade, or a holdup |
 | want a moral choice | already in the heroes' own base, hidden in the building that sank | a question of who put it there |
-| want a short ending | in the cell under the shrine pedestal (this module's default) | a climb down that closes the loop |
-| want a mystery | missing altogether, with the collector holding a forgery | a hunt for who made the set |
+| want a short ending | in the cell under the reliquary pedestal (this module's default) | a climb down that closes the loop |
+| want a mystery | missing altogether, with the rail agent holding a forgery | a hunt for who made the set |
 
-**Bell Boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one, unless the hero carries all three: then it adds *Safe crossing* (Cost 4, a Greater boon): ring them, and for one scene the drowned and the water let the party pass unharmed. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). The hero has it only while carrying those two bells. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
+**Bell Boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one, unless the hero carries all three: then it adds *Ferryman's leave* (Cost 4, a Greater boon): ring them, and for one scene the drowned and the water let the party pass unharmed. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). The hero has it only while carrying those two bells. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
 
 | d6 | Boon | Cost | Effect |
 | --- | --- | --- | --- |
-| 1 | **Quiet step** | 2 | Pass unheard and unseen for a scene |
-| 2 | **Deep breath** | 1 | Hold your breath for minutes and shrug off cold water for a scene |
-| 3 | **Ringing ear** | 1 | Advantage on one roll to notice danger or an ambush |
-| 4 | **Bell ward** | 2 | Turn aside one hit as a reaction |
+| 1 | **Coyote step** | 2 | Pass unheard and unseen for a scene |
+| 2 | **Catfish lungs** | 1 | Hold your breath for minutes and shrug off cold water for a scene |
+| 3 | **Owl's ear** | 1 | Advantage on one roll to notice danger or an ambush |
+| 4 | **Saint's guard** | 2 | Turn aside one hit as a reaction |
 | 5 | **River sense** | 1 | Never lost in the bottoms for a day; you feel the safe ground |
-| 6 | **Toll paid** | 3 | Reroll one failed roll |
+| 6 | **Silver paid** | 3 | Reroll one failed roll |
 
-:::steward The Collector's Offer
-The module ends when the heroes meet the collector, at the camp, in Tollbrook, or wherever the seal leads. He is polite, patient, and plainly powerful, and he pushes one idea: *sell me the bells*. He is not a man to cross.
+:::steward The Rail Agent's Offer
+The module ends when the heroes meet the rail agent, at the camp, in Tollbrook, or wherever the seal leads. He is polite, patient, and plainly powerful, and he pushes one idea: *sell me the bells*. He is not a man to cross.
 
 - **The Trade.** He buys the bells with loot: gold (50 to 100 dollars' worth), a favor, a keepsake, or a lesson (he teaches one hero a Knack of your choosing). Haggling is a Brain roll, DC 12, and a good bargain adds a little more.
 - **More Work.** Heroes who deal with him are offered further jobs, which is where the next adventure starts.
@@ -488,7 +488,7 @@ Every number here is a range. Pick what fits the party, then say it in words at 
 | --- | --- | --- | --- |
 | Giant alligator gar | 8 to 12 | 1d6 to 1d8 | Water only; flees fire and noise |
 | The chained figure | 12 to 16 | 1d6 to 1d8 | Never leaves the water; stops when the bell is held |
-| Collector's hired gun | 6 to 10 | 1d6 to 1d8 | Lesser than the Rules' Soldier. Wary if the signal fails. Name two Sallis and Wick to carry on |
+| Rail Agent's hired gun | 6 to 10 | 1d6 to 1d8 | Lesser than the Rules' Soldier. Wary if the signal fails. Name two Sallis and Wick to carry on |
 | The drowned (each) | 5 to 8 | 1d4 to 1d6 | Peaceful until provoked or cheated |
 @@|
 **Hazards, in Case the Players Ask.**
@@ -508,8 +508,8 @@ These are the Steward's to bend. The core rules stay silent on falls on purpose.
 
 - **Bell-stamped Silver.** Each stamped dollar is a toll and also a clue. The module needs about 28 (10 chained figure, 9 line, 9 hollows). There are 30 at the rim, plus a few on each agent and in the camp.
 - **Plain Money and Gear.** 10 to 60 dollars on each agent. Two healing supplies, rations, matches, a rope, a shotgun and shells, a bull's-eye lantern, a backpack (+6 slots).
-- **The Leader's Pack.** 80 to 120 dollars, the brass seal, a signet ring (a keepsake worth 20 dollars), and a sealed note that only hints at the collector (a title, a Tollbrook street, a signature with the name torn off). It points toward him without naming him.
-- **Hob's Dice.** Proof for Tamsin Roe, who pays 20 dollars and answers one question about the collector.
+- **The Leader's Pack.** 80 to 120 dollars, the brass seal, a signet ring (a keepsake worth 20 dollars), and a sealed note that only hints at the rail agent (a title, a Tollbrook street, a signature with the name torn off). It points toward him without naming him.
+- **Hob's Dice.** Proof for Tamsin Roe, who pays 20 dollars and answers one question about the rail agent.
 - **Boons.** A hero carrying any two bells together gains a small Boon (see Bell boons). Freeing the chained figure or settling the drowned line peacefully earns another.
 @@|
 **Rewards.** Each bell recovered is a milestone, which also resets Catch Your Breath. Treasure carried home pays for growth at base. This module pays for cleverness: paying the tolls, reading the signs, finding the side door, and getting both bells out alive.
@@ -537,10 +537,10 @@ The module is a map, not a track. If a player has an idea that is fun and plausi
 | --- | --- |
 | Leave the silver alone | The bell tolls anyway at midnight, and the gar stirs. They can still be baited in |
 | Skip the hole and walk the rim | The side door in the Sunken Chapel is waiting, with a wounded agent or a clue |
-| Kill the agents and take the map | They arrive at the Crossing with the advantage of knowing the place |
-| Leave the agents alive | The collector sends more, wary, and the camp is guarded |
-| Hoard the silver | The drowned turn hostile, and the shrine stays shut. Make the cost visible before they pay it |
-| Skip the shrine | The bell frame is empty. Someone else takes the second bell, and the chase shifts to the third |
+| Kill the hired guns and take the map | They arrive at the Crossing with the advantage of knowing the place |
+| Leave the hired guns alive | The rail agent sends more, wary, and the camp is guarded |
+| Hoard the silver | The drowned turn hostile, and the reliquary stays shut. Make the cost visible before they pay it |
+| Skip the reliquary | The bell frame is empty. Someone else takes the second bell, and the chase shifts to the third |
 | Want to talk to the figure | It speaks only in fragments. Let them guess. Guessing right is the reward |
 
 **Keep It Moving.** If a scene stalls, ring the bell, send a new voice, or let the water rise. Never stop the game to look up a rule.
@@ -551,7 +551,7 @@ Before the table breaks, check where each thread landed.
 - **Hob Roe.** Found at the end of the drowned line. His dice go to Tamsin for 20 dollars and one answer.
 - **The Chained Figure and the Drowned.** Freed or settled, and the Boon is earned or not.
 - **The Chalk Ring.** Decide who drew it as bait, and say so when a hero asks.
-- **The Seal and the Agents.** The leader's note points at the collector, and the seal names his people.
-- **The Three Bells.** Sold, kept, or studied. The collector is the last scene.
-- **Voss, Cassian, and the Mayor.** One of them may be the collector. The rest stay what they seem.
+- **The Seal and the Hired Guns.** The leader's note points at the rail agent, and the seal names his people.
+- **The Three Bells.** Sold, kept, or studied. The rail agent is the last scene.
+- **Voss, Cassian, and the Mayor.** One of them may be the rail agent. The rest stay what they seem.
 :::

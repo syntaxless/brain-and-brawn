@@ -11,9 +11,9 @@ credit: ©2026 itschefff.ltd
 ---
 ## For the Steward
 
-Harrow hires the heroes to fetch an old book, and the book shows what his family owes: a stolen lamp, or the eldest of the house, at midwinter. The heroes decide whether he is saved and who pays. This follows Module 2, *A Ferryman’s Fare*.
+Harrow hires the heroes to fetch an old diary, and the diary shows what his family owes: a stolen lamp, or the eldest of the house, at midwinter. The heroes decide whether he is saved and who pays. This follows Module 2, *A Ferryman’s Fare*.
 
-**The Secret.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Wife of the lower river. The debt falls due this midwinter, the sixtieth. Lucan Harrow, of the blood, must hand her the lamp and mean it. He also holds 23 indentures and notes of debt that bind families to him.
+**The Secret.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamplighter's Widow of the lower river. The debt falls due this midwinter, the sixtieth. Lucan Harrow, of the blood, must hand her the lamp and mean it. He also holds 23 indentures and notes of debt that bind families to him.
 
 **How to Use This Module.**
 
@@ -31,7 +31,7 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 | --- | --- | --- |
 | Eel Stair | A paid job with careful terms | The wording matters |
 | The Tollbrook road | Sallis, with secret orders | An enemy can be won |
-| Cassian's room | A book beside an open stove | The debt has a date |
+| Cassian's room | A diary beside an open stove | The debt has a date |
 | The drowned mill | A washerwoman and a stuck wheel | The lamp is found |
 | The indentures | A locked house | The families can be freed |
 | The mill pond | A boat with no light | Someone pays |
@@ -45,10 +45,10 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 [[ART|Harrow's study|A cramped study by lamplight, a polite gentleman in silver spectacles sliding a purse across a desk, a drawer full of tied papers. Wide banner.]]
 
 :::read
-"My grandfather's order kept a book," Harrow says. "A man in Tollbrook has it. Bring it to me unopened."
+"My grandfather's order kept a diary," Harrow says. "A man in Tollbrook has it. Bring it to me unopened."
 :::
 
-<div class="vig"><p>Worm argued loudly about money while quietly changing one word. Harrow agreed to a book delivered "entire", and never said it could not be read.</p></div>
+<div class="vig"><p>Worm argued loudly about money while quietly changing one word. Harrow agreed to a diary delivered "entire", and never said it could not be read.</p></div>
 <p class="vp">Haggle the terms, not only the price.</p>
 
 @@two
@@ -85,7 +85,7 @@ Sallis walks a pace behind and says little until the second mile.
 
 @@two
 :::steward
-- **His Orders.** Silence Cassian if he has read the book.
+- **His Orders.** Silence Cassian if he has read the diary.
 - **His Bind.** Their late father's indenture binds "one grown son" to "honest service". If Sallis fails, his brother Wick, the young marksman among Module 1's agents, takes it.
 - **The Loophole.** An order to silence a man is not honest service.
 :::
@@ -119,17 +119,17 @@ Sallis walks a pace behind and says little until the second mile.
 [[ART|Cassian's room|An old sexton in a tiny garret, a gray-hide book on the table, an iron stove with its door open and firelight spilling. Wide banner.]]
 
 :::read
-A gray-hide book lies on the table. The stove door beside it stands open.
+A gray-hide diary lies on the table. The stove door beside it stands open.
 :::
 
-<div class="vig"><p>Worm told the truth, kindly. Cassian looked at the stove, then slid the whole book across the table.</p></div>
+<div class="vig"><p>Worm told the truth, kindly. Cassian looked at the stove, then slid the whole diary across the table.</p></div>
 <p class="vp">The truth is a move too.</p>
 
 @@two
 :::steward
 - **He asks** who sent them.
 - **The price** is a promise that what was taken goes back.
-- **The book** puts the lamp under the wheel of the drowned mill below Cressford. This is a milestone.
+- **The diary** puts the lamp under the wheel of the drowned mill below Cressford. This is a milestone.
 :::
 @@|
 **Ranges.**
@@ -141,7 +141,7 @@ A gray-hide book lies on the table. The stove door beside it stands open.
 **Ways Through.**
 
 - **Tell the Truth.**
-- **Lie well**, and risk the book going in the stove.
+- **Lie well**, and risk the diary going in the stove.
 - **Snatch it** before it burns.
 @@end
 
@@ -278,7 +278,7 @@ Upstairs, a young man stops shouting. Through the study door, a lamp burns on a 
 - Asked well: he knows which window overlooks the river.
 :::
 
-**Between Places.** Heal in Tollbrook, deliver releases, sit with Pip (one paper was his father's). The Magistrate will carry 20 of them. Cassian names the Lamp Wife and hands over a sheet of things the order still owes.
+**Between Places.** Heal in Tollbrook, deliver releases, sit with Pip (one paper was his father's). The Magistrate will carry 20 of them. Cassian names the Lamplighter's Widow and hands over a sheet of things the order still owes.
 
 <div style="break-before:page"></div>
 
@@ -309,7 +309,7 @@ Two nights before midwinter, a punt slides out with no light. A boy is poling. H
 
 - **Stop the Boat.**
 - **Persuade Harrow** to mean it.
-- **Call her by name**, Annet (from the mill woman, Cassian, his book or Harrow's letter).
+- **Call her by name**, Annet (from the mill woman, Cassian, his diary or Harrow's letter).
 @@end
 
 <div style="break-before:page"></div>
@@ -357,7 +357,7 @@ The lamp catches. Out past the reeds, Annet wades toward a small figure coming t
 
 Annet is not a foe. She bargains.
 
-**Rewards.** The rest of Harrow's fee if collected while he lives, 180 pounds in his trunks with good clothes and spectacles, the book, and his unfinished letter to Annet.
+**Rewards.** The rest of Harrow's fee if collected while he lives, 180 pounds in his trunks with good clothes and spectacles, the diary, and his unfinished letter to Annet.
 
 :::steward Loose Ends
 - **Cassian's sheet** lists a key, a wedding ring, a child's wooden horse and more. Use them as side jobs.
