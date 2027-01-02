@@ -30,8 +30,7 @@ jobs:
             --exclude 'source' --exclude 'skins' --exclude 'creator-templates' \
             --exclude 'README.md' --exclude 'CLAUDE.md' \
             --exclude 'pdfs/Brain-and-Brawn-*-The-Gullet.pdf' \
-            --exclude 'pdfs/Brain-and-Brawn-*-Module-4-Flood-Night.pdf' \
-            --exclude 'pdfs/Brain-and-Brawn-Pirate-*.pdf'
+            --exclude 'pdfs/Brain-and-Brawn-*-Module-4-Flood-Night.pdf'
           du -sh _site
       - uses: actions/upload-pages-artifact@v3
       - id: deployment
