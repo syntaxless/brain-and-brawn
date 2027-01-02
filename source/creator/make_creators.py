@@ -164,10 +164,6 @@ def build(setting):
 
     # Site icons sit two folders up
     html = sub(html, r'href="\.\./(?=favicon|icons/)', 'href="../../', None)
-    # Narrow phones: no room for "tap to fold" beside the heading
-    html = sub(html, '</style>\n<style id="fontcss">', '@media(max-width:389px){.bar .aux{display:none}}</style>\n<style id="fontcss">') \
-        if '</style>\n<style id="fontcss">' in html else sub(html, '<style id="fontcss">', '<style>@media(max-width:389px){.bar .aux{display:none}}</style><style id="fontcss">')
-
     # Sheet art: page 1 as vectors, page 2 as the built PDF page
     svg = sheet[sheet.index('<svg'):sheet.index('</svg>')]
     svg = re.sub(r'(?s)<style>.*?</style>', '', svg[svg.index('>') + 1:])
