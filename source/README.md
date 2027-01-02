@@ -7,7 +7,7 @@ edit here, rebuild, commit the source and the rebuilt PDFs together, open a PR.
 | --- | --- | --- |
 | `books/<setting>/` | Rules (`rules.html`), Players Reference (`qr.html`), Stewards Reference (`ref.html`), cover (`cover.html`) and `art/` for each setting | `pdfs/Brain-and-Brawn-<Setting>-{Rules,Players-Reference,Stewards-Reference}.pdf` |
 | `modules/<module>/` | One markdown file per module plus its `art/` | `pdfs/Brain-and-Brawn-<Setting>-Module-*.pdf` |
-| `character-sheets/<setting>/` | The two-page character sheet + quick reference as self-contained HTML (all five settings and Pirate) | `pdfs/Brain-and-Brawn-Fantasy-Character-Sheet.pdf` |
+| `character-sheets/<setting>/` | The two-page character sheet + quick reference as self-contained HTML (all seven settings) | `pdfs/Brain-and-Brawn-Fantasy-Character-Sheet.pdf` |
 | `creator-kit/` | The Creator Kit docs, pieces and module renderer | `pdfs/Brain-and-Brawn-Creator-Kit.zip` (zip it up by hand; not yet scripted). The sample module PDF `pdfs/Brain-and-Brawn-Creator-Kit-Sample-Module.pdf` builds from `modules/creator-kit-sample/` |
 | `art-briefs/` | Art briefs and aspect ratios | (reference only) |
 | `legacy/` | The old build workspace (rules XML exports, generators, character sheet and character creator scripts) | Not yet wired up; see `legacy/README.md` |
@@ -16,9 +16,9 @@ edit here, rebuild, commit the source and the rebuilt PDFs together, open a PR.
 
 ```sh
 pip install pypdf playwright pillow markdown
-python3 source/books/build_books.py            # all five settings, or e.g. `fantasy`
+python3 source/books/build_books.py            # all six settings, or e.g. `fantasy`
 python3 source/modules/build_modules.py         # all modules, or e.g. `fantasy-3-by-lamp-light`
-python3 source/character-sheets/build_sheets.py [setting] # character sheets (all five by default)
+python3 source/character-sheets/build_sheets.py [setting] # character sheets (all six by default)
 ```
 
 If Playwright can't find its own Chromium, set `BNB_CHROMIUM=/path/to/chromium`.
@@ -44,8 +44,8 @@ source. Different: today's date and the new hash. Same: the old date stays, so a
 Commit the stamp file with the PDF. A document with no stamp yet starts at the date of its last commit (today if uncommitted).
 
 - Modules (including the gazetteer and handouts): stamp file `<module>/.revised`; inputs are the module `.md` (any old `revised:` line is ignored), its `art/`, `body.css`, `cover.css`, `typeset.py`.
-- Books, all five settings: stamp file `books/<setting>/.revised`, one entry each for Rules (`rules.html`, `cover.html`), Players Reference (`qr.html`) and Stewards Reference (`ref.html`), plus the art each page uses, `pdf.py` and `typeset.py`. Each setting's `pdf.py` footer reads `BNB_REVISED`.
-- Character sheets, all five settings: stamp file `character-sheets/<setting>/.revised`; input is `sheet.html`. `build_sheets.py` adds `Revised <date>` to both footer lines.
+- Books, all six settings: stamp file `books/<setting>/.revised`, one entry each for Rules (`rules.html`, `cover.html`), Players Reference (`qr.html`) and Stewards Reference (`ref.html`), plus the art each page uses, `pdf.py` and `typeset.py`. Each setting's `pdf.py` footer reads `BNB_REVISED`.
+- Character sheets, all six settings: stamp file `character-sheets/<setting>/.revised`; input is `sheet.html`. `build_sheets.py` adds `Revised <date>` to both footer lines.
 - Creator Kit renderer: stamps the build day in the footer (no stamp file; kit users build their own).
 - Not built from `source/` yet, so no date: the character creator. (The Creator Kit sample module PDF is `modules/creator-kit-sample/`; its `sample.md` body must match the kit's `Module-Template.md`, and the build stops if it doesn't.)
 
@@ -64,11 +64,15 @@ When adding a boon or a setting, give it a Cost column entry the same way.
 ## Verified
 
 On Dec 13, 2026, rebuilding from this folder reproduced every published Rules,
-Players Reference, Stewards Reference (all five settings) and the three Fantasy
+Players Reference, Stewards Reference (all six settings) and the three Fantasy
 modules with identical text and page counts, and page images matching what's published
 (compared at low resolution). The only differences are the Fantasy boon Cost pages, which
 main was missing.
 
-## Pirate (unpublished draft)
+## WW2
 
-Pirate is a sixth setting, skinned from the Western books and the Fantasy character sheet with the Dec 19 rules. Its PDFs are excluded from Pages (`pdfs/Brain-and-Brawn-Pirate-*.pdf` in `.github/workflows/pages.yml`) until the author has reviewed it. No art yet: each slot prints its Midjourney prompt (`art-briefs/Brain-and-Brawn-Pirate-Art-Brief.md`). Release = delete that exclude line and add the setting to the site.
+`books/ww2/` and `character-sheets/ww2/` are the WW2 skin: the Modern layout with the setting's words changed (scrip for money, wartime backgrounds, weapons, armor, boons and foes), same engine and numbers. Its headings use Stardos Stencil (OFL), inlined in the HTML. Build with `python3 source/books/build_books.py ww2` and `python3 source/character-sheets/build_sheets.py ww2`. Its art was made with ChatGPT. Released Jan 1, 2027.
+
+## Pirate
+
+Pirate is a sixth setting, skinned from the Western books and the Fantasy character sheet with the Dec 19 rules. Released Jan 1, 2027. Its art was made with ChatGPT.
