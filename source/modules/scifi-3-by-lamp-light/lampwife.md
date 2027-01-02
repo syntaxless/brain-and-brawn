@@ -1,19 +1,21 @@
 ---
-file: Brain-and-Brawn-SciFi-Module-3-By-Lamp-Light.pdf
-title: By Lamp Light
+file: Brain-and-Brawn-SciFi-Module-3-By-Running-Light.pdf
+title: By Running Light
 setting: Sci-Fi
 module: 3
 tier: Advanced Players
-tagline: All debts come due at midwinter. Who will cover yours?
+tagline: All debts come due at perihelion. Who will cover yours?
 cover: art/cover.png
-coverprompt: A pale woman stands knee deep in a mill pond at midwinter, reaching toward an old beacon lamp held out by a hunter in a worn suit, a broken turbine wheel behind.
+coverprompt: A woman in a worn flight suit stands knee deep in a mill pond under two moons, reaching toward an old beacon lamp held out by a hunter in a worn suit, a broken turbine wheel behind.
 credit: ©2026 itschefff.ltd
 ---
 ## For the Steward
 
-Harrow hires the heroes to fetch an old log drive, and the log shows what his family owes: a stolen lamp, or the eldest of the house, at midwinter. The heroes decide whether he is saved and who pays. This follows Module 2, *A Ferryman’s Fare*.
+Harrow hires the heroes to fetch a flight log, and the log shows what his family did: stripped a beacon keeper's station and left her with nothing. Her claim is heard at perihelion. The heroes decide whether Harrow is saved and who pays. This follows Module 2, *The Pilot’s Chit*.
 
-**The Secret.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Wife, a being that lived in the lower river before the colony came. The debt falls due this midwinter, the sixtieth. Lucan Harrow, of the blood, must hand her the lamp and mean it. He also holds 23 contracts and debt notes that bind families to him.
+**The Secret.** Sixty years ago Matthias Harrow of Gray Consortium stripped the lower river beacon that Annet's family kept. Her grandmother's running light holds the station's true charter in its base. The claim is heard this perihelion for the last time. If Lucan Harrow hands Annet the light and owns up, he walks away poorer. If not, the tribunal takes everything, him included. He also holds 23 contracts and debt notes that bind families to him.
+
+**Want the Supernatural?** Nothing here needs it. If your table does, let Annet be something that was in the river before the colony came, and let the light show a true face.
 
 **How to Use This Module.**
 
@@ -23,7 +25,7 @@ Harrow hires the heroes to fetch an old log drive, and the log shows what his fa
 - You have final say. Lean toward the players when it is unclear and reward cleverness (the rule of cool).
 - The short passages beside a black rule show how one table played it. They are not the only answer.
 
-Harrow keeps his word to the letter. Let players win on wording. If Harrow knows the party took the bells, he hires them anyway, through the Administrator and not in person.
+Harrow keeps his word to the letter. Let players win on wording. If Harrow knows the party took the cores, he hires them anyway, through the Administrator and not in person.
 
 **The Shape of the Adventure.**
 
@@ -32,7 +34,7 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 | Eel Stair | A paid job with careful terms | The wording matters |
 | The Tollbrook track | Sallis, with secret orders | An enemy can be won |
 | Cassian's room | A drive beside an open furnace | The debt has a date |
-| The drowned mill | A washerwoman and a stuck wheel | The lamp is found |
+| The drowned mill | A washerwoman and a stuck wheel | The light is found |
 | The contracts | A locked house | The families can be freed |
 | The mill pond | A boat with no light | Someone pays |
 
@@ -45,7 +47,7 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 [[ART|Harrow's study|A cramped office, a polite man in silver spectacles sliding a stack of credit chips across a desk, a drawer full of tied papers. Wide banner.]]
 
 :::read
-"My grandfather's order kept a log," Harrow says. "A man in Tollbrook has the drive. Bring it to me unopened."
+"My grandfather's company kept a flight log," Harrow says. "A man in Tollbrook has the drive. Bring it to me unopened."
 :::
 
 <div class="vig"><p>Worm argued loudly about money while quietly changing one word. Harrow agreed to a drive delivered "entire", and never said it could not be read.</p></div>
@@ -129,7 +131,7 @@ A battered log drive lies on the table. The furnace door beside it stands open.
 :::steward
 - **He asks** who sent them.
 - **The price** is a promise that what was taken goes back.
-- **The log** puts the lamp under the wheel of the drowned mill below Cressford. This is a milestone.
+- **The log** puts the running light under the wheel of the drowned mill below Cressford, where the Consortium dumped it. This is a milestone.
 :::
 @@|
 **Ranges.**
@@ -154,13 +156,13 @@ A battered log drive lies on the table. The furnace door beside it stands open.
 [[ART|The drowned mill|A half-sunk turbine mill, a huge mossy wheel, a sluice gate and brake lever, a silent woman washing cloth on the far bank. Wide banner.]]
 
 :::read
-A woman washes cloth on the far bank. The cloth never gets clean, and she never looks up.
+A woman washes a flight jacket on the far bank. It has been clean for an hour, and she never looks up.
 :::
 
 @@two
 :::steward
-- **She Will Talk.** She gives her name, Annet, to anyone who asks. She is owed the lamp, a charged steel housing keeps her from it, and one of Harrow's blood must give it.
-- **The lamp's light** shows a true face.
+- **She Will Talk.** She gives her name, Annet, to anyone who asks. A tribunal order keeps her off the mill land, so she cannot fetch the light herself.
+- **The running light** holds the station charter in its base, sealed in film.
 - Recovering it is a milestone.
 :::
 @@|
@@ -203,7 +205,7 @@ The wheel is green and enormous. Under it, below the paddles, something small an
 - **Time the dive** between paddles.
 @@end
 
-**Between Places.** An evening at the Eel and Kettle. Nan, an old woman, keeps the house, Osric plays dice with his usual luck, a bargeman talks of new bells at the crossing, and a quiet boy, Dab, has sealant on his sleeve.
+**Between Places.** An evening at the Eel and Kettle. Nan, an old woman, keeps the house, Osric plays dice with his usual luck, a bargeman talks of a ship seen over the crossing, and a quiet boy, Dab, has sealant on his sleeve.
 
 <div style="break-before:page"></div>
 
@@ -233,7 +235,7 @@ The blue door is barred. Somewhere upstairs, a young man is shouting.
 **Ways Through.**
 
 - **Storm the House.**
-- **Trade** the lamp for the contracts.
+- **Trade** the light for the contracts.
 - **Slip in** by the river viewport.
 @@end
 
@@ -245,14 +247,14 @@ The blue door is barred. Somewhere upstairs, a young man is shouting.
 Upstairs, a young man stops shouting. Through the office door, a lamp burns on a desk piled with tied papers.
 :::
 
-<div class="vig"><p>By the lamp's light Harrow could hide nothing. He freed Wick and signed all twenty-three contracts "released, paid in full".</p></div>
+<div class="vig"><p>With the charter in front of him, Harrow had no lie left. He freed Wick and signed all twenty-three contracts "released, paid in full".</p></div>
 <p class="vp">Spend your boons when it counts.</p>
 
 @@two
 :::steward
 - **Wick** is locked in the top compartment. The keycard is on Harrow's belt.
 - **Harrow** stands behind the desk and talks. He does not fight and will not be hurried.
-- **The lamp's light** shows a true face. Use it here and he cannot lie.
+- **The charter** in the running light shows what his family took. Show it and he cannot bluff.
 :::
 @@|
 **Ranges.**
@@ -260,11 +262,11 @@ Upstairs, a young man stops shouting. Through the office door, a lamp burns on a
 | Thing | Range |
 | --- | --- |
 | Open Wick's door | Brawn DC 12 |
-| Talk Harrow into signing | Brain DC 16, advantage by the lamp |
+| Talk Harrow into signing | Brain DC 16, advantage with the charter |
 
 **Ways Through.**
 
-- **Show him** his true face by its light.
+- **Show him** the charter under the light.
 - **Bargain** each contract for a fair price.
 - **Take the keycard** and free Wick, then argue the contracts.
 @@end
@@ -278,7 +280,7 @@ Upstairs, a young man stops shouting. Through the office door, a lamp burns on a
 - Asked well: he knows which viewport overlooks the river.
 :::
 
-**Between Places.** Heal in Tollbrook, deliver releases, sit with Pip (one contract was his father's). The Administrator will carry 20 of them. Cassian names the Lamp Wife and hands over a sheet of things the order still owes.
+**Between Places.** Heal in Tollbrook, deliver releases, sit with Pip (one contract was his father's). The Administrator will carry 20 of them. Cassian tells Annet's history and hands over a list of things the Consortium still owes.
 
 <div style="break-before:page"></div>
 
@@ -287,13 +289,13 @@ Upstairs, a young man stops shouting. Through the office door, a lamp burns on a
 [[ART|The night boat|A flat skiff sliding across a black mill pond without a light, a boy poling, a man in a gray coat hunched in the stern, a pale shape under the water. Wide banner.]]
 
 :::read
-Two nights before midwinter, a skiff slides out with no light. A boy is poling. Harrow is not looking back.
+Two nights before perihelion, a skiff slides out with no light. A boy is poling. Harrow is not looking back.
 :::
 
 @@two
 :::steward
 - **The Boat.** Harrow sits behind Kit and a hired guard. He runs if cornered, and the dark helps him.
-- **The Lamp.** Harrow must be the one to carry it. If the heroes kept it, they hand it to him or bring him to the landing.
+- **The Light.** Harrow must be the one to carry it. If the heroes kept it, they hand it to him or bring him to the landing.
 - **The Boy.** Kit Rooke, the skiff boy from Module 1, poles the boat, held for his mother's debt. A bad roll sends the shot wide into the water, never into Kit.
 :::
 @@|
@@ -317,7 +319,7 @@ Two nights before midwinter, a skiff slides out with no light. A boy is poling. 
 ## The Mill Pond: Annet's Price
 
 :::read
-The water goes flat. Annet stands in it to the waist, and she does not look at anyone but the lamp.
+Floodlights come on along the bank. Annet wades out to the waist, and she does not look at anyone but the light.
 :::
 
 <div class="vig"><p>Crow shot Harrow dead, then offered his own life for the debt. Worm talked Annet down to a lesser price: Crow's luck, for good.</p></div>
@@ -325,9 +327,9 @@ The water goes flat. Annet stands in it to the waist, and she does not look at a
 
 @@two
 :::steward
-- **He Gives the Lamp and Means It.** The debt ends.
-- **He Gives It Without Meaning It, or Flees.** She takes him at midwinter.
-- **He dies** (on the boat, say). The debt still stands. A hero may offer their own life. A strong plea wins a lesser price: that hero hangs the lamp at her old landing and gives up a boon item for good (the Steward picks which; a Knack if the hero has none).
+- **He Gives the Light and Owns Up.** The debt ends.
+- **He Gives It Without Owning Up, or Flees.** The tribunal takes him at perihelion.
+- **He dies** (on the boat, say). The debt still stands. A hero may offer to answer for it. A strong plea wins a lesser price: that hero hangs the light at her old landing and gives up a boon item to her for good (the Steward picks which; a Knack if the hero has none).
 :::
 @@|
 **Ranges.**
@@ -340,12 +342,12 @@ The water goes flat. Annet stands in it to the waist, and she does not look at a
 
 <div style="break-before:page"></div>
 
-## Midwinter, Rewards, and Loose Ends
+## Perihelion, Rewards, and Loose Ends
 
 [[ART|The lamp at the landing|A hunter with trembling hands hanging a lit lamp on an old river landing, a woman wading out toward a small figure in the mist. Wide banner.]]
 
 :::read
-The lamp catches. Out past the reeds, Annet wades toward a small figure coming to meet her: her daughter.
+The light catches. Across the water a skiff pushes off, and Annet wades out to meet it: her daughter is home, back from the orbital work camps.
 :::
 
 | Foe | Brawn | Hits for | Notes |
