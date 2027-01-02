@@ -17,7 +17,7 @@ A Steward's page on the river town of the *Tollbrook Trilogy*.
 @@cols
 Tollbrook is a river-bottom town of about two hundred, where the wagon road gives out into cane. Weathered false fronts crowd a brown channel of the river, with a ferry landing at the water and a small new church on the only rise. Every door carries a small iron bell, and none of them ring.
 
-Wet country surrounds it. Half a day east lies the sinkhole of the old mission church, and half a day past that the Drowned Crossing, where a stone causeway runs out to the shrine island. The wagon road to Cressford crosses a ford by a ruined line shack and reaches Cressford, the larger river town (Eel Stair, Kiln Lane, the Eel and Kettle). A barge runs the same way by water. The drowned mill and Annet's pond lie further down the lower river, below Cressford.
+Wet country surrounds it. Half a day east lies the sinkhole of the old mission church, and half a day past that the Drowned Crossing, where a stone causeway runs out to the reliquary island. The wagon road to Cressford crosses a ford by a ruined line shack and reaches Cressford, the larger river town (Eel Stair, Kiln Lane, the Eel and Kettle). A barge runs the same way by water. The drowned mill and Annet's pond lie further down the lower river, below Cressford.
 
 **The River and the Weir.** A stone weir with a bronze sluice gate crosses the river just below the ferry landing, and the ferry and barges pass through the gate in the normal way. Shut, the gate holds the river off the low town (the low road, the cellars and the smithy). If it will not shut in a flood, the water takes the low town by dawn. Downriver stands an old dyke, the last resort: the Mayor can open it to spare the town and flood the marsh farms. The Lockhouse by the weir was the lock-keeper's cottage.
 @@endcols
@@ -25,13 +25,13 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old mission c
 ### History
 
 @@cols
-**Before the Town.** The crossing came first. Its three bells told travelers the way was safe. Gray-coated circuit preachers, the Gray Brothers, drowned its ferryman for his fare purse, took the bells, and built the chapel and the shrine to hide them. The modules give no date.
+**Before the Town.** The crossing came first. Its three bells told travelers the way was safe. Gray-coated circuit preachers, the Gray Brothers, drowned its ferryman for his fare purse, took the bells, and built the chapel and the reliquary to hide them. The modules give no date.
 
 **The Old Silver.** Tollbrook's old currency was bell-stamped silver, and the town still takes the tiny silver bells at face value. The town's name comes from the toll once paid at the crossing, which is why the silver bears a bell.
 
-**Sixty Years Back.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Wife of the lower river. The debt falls due at midwinter of the sixtieth year, and only one of his blood can give the lamp back and mean it.
+**Sixty Years Back.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Woman of the lower river. The debt falls due at midwinter of the sixtieth year, and only one of his blood can give the lamp back and mean it.
 
-**Twenty Years Back.** Tollbrook's own chapel slid into a sinkhole. Brother Cassian, now eighty, remembers that there were three bells, cast together.
+**Twenty Years Back.** Tollbrook's mission church dropped into the silver working beneath it. Brother Cassian, now eighty, remembers that there were three bells, cast together.
 
 **After the *Tollbrook Trilogy*.** Depending on the table, Harrow's twenty-three papers are released, the families freed owe the heroes a favor, and three plain bells hang at the crossing that only the heroes know are real.
 @@endcols

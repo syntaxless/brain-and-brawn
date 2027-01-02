@@ -13,7 +13,7 @@ credit: ©2026 itschefff.ltd
 
 Harrow hires the heroes to fetch an old ledger, and the ledger shows what his family owes: a stolen lamp, or the eldest of the house, at midwinter. The heroes decide whether he is saved and who pays. This follows Module 2, *A Ferryman’s Fare*.
 
-**The Secret.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Wife of the lower river. The debt falls due this midwinter, the sixtieth. Lucan Harrow, of the blood, must hand her the lamp and mean it. He also holds 23 service and debt papers that bind families to him.
+**The Secret.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Woman of the lower river. The debt falls due this midwinter, the sixtieth. Lucan Harrow, of the blood, must hand her the lamp and mean it. He also holds 23 service and debt papers that bind families to him.
 
 **How to Use This Module.**
 
@@ -54,7 +54,7 @@ Harrow keeps his word to the letter. Let players win on wording. If Harrow knows
 @@two
 :::steward
 - **Pay.** 100 dollars, 30 up front.
-- **The Company.** Sallis, the lean gunhand from Module 1's agents, goes along.
+- **The Company.** Sallis, the lean gunhand from Module 1's hired guns, goes along.
 - **Nine nights** will remain when the party reaches the mill.
 :::
 @@|
@@ -86,7 +86,7 @@ Sallis walks a pace behind and says little until the second mile.
 @@two
 :::steward
 - **His Orders.** Silence Cassian if he has read the ledger.
-- **His Bind.** Their late father's paper binds "one grown son" to "honest service". If Sallis fails, his brother Wick, the young shotgun guard among Module 1's agents, takes it.
+- **His Bind.** Their late father's paper binds "one grown son" to "honest service". If Sallis fails, his brother Wick, the young shotgun guard among Module 1's hired guns, takes it.
 - **The Loophole.** An order to silence a man is not honest service.
 :::
 @@|
@@ -278,7 +278,7 @@ Upstairs, a young man stops shouting. Through the study door, a lamp burns on a 
 - Asked well: he knows which window overlooks the river.
 :::
 
-**Between Places.** Heal in Tollbrook, deliver releases, sit with Pip (one paper was his father's). The Mayor will carry 20 of them. Cassian names the Lamp Wife and hands over a sheet of things the brethren still owe.
+**Between Places.** Heal in Tollbrook, deliver releases, sit with Pip (one paper was his father's). The Mayor will carry 20 of them. Cassian names the Lamp Woman and hands over a sheet of things the brethren still owe.
 
 <div style="break-before:page"></div>
 

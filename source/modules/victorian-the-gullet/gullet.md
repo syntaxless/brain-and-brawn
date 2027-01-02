@@ -36,7 +36,7 @@ For the *Tollbrook Trilogy* heroes, as a one-shot or a campaign. After the first
 
 **Boons.** *Ooze Step†* (Cost 1): slide 30 ft over wet floor. *Mud Grip\** (Cost 2): hold a foe, Brawn DC 12 to break free. *Slimeskin†* (Cost 2): halve one hit. *Spit\** (Cost 1): 1d6 and sticky. *Mother's Hush\** (Cost 3): a foe with 8 Brawn or less stops for an hour.
 
-**The Rush.** Fortune hunters hear in three days. Week 1: crews camp in the field, Pip Tallow doubles his prices, Edda Wray opens a second room. Week 3: Hild Ironhand sells ladders, Mother Hale slime salve (5 pounds), Nan Kettle a pie cart from Cressford. Week 6: a charter, a market, a toll on the delve. Tollbrook is a city.
+**The Rush.** Fortune hunters hear in three days. Week 1: crews camp in the field, Pip Tallow doubles his prices, Edda Wray opens a second room. Week 3: Hild Ironhand sells ladders, Mother Hale slime salve (5 pounds), Nan Kettle a pie cart from Cressford. Week 6: a charter, a market, a toll on the descent. Tollbrook is a city.
 
 **Factions** (cards for the new faces are on page 2). The Constabulary (Maren): order and a tax on every haul. The Lantern Company (Lucan Harrow): a cut and every digger's debts. If Harrow is dead, Teague's fur-collared man holds the Company for her. Hill Chapel (Reverend Aurel Penn): seal it, rest the dead. Saltreach buyers (Mistress Teague): the Heart-stone, bells, lamps.
 

@@ -1,6 +1,6 @@
 ---
-file: Brain-and-Brawn-Victorian-Module-1-The-Sunken-Sanctum.pdf
-title: The Sunken Sanctum
+file: Brain-and-Brawn-Victorian-Module-1-The-Sunken-Crypt.pdf
+title: The Sunken Crypt
 setting: Victorian
 module: 1
 tier: New Players
@@ -11,9 +11,9 @@ credit: ©2026 itschefff.ltd
 ---
 ## For the Steward
 
-*The Sunken Sanctum* is a short delve for a small party of new heroes, about two sessions. A building at the edge of the heroes' base (a chapel, a pumping mill, a signal tower) has slipped into a sinkhole, and something below keeps ringing a bell at night. This is the Victorian edition. Other settings get their own tailored versions.
+*The Sunken Crypt* is a short descent for a small party of new heroes, about two sessions. A building at the edge of the heroes' base (a parish church, a pumping house, a clock tower) has dropped into the old sewers, and something below keeps ringing a bell at night. This is the Victorian edition. Other settings get their own tailored versions.
 
-**The Secret.** There are three bells. Each is a key, and each was meant to be carried away from the place that holds it. Someone is collecting all three. Two of them sit in two toll-rooms (the Chained Chamber and the Drowned Crossing), and the third is still owed. Silver shillings stamped with a bell are the toll in every room, and a brass seal with three bells in a triangle marks the collector's people.
+**The Secret.** There are three bells. Each is a key, and each was meant to be carried away from the place that holds it. A gentleman collector means to have all three. Two of them sit in two toll-rooms (the Chained Chamber and the Drowned Crossing), and the third is still owed. Silver shillings stamped with a bell are the toll in every room, and a brass seal with three bells in a triangle marks the collector's people.
 
 **How to Use This Module.**
 
@@ -22,7 +22,7 @@ credit: ©2026 itschefff.ltd
 - Every obstacle lists several **ways through**. If the players find a fifth way, take it.
 - The module is a framework, like the rules: you have final say, so lean toward the players when it is unclear and reward cleverness (the rule of cool).
 
-**The Shape of the Delve.**
+**The Shape of the Descent.**
 
 | Area | What's there | The turn |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ credit: ©2026 itschefff.ltd
 | Chained Chamber | A chained dead thing, a chest, the first bell | A toll, not a fight |
 | Sunken Chapel | A signal lantern and a patient ambusher | Someone wants the bell carried out |
 | Drowned Crossing | A causeway, a camp, a line of the drowned | A bigger toll, paid one shilling at a time |
-| Shrine | Nine hollows, the second bell | The collector's seal and a third bell |
+| Side Chapel | Nine hollows, the second bell | The collector's seal and a third bell |
 
 [[ART|Map of the delve|Top-down hand-drawn map: sinkhole rim, rope down into a flooded crypt hall, a tunnel to a chained chamber, a stair to a ruined chapel, a long causeway to a round shrine on an island. No labels.]]
 
@@ -237,7 +237,7 @@ Each person has a **Knack**, a rumor that is **true**, one that is **false**, an
 The heroes arrive at the sinkhole at dusk, with the bell already ringing in rumor. Start here, and let them look around before anyone climbs down.
 
 :::read
-Dusk, half a mile past the last farm. The old hillside chapel has slipped into a sinkhole, and its bell tower leans out of the earth like a broken finger. A knotted rope hangs over the edge, made fast to a dead willow, and below it a dark doorway shows a flooded hall. Damp air breathes out of it, and you hear a slow drip. Then, very faintly, a bell rings once. On a flat gravestone by the rim, someone has left a neat stack of old silver shillings inside a ring of chalk, half smeared away by a boot.
+Dusk, half a mile past the last farm. The old parish crypt has caved into the sewers, taking the hillside chapel with it, and its bell tower leans out of the earth like a broken finger. A knotted rope hangs over the edge, made fast to a dead willow, and below it a dark doorway shows a flooded hall. Damp air breathes out of it, and you hear a slow drip. Then, very faintly, a bell rings once. On a flat gravestone by the rim, someone has left a neat stack of old silver shillings inside a ring of chalk, half smeared away by a boot.
 :::
 
 :::steward
@@ -378,17 +378,17 @@ A ruined chapel, split pews and broken beams, gray dark showing through the hole
 ## The Drowned Crossing
 
 [[ART|The Drowned Crossing|A straight drowned stone causeway through misty fen reeds, pale swollen figures with open palms rising on both sides, a ferryman in a long coat at the end. Wide landscape.]]
-About half a day east of the chapel, a drowned stone causeway runs a hundred yards across a misty fen to a small island. On the island stands a squat windowless shrine and a rotted wooden frame that once held bells. At the near bank is an old camp, recently used.
+About half a day east of the chapel, a drowned stone causeway runs a hundred yards across a misty fen to a small island. On the island stands a squat windowless side chapel and a rotted wooden frame that once held bells. At the near bank is an old camp, recently used.
 
 :::read
-A pale mist hangs over the fen. A stone road runs straight into it, awash to the shin, with tall reeds on both sides. At the far end, a squat shrine stands on a rise of stone beside an empty bell frame. At the near bank are two bedrolls, a cold fire ring, and a heavy pack leaning against a boulder.
+A pale mist hangs over the fen. A stone road runs straight into it, awash to the shin, with tall reeds on both sides. At the far end, a squat side chapel stands on a rise of stone beside an empty bell frame. At the near bank are two bedrolls, a cold fire ring, and a heavy pack leaning against a boulder.
 :::
 
 @@two
 :::steward The Camp
 - **Whose It Is.** The collector's people waited here before the chapel. The ash is days old and the boot prints match the ones in the chapel.
 - **In the Pack.** Two healing supplies, a bundle of provisions, a flask of water, and a tin of matches. The pack is a backpack, +6 slots.
-- **The Seal.** A brass seal the size of a shilling on a leather cord, stamped with *three bells in a triangle*. Beside it, a folded note: *one bell paid, one bell paid, one bell owed*, with a sketch of the shrine.
+- **The Seal.** A brass seal the size of a shilling on a leather cord, stamped with *three bells in a triangle*. Beside it, a folded note: *one bell paid, one bell paid, one bell owed*, with a sketch of the side chapel.
 :::
 @@|
 :::steward The Crossing
@@ -416,12 +416,12 @@ A pale mist hangs over the fen. A stone road runs straight into it, awash to the
 
 <div style="break-before:page"></div>
 
-## The Shrine
+## The Side Chapel
 
 [[ART|The Shrine|A round green-lit shrine, a stone post holding a small bell, a ring of black water with nine coin-sized hollows around it. Wide landscape.]]
-A squat windowless shrine stands on the island at the end of the causeway, beside a rotted wooden frame that once held bells.
+A squat windowless side chapel stands on the island at the end of the causeway, beside a rotted wooden frame that once held bells.
 
-:::steward The Shrine
+:::steward The Side Chapel
 - **The Pedestal.** A round, low-roofed chamber lit green. A waist-high stone post holds the second bell on an iron hook, ringed by a channel of black water with **nine shilling-sized hollows** on the rim.
 - **The Nine Shillings.** One stamped silver in each hollow drains the channel and frees the bell. The number matches the line outside. Heroes who paid the drowned may be short.
 - **Taking the Bell.** Both bells ring once together in a soft chord that carries across the fen, so anyone on the shore knows where the heroes are.
@@ -430,14 +430,14 @@ A squat windowless shrine stands on the island at the end of the causeway, besid
 **Ways Through.**
 
 - **Swap the Silver.** If short, the hollows accept any stamped shilling. The camp or the track may supply more.
-- **Sneak, Do Not Ring.** Without ringing, the line never rises, but the shrine door stays shut. Another way in is a lock or ritual.
+- **Sneak, Do Not Ring.** Without ringing, the line never rises, but the side chapel door stays shut. Another way in is a lock or ritual.
 
 :::steward The Cell Below
 Once the channel drains, an iron ladder under the pedestal drops to a dry round cell with a low stone shelf. The **third bell** sits there among a drowned priest's offerings. Lifting it rings all three together and sinks the shelf, opening a **drain** to the fen bank.
 
 - **Keepsakes.** Prayer beads, a bog-oak saint, a censer, vestments. Little worth, but an hour with them (Brain, DC 12) reveals what the bells do and may open a door in Tollbrook.
 - **Better Than Average.** *The sexton's bell charm*, a silver bell on a cord (a +1/0 charm). *A bell lantern* that never gutters, even wet; the drowned will not cross its glow.
-- **The Rifle.** In oilcloth on the shelf: *Hunter's Luck†*, a reusable walnut hunting rifle (500 pounds, 3 charges). Cost 1 hits a named spot, 3 doubles damage too, 5 drops a foe to 0 Brawn.
+- **The Rifle.** In oilcloth on the shelf: *Marksman's Luck†*, a reusable walnut hunting rifle (500 pounds, 3 charges). Cost 1 hits a named spot, 3 doubles damage too, 5 drops a foe to 0 Brawn.
 - **Silver Bells.** About forty tiny silver bells, Tollbrook's old trade money, good at face value in the village.
 - **The Three Bells.** Rung together: the water ring shivers and a far door unlatches. Heroes who studied the keepsakes know the rest and may go to the collector informed, or skip him.
 :::
@@ -452,19 +452,19 @@ The note in the camp says *one bell owed*. This module leaves it open on purpose
 | --- | --- | --- |
 | want a bigger chase | held by the collector, in a city, a manor, or a camp a few days off | a coach ride, a trade, or a burglary |
 | want a moral choice | already in the heroes' own base, hidden in the building that sank | a question of who put it there |
-| want a short ending | in the cell under the shrine pedestal (this module's default) | a climb down that closes the loop |
+| want a short ending | in the cell under the side chapel pedestal (this module's default) | a climb down that closes the loop |
 | want a mystery | missing altogether, with the collector holding a forgery | a hunt for who made the set |
 
-**Bell Boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one, unless the hero carries all three: then it adds *Safe crossing* (Cost 4, a Greater boon): ring them, and for one scene the drowned and the water let the party pass unharmed. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). The hero has it only while carrying those two bells. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
+**Bell Boons.** One bell alone grants nothing. A hero who carries any two bells together gains one small Boon, and the third bell adds no second one, unless the hero carries all three: then it adds *Safe passage* (Cost 4, a Greater boon): ring them, and for one scene the drowned and the water let the party pass unharmed. Use it like any boon (see the Rules): pay the Cost from Brain and it works, then roll 1d20 for the twist (a 1 fizzles, a 19 or 20 refunds the Cost). The hero has it only while carrying those two bells. Pick, roll a d6, or invent your own (give it a Cost of 1 to 3 by power): a Steward's Boon always beats this list.
 
 | d6 | Boon | Cost | Effect |
 | --- | --- | --- | --- |
-| 1 | **Quiet step** | 2 | Pass unheard and unseen for a scene |
-| 2 | **Deep breath** | 1 | Hold your breath for minutes and shrug off cold water for a scene |
-| 3 | **Ringing ear** | 1 | Advantage on one roll to notice danger or an ambush |
-| 4 | **Bell ward** | 2 | Turn aside one hit as a reaction |
+| 1 | **Cat's tread** | 2 | Pass unheard and unseen for a scene |
+| 2 | **Diver's lungs** | 1 | Hold your breath for minutes and shrug off cold water for a scene |
+| 3 | **Watchman's ear** | 1 | Advantage on one roll to notice danger or an ambush |
+| 4 | **Saint's ward** | 2 | Turn aside one hit as a reaction |
 | 5 | **Fen sense** | 1 | Never lost in a fen for a day; you feel the safe ground |
-| 6 | **Toll paid** | 3 | Reroll one failed roll |
+| 6 | **Fare paid** | 3 | Reroll one failed roll |
 
 :::steward The Collector's Offer
 The module ends when the heroes meet the collector, at the camp, in Tollbrook, or wherever the seal leads. He is polite, patient, and plainly powerful, and he pushes one idea: *sell me the bells*. He is not a man to cross.
@@ -539,8 +539,8 @@ The module is a map, not a track. If a player has an idea that is fun and plausi
 | Skip the pit and walk the rim | The vestry door in the Sunken Chapel is waiting, with a wounded agent or a clue |
 | Kill the agents and take the map | They arrive at the Crossing with the advantage of knowing the place |
 | Leave the agents alive | The collector sends more, wary, and the camp is guarded |
-| Hoard the silver | The drowned turn hostile, and the shrine stays shut. Make the cost visible before they pay it |
-| Skip the shrine | The bell frame is empty. Someone else takes the second bell, and the chase shifts to the third |
+| Hoard the silver | The drowned turn hostile, and the side chapel stays shut. Make the cost visible before they pay it |
+| Skip the side chapel | The bell frame is empty. Someone else takes the second bell, and the chase shifts to the third |
 | Want to talk to the figure | It speaks only in fragments. Let them guess. Guessing right is the reward |
 
 **Keep It Moving.** If a scene stalls, ring the bell, send a new voice, or let the water rise. Never stop the game to look up a rule.

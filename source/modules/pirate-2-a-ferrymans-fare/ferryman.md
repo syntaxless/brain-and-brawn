@@ -1,6 +1,6 @@
 ---
-file: Brain-and-Brawn-Pirate-Module-2-A-Ferrymans-Fare.pdf
-title: A Ferryman’s Fare
+file: Brain-and-Brawn-Pirate-Module-2-The-Ferrymans-Fare.pdf
+title: The Ferryman’s Fare
 setting: Pirate
 module: 2
 tier: Experienced Players
@@ -11,11 +11,11 @@ credit: ©2026 itschefff.ltd
 ---
 ## For the Steward
 
-A drowned ferryman follows whoever holds his coin until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to melt them. This follows Module 1, *The Sunken Sanctum*.
+A drowned boatman follows whoever holds his piece of eight until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to melt them down. This follows Module 1, *The Sunken Sanctum*.
 
-**The Secret.** The bells once told travelers the crossing was safe. Gray-robed holy men (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the chapel and shrine to hide them. Harrow's grandfather wore a gray robe.
+**The Secret.** The bells once told travelers the crossing was safe. Gray-robed holy men (the Gray Brothers) drowned the boatman for his fare purse, took the bells, and built the chapel and bell vault to hide them. Harrow's grandfather wore a gray robe.
 
-**The Coin.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
+**The Coin.** It passes only to someone who takes it willingly. The boatman walks and asks questions by day. After dark, near water, he can reach its holder.
 
 **How to Use This Module.**
 
@@ -30,7 +30,7 @@ A drowned ferryman follows whoever holds his coin until his three bells ring at 
 | Area | What's there | The turn |
 | --- | --- | --- |
 | Tollbrook | A wet coin and a stranger asking questions | Someone takes the coin |
-| The Cressford road | A barge, a cart road, a dry hut | The ferryman can be spoken to |
+| The Cressford road | A barge, a cart road, a dry hut | The boatman can be spoken to |
 | Cressford | Harrow's blue door and a bellfounder | The bells have a melting date |
 | Melt night | A crucible and three false bells | Harrow must be watching the wrong thing |
 | The drowned crossing | A flat stone and still reeds | What happens to the bells |
@@ -52,7 +52,7 @@ Pip leans in at the Drowned Lantern. "Tall man. Soaked through, and it hasn't ra
 
 @@two
 :::steward
-- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
+- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the bell vault.
 - **No Deal with Harrow?** The Harbormaster gives the party Harrow's name and street.
 - **Pip** talks for 5 pieces of eight and shows the coin. He says the stranger has also stood under the Harbormaster's window.
 - **Maren Ashby**, the Harbormaster, explains what the coin does, if she is asked well.
@@ -60,7 +60,7 @@ Pip leans in at the Drowned Lantern. "Tall man. Soaked through, and it hasn't ra
 @@|
 **Ways Through.**
 
-- **Take the Coin.** The ferryman now follows that hero.
+- **Take the Coin.** The boatman now follows that hero.
 - **Leave It with Pip.** Pip is followed, and asks the party for help.
 - **Ask Around.** Wet footprints lead to the water.
 @@end
@@ -115,7 +115,7 @@ Dark comes early on the river. The barge slides between black banks, and the wat
 
 @@two
 :::steward
-- **His Ground.** After dark the ferryman can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
+- **His Ground.** After dark the boatman can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
 - **The Ford.** The cart road crosses a stone ford. It is shin-deep by day and swift at night.
 - **No Rescues from Nowhere.** A hero who goes under is pulled out only by someone beside them or on a rope.
 :::
@@ -151,7 +151,7 @@ Steps drop between leaning houses to a blue door. Behind the house, one window h
 @@two
 :::steward
 - **The Date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
-- **The Watch.** Sallis, the lean cutlass man from Module 1's agents, guards the door. A heavy chest went in.
+- **The Watch.** Sallis, the lean cutlass man from Module 1's hired hands, guards the door. A heavy chest went in.
 - **Osric** has dice debts of 60 pieces of eight. He would do a great deal to clear them.
 :::
 @@|
@@ -243,7 +243,7 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 Flat water, a flat stone, three bells. The reeds go still.
 :::
 
-<div class="vig"><p>Crow cocked a pistol, just in case. Worm rang the bells. The ferryman took back his coin, said "Crossing's safe," and rested.</p></div>
+<div class="vig"><p>Crow cocked a pistol, just in case. Worm rang the bells. The boatman took back his coin, said "Crossing's safe," and rested.</p></div>
 <p class="vp">Be ready, then let the peaceful answer happen.</p>
 
 @@two
@@ -265,7 +265,7 @@ Flat water, a flat stone, three bells. The reeds go still.
 
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |
-| The ferryman | 14 to 18 | 1d6 to 1d8 | Returns at dusk if beaten; only the bells end it |
+| The boatman | 14 to 18 | 1d6 to 1d8 | Returns at dusk if beaten; only the bells end it |
 | Sallis | 8 to 10 | 1d6 | Fights to hold the door, not to kill |
 | Foundry hirelings (two) | 8 to 10 | 1d6 | Paid by the night; they quit when Harrow is shamed or gone |
 | Lucan Harrow | 4 to 6 | 1d4 | Never raises his voice; stays behind his hirelings |
@@ -275,5 +275,5 @@ Flat water, a flat stone, three bells. The reeds go still.
 :::steward Loose Ends
 - **Harrow** believes the bells are melted and expects a visit on Eel Stair next week. This leads into Module 3.
 - **Brother Cassian** in Tollbrook may know what the gray robes wrote down.
-- **The far lantern** that searched the shrine is still unexplained. The ferryman is a natural answer.
+- **The far lantern** that searched the bell vault is still unexplained. The boatman is a natural answer.
 :::

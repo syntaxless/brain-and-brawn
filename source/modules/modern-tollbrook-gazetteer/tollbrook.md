@@ -17,7 +17,7 @@ A Steward's page on the river town of the *Tollbrook Trilogy*.
 @@cols
 Tollbrook is a river town of about two hundred, where the county road gives out into reeds. Sagging old houses crowd a brown channel of the river, with a ferry landing at the water and a small new chapel on the only hill. Every door carries a small iron bell, and none of them ring.
 
-Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, and half a day past that the Drowned Crossing, where a stone causeway runs out to the shrine island. The back road to Cressford crosses a ford by a ruined fishing shed and reaches Cressford, the nearest city (Eel Stair, Kiln Lane, the Eel and Kettle). A barge runs the same way by water. The drowned mill and Annet's pond lie further down the lower river, below Cressford.
+Wet country surrounds it. Half a day east lies the sinkhole over the old pumping station, and half a day past that the Flooded Crossing, where a concrete causeway runs out to the control room. The back road to Cressford crosses a ford by a ruined fishing shed and reaches Cressford, the nearest city (Eel Stair, Kiln Lane, the Eel and Kettle). A barge runs the same way by water. The drowned mill and Annet's pond lie further down the lower river, below Cressford.
 
 **The River and the Weir.** A stone weir with a steel sluice gate crosses the river just below the ferry landing, and the ferry and barges pass through the gate in the normal way. Shut, the gate holds the river off the low town (the low road, the cellars and the weld shop). If it will not shut in a flood, the water takes the low town by dawn. Downriver stands an old dyke, the last resort: the Councilwoman can open it to spare the town and flood the marsh farms. The Lockhouse by the weir was the lock-keeper's cottage.
 @@endcols
@@ -25,15 +25,15 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 ### History
 
 @@cols
-**Before the Town.** The crossing came first. Its three bells told travelers the way was safe. A lay order in gray, the Gray Brothers, drowned its ferryman for his fare purse, took the bells, and built the chapel and the shrine to hide them. The modules give no date.
+**Before the Town.** The crossing came first. The water company built its pumping station beside it, ran a fare causeway out to the control room, and paid its crews in brass transit tokens stamped with a bell. Gray Line Holdings, a company in gray vans, took the station over and let it flood. The modules give no date.
 
-**The Old Silver.** Tollbrook's old currency was bell-stamped silver, and the town still takes the tiny silver bells at face value. The town's name comes from the toll once paid at the crossing, which is why the silver bears a bell.
+**The Old Tokens.** Brass transit tokens stamped with a bell were the company town's small change, and shops still take them at face value.
 
-**Sixty Years Back.** Matthias Harrow of the Gray Brothers took a lamp from Annet, the Lamp Wife of the lower river. The debt falls due at midwinter of the sixtieth year, and only one of his blood can give the lamp back and mean it.
+**Sixty Years Back.** Matthias Harrow of Gray Line took the lower river from Annet's family with a forged deed. The claim is heard at midwinter of the sixtieth year, and the true deed sits in a family lamp.
 
-**Twenty Years Back.** Tollbrook's own chapel slid into a sinkhole. Brother Cassian, now eighty, remembers that there were three bells, cast together.
+**Twenty Years Back.** The station was sealed and forgotten under the hill chapel. Brother Cassian, now eighty, was a night operator there and remembers three key drives, issued to three shift leads.
 
-**After the *Tollbrook Trilogy*.** Depending on the table, Harrow's twenty-three papers are released, the families freed owe the heroes a favor, and three plain bells hang at the crossing that only the heroes know are real.
+**After the *Tollbrook Trilogy*.** Depending on the table, Harrow's twenty-three papers are released, the families freed owe the heroes a favor, and a county boat ties up at the crossing now and then.
 @@endcols
 
 | Place | Who | What |
@@ -45,14 +45,14 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 | Mother Hale's Pharmacy | Mother Hale, Dara Quill | Healing supplies, rehab |
 | The Weld Shop, Brannock's Hardware | Hild Ironhand, Brannock Tuck | Guns, repairs, rope, flashlights, trail food |
 | The ferry landing | Kit Rooke, Odalys Reed | Messages, crossings, the marsh |
-| The padlocked old chapel gate | Brother Cassian Vell | Keeps the memory of the three bells |
+| The padlocked old chapel gate | Brother Cassian Vell | Keeps the memory of the three drives |
 
 ### Economy
 
 @@cols
-**What the Town Lives On.** Farming and fishing (eels most of all), the ferry, and marsh goods: Mother Hale buys marsh moss in bulk. Tollbrook also sits on an old truck route, and the last gas before the marsh road gets strangers all year. Hild Ironhand says the bell metal was never cast here, and the nearest foundry the modules name is Osric Pennock's on Kiln Lane in Cressford.
+**What the Town Lives On.** Farming and fishing (eels most of all), the ferry, and marsh goods: Mother Hale buys marsh moss in bulk. Tollbrook also sits on an old truck route, and the last gas before the marsh road gets strangers all year. Hild Ironhand says the brass seal was never cast here, and the nearest furnace the modules name is Osric Pennock's on Kiln Lane in Cressford.
 
-**Money.** The game word is Wealth, and in the Modern setting it counts in dollars. The old silver is bell-stamped tokens. Strangers see old metal or a curio. The drowned want it as a toll (10 for the chained figure, 9 for the line at the crossing), and Garrick Voss pays above market. In town a stamped token passes for one dollar.
+**Money.** The game word is Wealth, and in the Modern setting it counts in dollars. Transit tokens are brass, stamped with a bell. Strangers see a curio. The squatters want them as a toll (9 at the crossing), the man below the chapel takes 10, and Garrick Voss pays above market. In town a stamped token passes for one dollar.
 
 **Credit and Debt.** River towns run on paper. Harrow held twenty-three service and debt papers, one bound Pip's father, another Sallis and Wick's father, and Kit Rooke was held for his mother's debt. Osric owed sixty at the dice table. Maren Ashby keeps the book, and a paper that is not entered in it binds nobody in Tollbrook. She will hold a hero's cash in the toll chest against a receipt, for a small cut or a favor.
 
@@ -72,9 +72,9 @@ Wet country surrounds it. Half a day east lies the sinkhole of the old chapel, a
 @@cols
 **Flood Night at the Weir.** *Flood Night* (Module 4) runs this as a one-session adventure that stands alone. The new steel gate Osric Pennock cast will not close on the night the river crests, and the low town floods by dawn unless it is saved.
 
-**Teague's Man (Optional, After the Trilogy).** Mistress Teague of Saltreach, a widow with a loan office on stilts two days by water, buys other people's debts and pays well for old things off the river bottom: bells, lamps. Her fur-collared man left Tollbrook with the Councilwoman's signed statement that Pip's release stands, and he knows where Pip sleeps. If he returns, he can be the saboteur in *Flood Night*: he bought Osric's dice debts and had the gate wedged to make Tollbrook pay. Use Module 4's Sabotage cause for the details.
+**Teague's Man (Optional, After the Trilogy).** Ms. Teague of Saltreach, a widow with a loan office on stilts two days by water, buys other people's debts and pays well for anything salvaged off the river bottom. Her fur-collared man left Tollbrook with the Councilwoman's signed statement that Pip's release stands, and he knows where Pip sleeps. If he returns, he can be the saboteur in *Flood Night*: he bought Osric's dice debts and had the gate wedged to make Tollbrook pay. Use Module 4's Sabotage cause for the details.
 
-**Cassian's Sheet.** A key, a wedding ring, a child's wooden horse and more are still owed by the order. Each is a side job around the marsh.
+**Cassian's List.** A key, a wedding ring, a child's wooden horse and more are still owed by Gray Line. Each is a side job around the marsh.
 
-**The Ferryman's Widow.** Odalys Reed's husband paid the toll once and never said what it cost.
+**The Ferryman's Widow.** Odalys Reed's husband paid the squatters' toll once and never said what it cost.
 @@endcols

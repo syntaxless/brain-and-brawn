@@ -1,6 +1,6 @@
 ---
-file: Brain-and-Brawn-Victorian-Module-2-A-Ferrymans-Fare.pdf
-title: A Ferryman’s Fare
+file: Brain-and-Brawn-Victorian-Module-2-The-Ferrymans-Fare.pdf
+title: The Ferryman’s Fare
 setting: Victorian
 module: 2
 tier: Experienced Players
@@ -11,11 +11,11 @@ credit: ©2026 itschefff.ltd
 ---
 ## For the Steward
 
-A drowned ferryman follows whoever holds his shilling until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to melt them. This follows Module 1, *The Sunken Sanctum*.
+A drowned waterman follows whoever holds his fare token, an old shilling, until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to send them to the foundry. This follows Module 1, *The Sunken Sanctum*.
 
-**The Secret.** The bells once told travelers the crossing was safe. A gray-robed brotherhood (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the chapel and shrine to hide them. Harrow's grandfather wore a gray robe.
+**The Secret.** The bells once told travelers the crossing was safe. A gray-robed brotherhood (the Gray Brothers) drowned the waterman for his fare purse, took the bells, and built the chapel and side chapel to hide them. Harrow's grandfather wore a gray robe.
 
-**The Shilling.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
+**The Shilling.** It passes only to someone who takes it willingly. The waterman walks and asks questions by day. After dark, near water, he can reach its holder.
 
 **How to Use This Module.**
 
@@ -30,7 +30,7 @@ A drowned ferryman follows whoever holds his shilling until his three bells ring
 | Area | What's there | The turn |
 | --- | --- | --- |
 | Tollbrook | A wet shilling and a stranger asking questions | Someone takes the shilling |
-| The Cressford road | A barge, a cart road, a dry hut | The ferryman can be spoken to |
+| The Cressford road | A barge, a cart road, a dry hut | The waterman can be spoken to |
 | Cressford | Harrow's blue door and a bellfounder | The bells have a melting date |
 | Melt night | A crucible and three false bells | Harrow must be watching the wrong thing |
 | The drowned crossing | A flat stone and still reeds | What happens to the bells |
@@ -52,7 +52,7 @@ Pip leans in at the Drowned Lantern. "Tall gentleman. Soaked through, and it has
 
 @@two
 :::steward
-- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
+- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the side chapel.
 - **No Deal with Harrow?** The Magistrate gives the party Harrow's name and street.
 - **Pip** talks for 5 pounds and shows the shilling. He says the stranger has also stood under the Magistrate's window.
 - **Maren Ashby**, the Magistrate, explains what the shilling does, if she is asked well.
@@ -60,7 +60,7 @@ Pip leans in at the Drowned Lantern. "Tall gentleman. Soaked through, and it has
 @@|
 **Ways Through.**
 
-- **Take the Shilling.** The ferryman now follows that hero.
+- **Take the Shilling.** The waterman now follows that hero.
 - **Leave It with Pip.** Pip is followed, and asks the party for help.
 - **Ask Around.** Wet boot prints lead to the water.
 @@end
@@ -115,7 +115,7 @@ Dark comes early on the river. The barge slides between black banks, and the wat
 
 @@two
 :::steward
-- **His Ground.** After dark the ferryman can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
+- **His Ground.** After dark the waterman can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
 - **The Ford.** The cart road crosses a stone ford. It is shin-deep by day and swift at night.
 - **No Rescues from Nowhere.** A hero who goes under is pulled out only by someone beside them or on a rope.
 :::
@@ -243,7 +243,7 @@ The crucible throws orange light up the walls. Harrow stands close, gray coat bu
 Flat water, a flat stone, three bells. The reeds go still.
 :::
 
-<div class="vig"><p>Crow cocked the revolver, just in case. Worm rang the bells. The ferryman took back his shilling, said "Crossing's safe," and rested.</p></div>
+<div class="vig"><p>Crow cocked the revolver, just in case. Worm rang the bells. The waterman took back his shilling, said "Crossing's safe," and rested.</p></div>
 <p class="vp">Be ready, then let the peaceful answer happen.</p>
 
 @@two
@@ -265,7 +265,7 @@ Flat water, a flat stone, three bells. The reeds go still.
 
 | Foe | Brawn | Hits for | Notes |
 | --- | --- | --- | --- |
-| The ferryman | 14 to 18 | 1d6 to 1d8 | Returns at dusk if beaten; only the bells end it |
+| The waterman | 14 to 18 | 1d6 to 1d8 | Returns at dusk if beaten; only the bells end it |
 | Sallis | 8 to 10 | 1d6 | Fights to hold the door, not to kill |
 | Foundry hirelings (two) | 8 to 10 | 1d6 | Paid by the night; they quit when Harrow is shamed or gone |
 | Lucan Harrow | 4 to 6 | 1d4 | Never raises his voice; stays behind his hirelings |
@@ -275,5 +275,5 @@ Flat water, a flat stone, three bells. The reeds go still.
 :::steward Loose Ends
 - **Harrow** believes the bells are melted and expects a visit on Eel Stair next week. This leads into Module 3.
 - **Brother Cassian** in Tollbrook may know what the Gray Brothers wrote down.
-- **The far lantern** that searched the shrine is still unexplained. The ferryman is a natural answer.
+- **The far lantern** that searched the side chapel is still unexplained. The waterman is a natural answer.
 :::

@@ -1,6 +1,6 @@
 ---
-file: Brain-and-Brawn-Western-Module-2-A-Ferrymans-Fare.pdf
-title: A Ferryman’s Fare
+file: Brain-and-Brawn-Western-Module-2-The-Ferrymans-Fare.pdf
+title: The Ferryman’s Fare
 setting: Western
 module: 2
 tier: Experienced Players
@@ -11,9 +11,9 @@ credit: ©2026 itschefff.ltd
 ---
 ## For the Steward
 
-A drowned ferryman follows whoever holds his silver dollar until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to melt them. This follows Module 1, *The Sunken Sanctum*.
+A drowned ferryman follows whoever holds his fare piece, an old silver dollar, until his three bells ring at the crossing again. The heroes have seven nights to take them back from Lucan Harrow, who means to send them to the smelter. This follows Module 1, *The Sunken Sanctum*.
 
-**The Secret.** The bells once told travelers the ford was safe. Gray-coated circuit preachers (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the mission and shrine to hide them. Harrow's grandfather wore a gray coat.
+**The Secret.** The bells once told travelers the ford was safe. Gray-coated circuit preachers (the Gray Brothers) drowned the ferryman for his fare purse, took the bells, and built the mission and reliquary to hide them. Harrow's grandfather wore a gray coat.
 
 **The Dollar.** It passes only to someone who takes it willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
 
@@ -52,7 +52,7 @@ Pip leans in at the Drowned Lantern. "Tall fella. Soaked through, and it ain't r
 
 @@two
 :::steward
-- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the shrine.
+- **The Note.** Harrow asks for the brass seal at the blue door on Eel Stair, Cressford, within four days. He says he did not send whoever searched the reliquary.
 - **No Deal with Harrow?** The Mayor gives the party Harrow's name and street.
 - **Pip** talks for 5 dollars and shows the coin. He says the stranger has also stood under the Mayor's window.
 - **Maren Ashby**, the Mayor, explains what the dollar does, if she is asked well.
@@ -151,7 +151,7 @@ Steps drop between leaning clapboard houses to a blue door. Behind the house, on
 @@two
 :::steward
 - **The Date.** Harrow has booked Osric Pennock, bellfounder on Kiln Lane, to melt the bells in four nights.
-- **The Watch.** Sallis, the lean gunhand from Module 1's agents, guards the door. A heavy chest went in.
+- **The Watch.** Sallis, the lean gunhand from Module 1's hired guns, guards the door. A heavy chest went in.
 - **Osric** has faro debts of 60 dollars. He would do a great deal to clear them.
 :::
 @@|
@@ -275,5 +275,5 @@ Flat water, a flat stone, three bells. The cane goes still.
 :::steward Loose Ends
 - **Harrow** believes the bells are melted and expects a visit on Eel Stair next week. This leads into Module 3.
 - **Brother Cassian** in Tollbrook may know what the Gray Brothers wrote down.
-- **The far lantern** that searched the shrine is still unexplained. The ferryman is a natural answer.
+- **The far lantern** that searched the reliquary is still unexplained. The ferryman is a natural answer.
 :::
