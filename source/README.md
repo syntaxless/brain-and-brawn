@@ -79,6 +79,10 @@ main was missing.
 
 `books/ww2/` and `character-sheets/ww2/` are the WW2 skin: the Modern layout with the setting's words changed (scrip for money, wartime backgrounds, weapons, armor, boons and foes), same engine and numbers. Its headings use Stardos Stencil (OFL), inlined in the HTML. Build with `python3 source/books/build_books.py ww2` and `python3 source/character-sheets/build_sheets.py ww2`. Its art was made with ChatGPT. Released Jan 1, 2027.
 
+## Samurai
+
+Samurai and shinobi, skinned from the Pirate books and sheet: Reggae One headings, Special Elite text, shuriken heading marks. No magic by default (Spirits and Sorcery is a Steward option). Art is placeholder (see `art-briefs/Brain-and-Brawn-Samurai-Art-Brief.md`). Unpublished: `pages.yml` excludes it.
+
 ## Pirate
 
 Pirate is a sixth setting, skinned from the Western books and the Fantasy character sheet with the Dec 19 rules. Released Jan 1, 2027. Its art was made with ChatGPT.

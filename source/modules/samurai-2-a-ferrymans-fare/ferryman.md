@@ -1,0 +1,279 @@
+---
+file: Brain-and-Brawn-Samurai-Module-2-A-Ferrymans-Fare.pdf
+title: A Ferryman’s Fare
+setting: Samurai
+module: 2
+tier: Experienced Players
+tagline: The temple’s past comes knocking. How will you answer?
+cover: art/cover.png
+coverprompt: A tall ferryman in a straw rain cape and wide reed hat holds a lantern aloft on a stone marsh causeway, in silhouette against an enormous full moon under a storm sky.
+credit: ©2026 itschefff.ltd
+---
+## For the Steward
+
+A ferryman in a straw cape follows whoever holds his coin until three bells ring at the crossing again. The heroes have seven nights to take them back from the moneylender Kurobe, who means to melt them. This follows Module 1, *The Sunken Temple*.
+
+**The Secret.** The bells once told travelers the crossing was safe. Warrior monks called the Gray Sleeves drowned the ferryman for his fare purse, took the bells, and built the temple and shrine to hide them. Kurobe's grandfather wore a gray sleeve. The man who follows now is the ferryman's grandson, sworn to finish it.
+
+**The Coin.** By river custom, the vow passes only to someone who takes the coin willingly. The ferryman walks and asks questions by day. After dark, near water, he can reach its holder.
+
+**How to Use This Module.**
+
+- Boxes marked **Read aloud** are for the players. Everything else is for you.
+- Numbers are **ranges** you can bend. Use the low end for a careful hero and the high end for a bad position.
+- Every obstacle lists several **ways through**. If the players find another, take it.
+- You have final say. Lean toward the players when it is unclear and reward cleverness (the rule of cool).
+- The short passages beside a black rule show how one table played it. They are not the only answer.
+
+**The Shape of the Adventure.**
+
+| Area | What's there | The turn |
+| --- | --- | --- |
+| Kanebuchi | A wet coin and a stranger asking questions | Someone takes the coin |
+| The Asagawa road | A barge, a cart road, a dry hut | The ferryman can be spoken to |
+| Asagawa | Kurobe's blue door and a bell-caster | The bells have a melting date |
+| Melt night | A crucible and three false bells | Kurobe must be watching the wrong thing |
+| The drowned crossing | A flat stone and still reeds | What happens to the bells |
+
+[[ART|Map of the road|Top-down hand-drawn map: a marsh village, a cart road and a river running to a river town, a ford with a hut, a causeway to a shrine island. No labels. Wide banner.]]
+
+<div style="break-before:page"></div>
+
+## Kanebuchi: The Coin
+
+[[ART|Kanebuchi inn|A smoky marsh inn, a nervous young man holding up a wet coin stamped with a bell, wet footprints on the floor mats. Wide banner.]]
+
+:::read
+Gonta leans in at the Wet Lantern. "Tall man. Soaked through, and it hasn't rained. Green brass lantern. He's asking after one of you."
+:::
+
+<div class="vig"><p>Badger took the coin from Gonta and heard one bell ring.</p></div>
+<p class="vp">A clever hero can still be the one who is marked.</p>
+
+@@two
+:::steward
+- **The Note.** Kurobe asks for the brass seal at the blue door on Eel Stair, Asagawa, within four days. He says he did not send whoever searched the shrine.
+- **No Deal with Kurobe?** The Headwoman gives the party his name and street.
+- **Gonta** talks for 5 mon and shows the coin. He says the stranger has also stood under the Headwoman's window.
+- **Fumi Ashida**, the Headwoman, explains the river vow, if she is asked well.
+:::
+@@|
+**Ways Through.**
+
+- **Take the Coin.** The ferryman now follows that hero.
+- **Leave It with Gonta.** Gonta is followed, and asks the party for help.
+- **Ask Around.** Wet footprints lead to the water.
+@@end
+
+**Between Places.** Buy arrows (5 mon for six), rest at the Sick House, drink at the Wet Lantern.
+
+<div style="break-before:page"></div>
+
+## The Asagawa Road
+
+[[ART|The ford hut|A ruined hut with half a thatched roof above a river ford at night, a snare line in the grass, a distant green lantern. Wide banner.]]
+
+:::read
+The barge man waves you aboard. Wet footprints cross his deck, going on. None come off.
+:::
+
+<div class="vig"><p>Heron strung a snare below the hut and waited. Something heavy and dripping walked straight into it.</p></div>
+<p class="vp">Preparation turns a monster into a conversation.</p>
+
+@@two
+:::steward
+- **Barge.** Quicker, but on water after dark.
+- **Cart Road.** Slower, and dry as far as the ford.
+- **A tinker** will sell a ladle for the coin. If he takes it, the vow is his.
+- **The Truce.** Once he will speak, he gives seven nights and the holder keeps the coin. This is a milestone.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range |
+| --- | --- |
+| Snare him | DC 16 |
+| Calm him without a snare | Brain DC 12 to 16 |
+
+**Ways Through.**
+
+- **Snare him** under the dry roof.
+- **Speak First.** Mercy shown to the marsh folk in Module 1 earns an answer.
+- **Pass the coin** on, and live with who took it.
+- **Keep moving** and stay away from water after dark.
+@@end
+
+**Between Places.** The tinker sells small goods. Rumor: a caster on Kiln Lane owes everyone at the dice mat.
+
+<div style="break-before:page"></div>
+
+## The Asagawa Road: Night on the Water
+
+:::read
+Dark comes early on the river. The barge slides between black banks, and the water beside it lies far too still.
+:::
+
+@@two
+:::steward
+- **His Ground.** He swims like an otter. After dark he can reach anyone near water: the barge, the ford, the causeway. He does not strike first. He takes hold, and he asks.
+- **The Ford.** The cart road crosses a stone ford. It is shin-deep by day and swift at night.
+- **No Rescues from Nowhere.** A hero who goes under is pulled out only by someone beside them or on a rope.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range |
+| --- | --- |
+| Keep your feet on the barge | Brawn DC 12; a failure costs 1d6 and a soaked pack |
+| Cross the ford at night | Brawn DC 12; a failure is 1d4 and swept downstream |
+| Break his grip | Brawn DC 12, or 16 in deep water; he lets go for one turn |
+
+**Ways Through.**
+
+- **Stay Dry.** Take the cart road and camp on high ground, a fire away from water.
+- **Tie Up at Dusk.** Pay the barge man to stop before dark.
+- **Hold the Coin Out.** Offering it back to him buys a few words.
+@@end
+
+<div style="break-before:page"></div>
+
+## Asagawa: Eel Stair
+
+[[ART|Eel Stair|Steep stone steps between leaning river-town houses, a single blue door, a lean guard with a sword, a window overhanging the water. Wide banner.]]
+
+:::read
+Steps drop between leaning houses to a blue door. Behind the house, one window hangs over the river.
+:::
+
+<div class="vig"><p>Badger bought rumors while Heron watched the stair. By sundown, over dumplings, they knew the bells had four nights left.</p></div>
+<p class="vp">Split up, roll, and compare notes.</p>
+
+@@two
+:::steward
+- **The Date.** Kurobe has booked Isuke, bell-caster on Kiln Lane, to melt the bells in four nights.
+- **The Watch.** Jubei, the lean swordsman from Module 1's agents, guards the door. A heavy chest went in.
+- **Isuke** has dice debts of 60 mon. He would do a great deal to clear them.
+:::
+@@|
+**Ways Through.**
+
+- **Swap Them.** Pay Isuke's debts and have him dress up three scrap bells.
+- **Gamble** Isuke for his help.
+- **Climb** to the river window and take the chest (Brawn DC 16, slick stone; a fall is 1d6 into the river, with cold).
+- **Tell Kurobe the truth** and see what he does.
+@@end
+
+**Between Places.** The dumpling stall at sundown, dice at the Eel and Kettle, a healer for hire.
+
+<div style="break-before:page"></div>
+
+## Melt Night
+
+[[ART|The foundry|A night foundry, a glowing crucible, a man in a gray robe watching closely while a caster swaps bells behind him. Wide banner.]]
+
+:::read
+The crucible throws orange light up the walls. Kurobe stands close, gray sleeves folded, and does not blink.
+:::
+
+<div class="vig"><p>Badger turned Kurobe's own seal case in the firelight and kept talking. Behind them, three bells changed places. "Done, Grandfather," said Kurobe.</p></div>
+<p class="vp">One hero holds the eye while another does the work.</p>
+
+@@two
+:::steward
+- **The Swap.** One hero holds Kurobe's attention while Isuke trades the bells. A seal case makes a good distraction.
+- **Success.** Kurobe watches the fakes melt.
+- **Failure.** He sees. The party must grab the bells and run.
+- Real bells in hand are a milestone.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range |
+| --- | --- |
+| Hold his attention | DC 12 to 16 |
+| Jubei | 8 to 10 Brawn, 1d6 |
+| Kurobe | 4 to 6 Brawn, 1d4 |
+
+**Ways Through.**
+
+- **Distract** with talk, a keepsake or a staged quarrel.
+- **Drop the light** and swap in the dark.
+- **Rush it** and carry the bells off.
+@@end
+
+<div style="break-before:page"></div>
+
+## Melt Night: The Run
+
+:::read
+"Stop them," Kurobe says, and he never raises his voice. The door fills with two hired men and Jubei.
+:::
+
+@@two
+:::steward
+- **Who Is Here.** Kurobe, who stays behind his hirelings, and Jubei, who holds the door and does not want to kill. Two foundry hirelings take orders from Kurobe.
+- **The Spill.** A knocked crucible throws white-hot metal across the floor.
+- **If they get out,** the bells are real and in hand. That is a milestone.
+:::
+@@|
+**Ranges.**
+
+| Thing | Range |
+| --- | --- |
+| Slip past a hireling | Brawn DC 12 |
+| Dodge the spill | Brawn DC 16; a failure is 1d6 |
+| Hold the door shut behind you | Brawn DC 16 |
+| Hirelings (each) | 8 to 10 Brawn, 1d6 |
+| Shame Kurobe before Isuke | Brain DC 16 |
+
+**Ways Through.**
+
+- **Break for Kiln Lane** and lose them in the alleys.
+- **Hold the door** and fight one at a time.
+- **Turn Isuke.** A caster who sees the lie may stand aside.
+@@end
+
+<div style="break-before:page"></div>
+
+## The Drowned Crossing
+
+[[ART|The crossing bells|Three small temple bells on a flat stone at the edge of still marsh water, a ferryman in a reed hat rising from the reeds with his hand held out. Wide banner.]]
+
+:::read
+Flat water, a flat stone, three bells. The reeds go still.
+:::
+
+<div class="vig"><p>Heron nocked an arrow, just in case. Badger rang the bells. The ferryman took back his coin, said "Crossing's safe," and went home.</p></div>
+<p class="vp">Be ready, then let the peaceful answer happen.</p>
+
+@@two
+:::steward
+- **Ring Them.** He takes back his coin, and his family's vow is done. This is a milestone.
+- **Then ask** what becomes of the bells.
+- **If they will not ring them**, he comes after dark when the seven nights are gone.
+:::
+@@|
+**The Bells.**
+
+- **Disguise and Hang Them.** Tar them and file off the stamps. They still work and Kurobe can prove little.
+- **Carry Them Off.** The crossing falls silent. Decide who comes asking.
+@@end
+
+<div style="break-before:page"></div>
+
+## Foes, Rewards, and Loose Ends
+
+| Foe | Brawn | Hits for | Notes |
+| --- | --- | --- | --- |
+| The ferryman | 14 to 18 | 1d6 to 1d8 | Slips into the water if beaten and returns at dusk; only the bells end it |
+| Jubei | 8 to 10 | 1d6 | Fights to hold the door, not to kill |
+| Foundry hirelings (two) | 8 to 10 | 1d6 | Paid by the night; they quit when Kurobe is shamed or gone |
+| Kurobe | 4 to 6 | 1d4 | Never raises his voice; stays behind his hirelings |
+
+**Ferryman's Due.** The hero who rings the bells gains this boon (Cost 2, used like any boon in the Rules) while carrying the bells: one Brain roll succeeds without rolling.
+
+:::steward Loose Ends
+- **Kurobe** believes the bells are melted and expects a visit on Eel Stair next week. This leads into Module 3.
+- **Brother Kaian** in Kanebuchi may know what the Gray Sleeves wrote down.
+- **The far lantern** that searched the shrine is still unexplained. The ferryman is a natural answer.
+:::

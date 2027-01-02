@@ -1,0 +1,6 @@
+/* Samurai modules: Reggae One headings in title case, shuriken heading marks. */
+@font-face{font-family:'Reggae One';src:url(FONT:reggae) format('woff2')}
+.cvt,h1,h2{font-family:'Reggae One',serif!important}
+.cvt,h1,h2,h3{text-transform:none!important}
+h3{font-family:'Reggae One',serif}
+h1::before,h1::after,h2::before,h2::after,.cvt::before,.cvt::after{width:13pt;height:13pt;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-56 -56 112 112'%3E%3Cpath d='M0.00 -52.00 L10.61 -10.61 L52.00 0.00 L10.61 10.61 L0.00 52.00 L-10.61 10.61 L-52.00 0.00 L-10.61 -10.61 Z' fill='%23000' stroke='%23fff' stroke-width='6'/%3E%3Ccircle r='8' fill='%23fff'/%3E%3C/svg%3E") center/contain no-repeat;transform:translateY(-50%)}
